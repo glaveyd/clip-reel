@@ -1,292 +1,75 @@
 {
  "updated": "2026-12-08",
  "source": "Watch Later",
+ "order": [
+  "Xu2whggwwvA",
+  "r6zP5jSjTiU",
+  "WbM7GP7QoEM",
+  "jO3dhgsTjQw",
+  "A_5xGnBny0k"
+ ],
  "videos": {
-  "r6zP5jSjTiU": {
-   "title": "This Free Tool Makes Fusion 360 Sketching So Much Easier",
-   "channel": "Tyler Beck of Tech & Espresso"
-  },
-  "pFy6XADZE4A": {
-   "title": "Simple Hacks For a Small Efficient Workshop // Full Tour",
-   "channel": "AM Custom fab and LoriLab Shopworks"
-  },
-  "A_5xGnBny0k": {
-   "title": "Stealth is so much weirder than I thought...",
-   "channel": "Veritasium"
-  },
   "Xu2whggwwvA": {
    "title": "The Accord SiR Gets New Race-Prepped H22 Motor (Part 4)",
-   "channel": "Larry Chen"
+   "channel": "Larry Chen",
+   "mode": "clips",
+   "len": 2955
+  },
+  "r6zP5jSjTiU": {
+   "title": "This Free Tool Makes Fusion 360 Sketching So Much Easier",
+   "channel": "Tyler Beck of Tech & Espresso",
+   "mode": "clips",
+   "len": 610
   },
   "WbM7GP7QoEM": {
    "title": "Are Rogue Waves Real?",
-   "channel": "Veritasium"
-  },
-  "4O-EIwSZX1o": {
-   "title": "I assembled 2,000 PCBs. Here is what it really cost",
-   "channel": "StuckAtPrototype"
+   "channel": "Veritasium",
+   "mode": "full",
+   "len": 1684,
+   "why": "Veritasium: always full"
   },
   "jO3dhgsTjQw": {
    "title": "Charley Boorman and Elspeth Beard: A Japanese Odyssey, Ep 1",
-   "channel": "Charley Boorman"
+   "channel": "Charley Boorman",
+   "mode": "full",
+   "len": 1791,
+   "why": "Cinematic travel"
   },
-  "77j7HD_VH-A": {
-   "title": "Adam Savage's Favorite Things of 2026!",
-   "channel": "Adam Savage's Tested"
-  },
-  "-szgNQ8QWhc": {
-   "title": "AR4 - DIY 6DOF Robot Arm - Open Source AI control",
-   "channel": "Chris Annin"
-  },
-  "IiccMHqXxVo": {
-   "title": "So You Just Cut A Deep Sea Internet Cable",
-   "channel": "Cleo Abram"
-  },
-  "vEA9zC-d1iQ": {
-   "title": "No Second Chances | Stretching Our Truck Chassis to the Mercedes Rules",
-   "channel": "Rock Bottom to Roaming"
+  "A_5xGnBny0k": {
+   "title": "Stealth is so much weirder than I thought...",
+   "channel": "Veritasium",
+   "mode": "full",
+   "len": 2247,
+   "why": "Veritasium: always full"
   }
  },
- "clips": [
+ "items": [
   {
-   "id": "r6zP5jSjTiU@222",
-   "v": "r6zP5jSjTiU",
-   "s": 222,
-   "e": 281,
-   "star": true,
-   "t": "Auto symmetry and quad mirror",
-   "d": "The Hestus add-in spots symmetry and mirrors circles across both centre lines in one click."
-  },
-  {
-   "id": "r6zP5jSjTiU@281",
-   "v": "r6zP5jSjTiU",
-   "s": 281,
-   "e": 331,
-   "star": true,
-   "t": "Holes with uneven spacing",
-   "d": "Constraints plus construction lines so you can set 60 then 65 mm, which a normal pattern can't do."
-  },
-  {
-   "id": "r6zP5jSjTiU@410",
-   "v": "r6zP5jSjTiU",
-   "s": 410,
-   "e": 455,
-   "star": true,
-   "t": "Find what's not constrained",
-   "d": "One click shows every point that can still move, so you can fully define the sketch."
-  },
-  {
-   "id": "r6zP5jSjTiU@49",
-   "v": "r6zP5jSjTiU",
-   "s": 49,
-   "e": 131,
+   "id": "Xu2whggwwvA@0i",
+   "v": "Xu2whggwwvA",
+   "s": 0,
+   "e": 27,
+   "kind": "intro",
    "star": false,
-   "t": "How the suggestions work",
-   "d": "Red previews of constraints; Enter to accept, comma and full stop to cycle through options."
-  },
-  {
-   "id": "r6zP5jSjTiU@149",
-   "v": "r6zP5jSjTiU",
-   "s": 149,
-   "e": 218,
-   "star": false,
-   "t": "Dimension everything at once",
-   "d": "It offers to place all the dimensions for you, then you just edit the numbers."
-  },
-  {
-   "id": "r6zP5jSjTiU@331",
-   "v": "r6zP5jSjTiU",
-   "s": 331,
-   "e": 410,
-   "star": false,
-   "t": "Closing gaps and tangency",
-   "d": "Picks up dangling endpoints and offers tangent line-to-arc joins as you drag."
-  },
-  {
-   "id": "pFy6XADZE4A@31",
-   "v": "pFy6XADZE4A",
-   "s": 31,
-   "e": 72,
-   "star": true,
-   "t": "Undrillable shop lock",
-   "d": "Cone puck lock in a tight sleeve, with a shoulder-screw pin shaped to match."
-  },
-  {
-   "id": "pFy6XADZE4A@164",
-   "v": "pFy6XADZE4A",
-   "s": 164,
-   "e": 253,
-   "star": true,
-   "t": "Swivel-head drill press trick",
-   "d": "A Delta Uni drill head on a big table, plus a machined bar that holds an aux table in the vise."
-  },
-  {
-   "id": "pFy6XADZE4A@984",
-   "v": "pFy6XADZE4A",
-   "s": 984,
-   "e": 1125,
-   "star": true,
-   "t": "Magnetic dust hoses and a flip shroud",
-   "d": "Hoses snap on with magnets; the joiner/planer's shroud flips over with the machine."
-  },
-  {
-   "id": "pFy6XADZE4A@1401",
-   "v": "pFy6XADZE4A",
-   "s": 1401,
-   "e": 1660,
-   "star": true,
-   "t": "Counterweighted fold-away ladder",
-   "d": "Theatre counterweights, linear rails, over-centre springs, and magnets so it doesn't fly back up."
-  },
-  {
-   "id": "pFy6XADZE4A@1857",
-   "v": "pFy6XADZE4A",
-   "s": 1857,
-   "e": 1925,
-   "star": true,
-   "t": "Miter saw station with an inlaid tape",
-   "d": "Tape measure set into the bench with a flip-up stop block for repeat cuts."
-  },
-  {
-   "id": "pFy6XADZE4A@298",
-   "v": "pFy6XADZE4A",
-   "s": 298,
-   "e": 340,
-   "star": false,
-   "t": "Loc-Line dust arm for the mill",
-   "d": "One flexible arm on the ducting reaches both the mill and the drill press."
-  },
-  {
-   "id": "pFy6XADZE4A@776",
-   "v": "pFy6XADZE4A",
-   "s": 776,
-   "e": 801,
-   "star": false,
-   "t": "Make a mistake look intentional",
-   "d": "Cut a post 4 in short, so he added a walnut block with brass detail."
-  },
-  {
-   "id": "pFy6XADZE4A@1266",
-   "v": "pFy6XADZE4A",
-   "s": 1266,
-   "e": 1336,
-   "star": false,
-   "t": "Robot base as a surface plate",
-   "d": "Ground steel machine base flat to 2 thou over 4 ft, found on Marketplace."
-  },
-  {
-   "id": "pFy6XADZE4A@2041",
-   "v": "pFy6XADZE4A",
-   "s": 2041,
-   "e": 2087,
-   "star": false,
-   "t": "Lamp hung from a tulip table base",
-   "d": "A cast table base becomes the ceiling mount for a surgical light."
-  },
-  {
-   "id": "pFy6XADZE4A@2118",
-   "v": "pFy6XADZE4A",
-   "s": 2118,
-   "e": 2153,
-   "star": false,
-   "t": "Removable handrail",
-   "d": "Acme-thread posts unscrew so a forklift can load the mezzanine."
-  },
-  {
-   "id": "A_5xGnBny0k@625",
-   "v": "A_5xGnBny0k",
-   "s": 625,
-   "e": 770,
-   "star": true,
-   "t": "Turning a plate to hide it",
-   "d": "Radar test: the same plate rotated 45° sends back a quarter of the signal."
-  },
-  {
-   "id": "A_5xGnBny0k@781",
-   "v": "A_5xGnBny0k",
-   "s": 781,
-   "e": 895,
-   "star": true,
-   "t": "Designing a plane from triangles",
-   "d": "1970s software added up the radar return of each flat facet; hence the low-poly look."
-  },
-  {
-   "id": "A_5xGnBny0k@1104",
-   "v": "A_5xGnBny0k",
-   "s": 1104,
-   "e": 1196,
-   "star": true,
-   "t": "Laser shows edge diffraction",
-   "d": "Bounce a laser off a blade edge and you get a cone; tilt the edge to aim it."
-  },
-  {
-   "id": "A_5xGnBny0k@1425",
-   "v": "A_5xGnBny0k",
-   "s": 1425,
-   "e": 1510,
-   "star": true,
-   "t": "Testing a stealth model",
-   "d": "A stealth pole, then a 1:37 model in a radar chamber returns about a square centimetre."
-  },
-  {
-   "id": "A_5xGnBny0k@1613",
-   "v": "A_5xGnBny0k",
-   "s": 1613,
-   "e": 1697,
-   "star": true,
-   "t": "Hiding the engine and pilot",
-   "d": "Mesh grids on the intakes, a flat platypus exhaust, and a gold-coated canopy."
-  },
-  {
-   "id": "A_5xGnBny0k@456",
-   "v": "A_5xGnBny0k",
-   "s": 456,
-   "e": 528,
-   "star": false,
-   "t": "Radar-absorbing paint",
-   "d": "Iron particles turn radar energy into heat, and reflections cancel out."
-  },
-  {
-   "id": "A_5xGnBny0k@1750",
-   "v": "A_5xGnBny0k",
-   "s": 1750,
-   "e": 1825,
-   "star": false,
-   "t": "Fly-by-wire saves an unflyable shape",
-   "d": "The computer makes tiny corrections many times a second."
+   "t": "Intro",
+   "d": "The race-built H22 arrives (dumped on the roadside) and the plan for Part 4."
   },
   {
    "id": "Xu2whggwwvA@622",
    "v": "Xu2whggwwvA",
    "s": 622,
    "e": 699,
+   "kind": "clip",
    "star": true,
    "t": "3D-printed fuel rail spacers",
    "d": "A friend printed spacers with a centring lip so the rail sits exactly right."
-  },
-  {
-   "id": "Xu2whggwwvA@2037",
-   "v": "Xu2whggwwvA",
-   "s": 2037,
-   "e": 2085,
-   "star": true,
-   "t": "Hydraulic handbrake from a lever",
-   "d": "A mechanical pull is converted into hydraulic pressure at the rear calipers."
-  },
-  {
-   "id": "Xu2whggwwvA@2602",
-   "v": "Xu2whggwwvA",
-   "s": 2602,
-   "e": 2660,
-   "star": true,
-   "t": "Quarter-turn engine connector",
-   "d": "A mil-spec plug: one twist and the whole engine harness disconnects."
   },
   {
    "id": "Xu2whggwwvA@1263",
    "v": "Xu2whggwwvA",
    "s": 1263,
    "e": 1335,
+   "kind": "clip",
    "star": false,
    "t": "Compression fitting on a hard line",
    "d": "Pipe cutter, a brass olive and two nuts make a sealed joint."
@@ -296,315 +79,264 @@
    "v": "Xu2whggwwvA",
    "s": 1665,
    "e": 1700,
+   "kind": "clip",
    "star": false,
    "t": "Radiator with swappable ports",
    "d": "Made for two cars, so the outlets can move to either side."
+  },
+  {
+   "id": "Xu2whggwwvA@2037",
+   "v": "Xu2whggwwvA",
+   "s": 2037,
+   "e": 2085,
+   "kind": "clip",
+   "star": true,
+   "t": "Hydraulic handbrake from a lever",
+   "d": "A mechanical pull is converted into hydraulic pressure at the rear calipers."
   },
   {
    "id": "Xu2whggwwvA@2329",
    "v": "Xu2whggwwvA",
    "s": 2329,
    "e": 2384,
+   "kind": "clip",
    "star": false,
    "t": "Foam seal tape and dry-ice blasting",
    "d": "Small details: sealing cable holes and cleaning a gearbox with dry ice."
   },
   {
-   "id": "WbM7GP7QoEM@1034",
-   "v": "WbM7GP7QoEM",
-   "s": 1034,
-   "e": 1100,
+   "id": "Xu2whggwwvA@2602",
+   "v": "Xu2whggwwvA",
+   "s": 2602,
+   "e": 2660,
+   "kind": "clip",
    "star": true,
-   "t": "Making a rogue wave on purpose",
-   "d": "Short waves first, long ones after, so they all arrive at one spot together."
+   "t": "Quarter-turn engine connector",
+   "d": "A mil-spec plug: one twist and the whole engine harness disconnects."
   },
   {
-   "id": "WbM7GP7QoEM@1298",
-   "v": "WbM7GP7QoEM",
-   "s": 1298,
-   "e": 1410,
-   "star": true,
-   "t": "Two storms crossing",
-   "d": "A checkerboard sea pushes past the breaking limit; focusing from every direction makes a 35 m wave."
+   "id": "r6zP5jSjTiU@0i",
+   "v": "r6zP5jSjTiU",
+   "s": 0,
+   "e": 25,
+   "kind": "intro",
+   "star": false,
+   "t": "Intro",
+   "d": "What the free Hestus sketch helper does and why it saves busywork."
   },
   {
-   "id": "WbM7GP7QoEM@411",
+   "id": "r6zP5jSjTiU@49",
+   "v": "r6zP5jSjTiU",
+   "s": 49,
+   "e": 131,
+   "kind": "clip",
+   "star": false,
+   "t": "How the suggestions work",
+   "d": "Red previews of constraints; Enter to accept, comma and full stop to cycle through options."
+  },
+  {
+   "id": "r6zP5jSjTiU@149",
+   "v": "r6zP5jSjTiU",
+   "s": 149,
+   "e": 218,
+   "kind": "clip",
+   "star": false,
+   "t": "Dimension everything at once",
+   "d": "It offers to place all the dimensions for you, then you just edit the numbers."
+  },
+  {
+   "id": "r6zP5jSjTiU@222",
+   "v": "r6zP5jSjTiU",
+   "s": 222,
+   "e": 281,
+   "kind": "clip",
+   "star": true,
+   "t": "Auto symmetry and quad mirror",
+   "d": "The Hestus add-in spots symmetry and mirrors circles across both centre lines in one click."
+  },
+  {
+   "id": "r6zP5jSjTiU@281",
+   "v": "r6zP5jSjTiU",
+   "s": 281,
+   "e": 331,
+   "kind": "clip",
+   "star": true,
+   "t": "Holes with uneven spacing",
+   "d": "Constraints plus construction lines so you can set 60 then 65 mm, which a normal pattern can't do."
+  },
+  {
+   "id": "r6zP5jSjTiU@331",
+   "v": "r6zP5jSjTiU",
+   "s": 331,
+   "e": 410,
+   "kind": "clip",
+   "star": false,
+   "t": "Closing gaps and tangency",
+   "d": "Picks up dangling endpoints and offers tangent line-to-arc joins as you drag."
+  },
+  {
+   "id": "r6zP5jSjTiU@410",
+   "v": "r6zP5jSjTiU",
+   "s": 410,
+   "e": 455,
+   "kind": "clip",
+   "star": true,
+   "t": "Find what's not constrained",
+   "d": "One click shows every point that can still move, so you can fully define the sketch."
+  },
+  {
+   "id": "WbM7GP7QoEM@411c",
    "v": "WbM7GP7QoEM",
    "s": 411,
-   "e": 520,
+   "e": null,
+   "kind": "chapter",
    "star": false,
    "t": "Why giant waves are rare",
    "d": "Stones on a table show how energy prefers to spread out."
   },
   {
-   "id": "WbM7GP7QoEM@755",
+   "id": "WbM7GP7QoEM@755c",
    "v": "WbM7GP7QoEM",
    "s": 755,
-   "e": 836,
+   "e": null,
+   "kind": "chapter",
    "star": false,
    "t": "Seeing water move in circles",
    "d": "Oil droplet tracers show the circular motion inside a wave."
   },
   {
-   "id": "WbM7GP7QoEM@968",
+   "id": "WbM7GP7QoEM@968c",
    "v": "WbM7GP7QoEM",
    "s": 968,
-   "e": 1000,
+   "e": null,
+   "kind": "chapter",
    "star": false,
    "t": "Chasing a soliton on a bike",
    "d": "A wave that rolls on without shrinking or slowing down."
   },
   {
-   "id": "WbM7GP7QoEM@1441",
+   "id": "WbM7GP7QoEM@1034c",
+   "v": "WbM7GP7QoEM",
+   "s": 1034,
+   "e": null,
+   "kind": "chapter",
+   "star": true,
+   "t": "Making a rogue wave on purpose",
+   "d": "Short waves first, long ones after, so they all arrive at one spot together."
+  },
+  {
+   "id": "WbM7GP7QoEM@1298c",
+   "v": "WbM7GP7QoEM",
+   "s": 1298,
+   "e": null,
+   "kind": "chapter",
+   "star": true,
+   "t": "Two storms crossing",
+   "d": "A checkerboard sea pushes past the breaking limit; focusing from every direction makes a 35 m wave."
+  },
+  {
+   "id": "WbM7GP7QoEM@1441c",
    "v": "WbM7GP7QoEM",
    "s": 1441,
-   "e": 1470,
+   "e": null,
+   "kind": "chapter",
    "star": false,
    "t": "Rogue waves in fibre optics",
    "d": "The same physics happens to light in glass."
   },
   {
-   "id": "4O-EIwSZX1o@399",
-   "v": "4O-EIwSZX1o",
-   "s": 399,
-   "e": 475,
-   "star": true,
-   "t": "A $2,000 circuit-board assembly setup",
-   "d": "Second-hand pick-and-place, microscope, air tweezers and hot air."
-  },
-  {
-   "id": "4O-EIwSZX1o@662",
-   "v": "4O-EIwSZX1o",
-   "s": 662,
-   "e": 744,
-   "star": false,
-   "t": "Doing it yourself teaches design",
-   "d": "Assembling his own boards showed him how to design boards that don't fail."
-  },
-  {
-   "id": "jO3dhgsTjQw@536",
+   "id": "jO3dhgsTjQw@536c",
    "v": "jO3dhgsTjQw",
    "s": 536,
-   "e": 625,
+   "e": null,
+   "kind": "chapter",
    "star": false,
    "t": "Automatic manual gearbox",
    "d": "Yamaha's Y-AMT: actuators shift a normal gearbox, auto or by paddle."
   },
   {
-   "id": "jO3dhgsTjQw@871",
+   "id": "jO3dhgsTjQw@871c",
    "v": "jO3dhgsTjQw",
    "s": 871,
-   "e": 985,
+   "e": null,
+   "kind": "chapter",
    "star": false,
    "t": "Heat-keeping fabric and a helmet factory",
    "d": "A warming base layer, then 700,000 hard hats a year."
   },
   {
-   "id": "77j7HD_VH-A@1384",
-   "v": "77j7HD_VH-A",
-   "s": 1384,
-   "e": 1478,
+   "id": "A_5xGnBny0k@456c",
+   "v": "A_5xGnBny0k",
+   "s": 456,
+   "e": null,
+   "kind": "chapter",
+   "star": false,
+   "t": "Radar-absorbing paint",
+   "d": "Iron particles turn radar energy into heat, and reflections cancel out."
+  },
+  {
+   "id": "A_5xGnBny0k@625c",
+   "v": "A_5xGnBny0k",
+   "s": 625,
+   "e": null,
+   "kind": "chapter",
    "star": true,
-   "t": "Thrust bearings",
-   "d": "Two grooved washers and a ring of balls give a pivot with almost no play."
+   "t": "Turning a plate to hide it",
+   "d": "Radar test: the same plate rotated 45° sends back a quarter of the signal."
   },
   {
-   "id": "77j7HD_VH-A@1187",
-   "v": "77j7HD_VH-A",
-   "s": 1187,
-   "e": 1273,
+   "id": "A_5xGnBny0k@781c",
+   "v": "A_5xGnBny0k",
+   "s": 781,
+   "e": null,
+   "kind": "chapter",
    "star": true,
-   "t": "Knipex \"vampliers\"",
-   "d": "A notch in the nose grips round parts so they don't fly off the grinder."
+   "t": "Designing a plane from triangles",
+   "d": "1970s software added up the radar return of each flat facet; hence the low-poly look."
   },
   {
-   "id": "77j7HD_VH-A@1273",
-   "v": "77j7HD_VH-A",
-   "s": 1273,
-   "e": 1333,
-   "star": false,
-   "t": "Side-gripping alligator pliers",
-   "d": "Jaws that grab from the side, with parallel grip at the tip."
-  },
-  {
-   "id": "77j7HD_VH-A@1333",
-   "v": "77j7HD_VH-A",
-   "s": 1333,
-   "e": 1384,
-   "star": false,
-   "t": "Extra-wide sheet metal pliers",
-   "d": "2¼ inch jaws for bending sheet metal evenly."
-  },
-  {
-   "id": "77j7HD_VH-A@198",
-   "v": "77j7HD_VH-A",
-   "s": 198,
-   "e": 259,
-   "star": false,
-   "t": "Loc-Line",
-   "d": "Snap-together ball and socket arm, any length you need."
-  },
-  {
-   "id": "77j7HD_VH-A@433",
-   "v": "77j7HD_VH-A",
-   "s": 433,
-   "e": 566,
-   "star": false,
-   "t": "AirPods as hearing aids",
-   "d": "Hearing test, a boost tuned to your ears, and live translation."
-  },
-  {
-   "id": "77j7HD_VH-A@746",
-   "v": "77j7HD_VH-A",
-   "s": 746,
-   "e": 877,
-   "star": false,
-   "t": "His primer routine",
-   "d": "Heavy filling coat at day's end, sand it in the morning."
-  },
-  {
-   "id": "-szgNQ8QWhc@60",
-   "v": "-szgNQ8QWhc",
-   "s": 60,
-   "e": 128,
+   "id": "A_5xGnBny0k@1104c",
+   "v": "A_5xGnBny0k",
+   "s": 1104,
+   "e": null,
+   "kind": "chapter",
    "star": true,
-   "t": "\"Hey robot, get me the 15 mm wrench\"",
-   "d": "A wrist camera finds the tool on the rack from a voice command."
+   "t": "Laser shows edge diffraction",
+   "d": "Bounce a laser off a blade edge and you get a cone; tilt the edge to aim it."
   },
   {
-   "id": "-szgNQ8QWhc@334",
-   "v": "-szgNQ8QWhc",
-   "s": 334,
-   "e": 560,
+   "id": "A_5xGnBny0k@1425c",
+   "v": "A_5xGnBny0k",
+   "s": 1425,
+   "e": null,
+   "kind": "chapter",
    "star": true,
-   "t": "Training a grip",
-   "d": "5,000 simulated attempts, scored by rules, learn where to grab a part."
+   "t": "Testing a stealth model",
+   "d": "A stealth pole, then a 1:37 model in a radar chamber returns about a square centimetre."
   },
   {
-   "id": "-szgNQ8QWhc@619",
-   "v": "-szgNQ8QWhc",
-   "s": 619,
-   "e": 745,
-   "star": false,
-   "t": "Trained grip on the real arm",
-   "d": "Runs fully offline, no AI service needed."
-  },
-  {
-   "id": "-szgNQ8QWhc@230",
-   "v": "-szgNQ8QWhc",
-   "s": 230,
-   "e": 334,
-   "star": false,
-   "t": "Virtual practice robot",
-   "d": "Try commands on a simulated arm and table."
-  },
-  {
-   "id": "-szgNQ8QWhc@1213",
-   "v": "-szgNQ8QWhc",
-   "s": 1213,
-   "e": 1306,
+   "id": "A_5xGnBny0k@1613c",
+   "v": "A_5xGnBny0k",
+   "s": 1613,
+   "e": null,
+   "kind": "chapter",
    "star": true,
-   "t": "3D-printed hard-stop block",
-   "d": "One spacer is both a hard stop and the limit-switch trigger."
+   "t": "Hiding the engine and pilot",
+   "d": "Mesh grids on the intakes, a flat platypus exhaust, and a gold-coated canopy."
   },
   {
-   "id": "-szgNQ8QWhc@1306",
-   "v": "-szgNQ8QWhc",
-   "s": 1306,
-   "e": 1374,
+   "id": "A_5xGnBny0k@1750c",
+   "v": "A_5xGnBny0k",
+   "s": 1750,
+   "e": null,
+   "kind": "chapter",
    "star": false,
-   "t": "Cable jacket trimmed back",
-   "d": "So the wrist can bend without tugging the connector."
-  },
-  {
-   "id": "IiccMHqXxVo@251",
-   "v": "IiccMHqXxVo",
-   "s": 251,
-   "e": 358,
-   "star": true,
-   "t": "Ones and zeros as light",
-   "d": "Brightness, phase, polarisation and colour stacked to cram in data."
-  },
-  {
-   "id": "IiccMHqXxVo@473",
-   "v": "IiccMHqXxVo",
-   "s": 473,
-   "e": 575,
-   "star": false,
-   "t": "Finding the break",
-   "d": "A reflected light pulse reveals exactly where the cable was cut."
-  },
-  {
-   "id": "IiccMHqXxVo@646",
-   "v": "IiccMHqXxVo",
-   "s": 646,
-   "e": 777,
-   "star": true,
-   "t": "The repair",
-   "d": "An undersea claw game, then fusing hair-thin glass back together."
-  },
-  {
-   "id": "IiccMHqXxVo@878",
-   "v": "IiccMHqXxVo",
-   "s": 878,
-   "e": 923,
-   "star": false,
-   "t": "Hollow-core and 19-core fibre",
-   "d": "Where fibre is heading next."
-  },
-  {
-   "id": "IiccMHqXxVo@94",
-   "v": "IiccMHqXxVo",
-   "s": 94,
-   "e": 160,
-   "star": false,
-   "t": "Inside the cable",
-   "d": "The layers, including copper that powers amplifiers on the sea floor."
-  },
-  {
-   "id": "vEA9zC-d1iQ@576",
-   "v": "vEA9zC-d1iQ",
-   "s": 576,
-   "e": 650,
-   "star": true,
-   "t": "380-part jigsaw bumper",
-   "d": "CAD from a 3D scan; tabs and slots mean it only fits together one way."
-  },
-  {
-   "id": "vEA9zC-d1iQ@28",
-   "v": "vEA9zC-d1iQ",
-   "s": 28,
-   "e": 78,
-   "star": false,
-   "t": "Stretch to match the hole pattern",
-   "d": "Why 750 mm, not 650 mm."
-  },
-  {
-   "id": "vEA9zC-d1iQ@117",
-   "v": "vEA9zC-d1iQ",
-   "s": 117,
-   "e": 306,
-   "star": false,
-   "t": "Don't over-strengthen it",
-   "d": "The chassis must flex, so welds sit 300 mm from the cut."
-  },
-  {
-   "id": "vEA9zC-d1iQ@421",
-   "v": "vEA9zC-d1iQ",
-   "s": 421,
-   "e": 576,
-   "star": false,
-   "t": "Offcuts as an alignment jig",
-   "d": "Spare chassis bolted on to hold it dead straight while welding."
-  },
-  {
-   "id": "vEA9zC-d1iQ@871",
-   "v": "vEA9zC-d1iQ",
-   "s": 871,
-   "e": 915,
-   "star": false,
-   "t": "Zinc bolts need heat treating",
-   "d": "Plating weakens bolts unless they're treated afterwards."
+   "t": "Fly-by-wire saves an unflyable shape",
+   "d": "The computer makes tiny corrections many times a second."
   }
- ]
+ ],
+ "skipped": {
+  "IpSKXAw0b-Y": "Members-only video",
+  "8p9Ba2fvizM": "Not tools or tech (VICE documentary)"
+ }
 }
