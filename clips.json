@@ -1,0 +1,230 @@
+{
+ "updated": "2026-12-08",
+ "videos": {
+  "77j7HD_VH-A": {
+   "title": "Adam Savage's Favorite Things of 2026!",
+   "channel": "Adam Savage's Tested"
+  },
+  "-szgNQ8QWhc": {
+   "title": "AR4 - DIY 6DOF Robot Arm - Open Source AI control",
+   "channel": "Chris Annin"
+  },
+  "IiccMHqXxVo": {
+   "title": "So You Just Cut A Deep Sea Internet Cable",
+   "channel": "Cleo Abram"
+  },
+  "vEA9zC-d1iQ": {
+   "title": "No Second Chances | Stretching Our Truck Chassis to the Mercedes Rules",
+   "channel": "Rock Bottom to Roaming"
+  }
+ },
+ "clips": [
+  {
+   "id": "77j7HD_VH-A@1384",
+   "v": "77j7HD_VH-A",
+   "s": 1384,
+   "e": 1478,
+   "star": true,
+   "t": "Thrust bearings",
+   "d": "Two grooved washers and a ring of balls give a pivot with almost no play."
+  },
+  {
+   "id": "77j7HD_VH-A@1187",
+   "v": "77j7HD_VH-A",
+   "s": 1187,
+   "e": 1273,
+   "star": true,
+   "t": "Knipex \"vampliers\"",
+   "d": "A notch in the nose grips round parts so they don't fly off the grinder."
+  },
+  {
+   "id": "77j7HD_VH-A@1273",
+   "v": "77j7HD_VH-A",
+   "s": 1273,
+   "e": 1333,
+   "star": false,
+   "t": "Side-gripping alligator pliers",
+   "d": "Jaws that grab from the side, with parallel grip at the tip."
+  },
+  {
+   "id": "77j7HD_VH-A@1333",
+   "v": "77j7HD_VH-A",
+   "s": 1333,
+   "e": 1384,
+   "star": false,
+   "t": "Extra-wide sheet metal pliers",
+   "d": "2¼ inch jaws for bending sheet metal evenly."
+  },
+  {
+   "id": "77j7HD_VH-A@198",
+   "v": "77j7HD_VH-A",
+   "s": 198,
+   "e": 259,
+   "star": false,
+   "t": "Loc-Line",
+   "d": "Snap-together ball and socket arm, any length you need."
+  },
+  {
+   "id": "77j7HD_VH-A@433",
+   "v": "77j7HD_VH-A",
+   "s": 433,
+   "e": 566,
+   "star": false,
+   "t": "AirPods as hearing aids",
+   "d": "Hearing test, a boost tuned to your ears, and live translation."
+  },
+  {
+   "id": "77j7HD_VH-A@746",
+   "v": "77j7HD_VH-A",
+   "s": 746,
+   "e": 877,
+   "star": false,
+   "t": "His primer routine",
+   "d": "Heavy filling coat at day's end, sand it in the morning."
+  },
+  {
+   "id": "-szgNQ8QWhc@60",
+   "v": "-szgNQ8QWhc",
+   "s": 60,
+   "e": 128,
+   "star": true,
+   "t": "\"Hey robot, get me the 15 mm wrench\"",
+   "d": "A wrist camera finds the tool on the rack from a voice command."
+  },
+  {
+   "id": "-szgNQ8QWhc@334",
+   "v": "-szgNQ8QWhc",
+   "s": 334,
+   "e": 560,
+   "star": true,
+   "t": "Training a grip",
+   "d": "5,000 simulated attempts, scored by rules, learn where to grab a part."
+  },
+  {
+   "id": "-szgNQ8QWhc@619",
+   "v": "-szgNQ8QWhc",
+   "s": 619,
+   "e": 745,
+   "star": false,
+   "t": "Trained grip on the real arm",
+   "d": "Runs fully offline, no AI service needed."
+  },
+  {
+   "id": "-szgNQ8QWhc@230",
+   "v": "-szgNQ8QWhc",
+   "s": 230,
+   "e": 334,
+   "star": false,
+   "t": "Virtual practice robot",
+   "d": "Try commands on a simulated arm and table."
+  },
+  {
+   "id": "-szgNQ8QWhc@1213",
+   "v": "-szgNQ8QWhc",
+   "s": 1213,
+   "e": 1306,
+   "star": true,
+   "t": "3D-printed hard-stop block",
+   "d": "One spacer is both a hard stop and the limit-switch trigger."
+  },
+  {
+   "id": "-szgNQ8QWhc@1306",
+   "v": "-szgNQ8QWhc",
+   "s": 1306,
+   "e": 1374,
+   "star": false,
+   "t": "Cable jacket trimmed back",
+   "d": "So the wrist can bend without tugging the connector."
+  },
+  {
+   "id": "IiccMHqXxVo@251",
+   "v": "IiccMHqXxVo",
+   "s": 251,
+   "e": 358,
+   "star": true,
+   "t": "Ones and zeros as light",
+   "d": "Brightness, phase, polarisation and colour stacked to cram in data."
+  },
+  {
+   "id": "IiccMHqXxVo@473",
+   "v": "IiccMHqXxVo",
+   "s": 473,
+   "e": 575,
+   "star": false,
+   "t": "Finding the break",
+   "d": "A reflected light pulse reveals exactly where the cable was cut."
+  },
+  {
+   "id": "IiccMHqXxVo@646",
+   "v": "IiccMHqXxVo",
+   "s": 646,
+   "e": 777,
+   "star": true,
+   "t": "The repair",
+   "d": "An undersea claw game, then fusing hair-thin glass back together."
+  },
+  {
+   "id": "IiccMHqXxVo@878",
+   "v": "IiccMHqXxVo",
+   "s": 878,
+   "e": 923,
+   "star": false,
+   "t": "Hollow-core and 19-core fibre",
+   "d": "Where fibre is heading next."
+  },
+  {
+   "id": "IiccMHqXxVo@94",
+   "v": "IiccMHqXxVo",
+   "s": 94,
+   "e": 160,
+   "star": false,
+   "t": "Inside the cable",
+   "d": "The layers, including copper that powers amplifiers on the sea floor."
+  },
+  {
+   "id": "vEA9zC-d1iQ@576",
+   "v": "vEA9zC-d1iQ",
+   "s": 576,
+   "e": 650,
+   "star": true,
+   "t": "380-part jigsaw bumper",
+   "d": "CAD from a 3D scan; tabs and slots mean it only fits together one way."
+  },
+  {
+   "id": "vEA9zC-d1iQ@28",
+   "v": "vEA9zC-d1iQ",
+   "s": 28,
+   "e": 78,
+   "star": false,
+   "t": "Stretch to match the hole pattern",
+   "d": "Why 750 mm, not 650 mm."
+  },
+  {
+   "id": "vEA9zC-d1iQ@117",
+   "v": "vEA9zC-d1iQ",
+   "s": 117,
+   "e": 306,
+   "star": false,
+   "t": "Don't over-strengthen it",
+   "d": "The chassis must flex, so welds sit 300 mm from the cut."
+  },
+  {
+   "id": "vEA9zC-d1iQ@421",
+   "v": "vEA9zC-d1iQ",
+   "s": 421,
+   "e": 576,
+   "star": false,
+   "t": "Offcuts as an alignment jig",
+   "d": "Spare chassis bolted on to hold it dead straight while welding."
+  },
+  {
+   "id": "vEA9zC-d1iQ@871",
+   "v": "vEA9zC-d1iQ",
+   "s": 871,
+   "e": 915,
+   "star": false,
+   "t": "Zinc bolts need heat treating",
+   "d": "Plating weakens bolts unless they're treated afterwards."
+  }
+ ]
+}

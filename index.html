@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Clip Reel</title>
+<meta name="theme-color" content="#141517">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Clip Reel">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#141517;--panel:#1e2023;--panel2:#26292d;--ink:#f2f2f2;--mute:#9aa1a9;--line:#2c2f33;--acc:#ff4f00;--good:#3ecf8e;--bad:#ff5c5c}
+*{box-sizing:border-box;min-width:0;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,-apple-system,sans-serif;overflow-x:clip}
+body{padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}
+h1,h2,.big{font-family:"Inter Tight",Inter,system-ui,sans-serif}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer;background:var(--panel2);border:1px solid var(--line);border-radius:12px;min-height:46px;padding:0 14px}
+button:active{transform:scale(.97)}
+button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+.wrap{max-width:900px;margin:0 auto;padding:12px max(3vw,12px) 40px}
+
+header{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:4px 0 10px}
+header h1{font-size:22px;margin:0;font-weight:700;letter-spacing:-.01em}
+header h1 i{font-style:normal;color:var(--acc)}
+.chips{display:flex;gap:6px;flex-wrap:wrap}
+.chip{min-height:34px;padding:0 12px;border-radius:999px;font-size:13px;background:transparent;color:var(--mute)}
+.chip.on{background:var(--ink);color:var(--bg);border-color:var(--ink);font-weight:600}
+
+.stage{position:relative;aspect-ratio:16/9;background:#000;border-radius:14px;overflow:hidden}
+#player,.stage iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.msg{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;text-align:center;padding:20px;color:var(--mute);background:#000}
+.msg[hidden]{display:none}
+.bar{height:5px;background:var(--line);border-radius:5px;margin-top:8px;overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:var(--acc);transition:width .4s linear}
+
+.now{margin-top:10px}
+.meta{font-size:13px;color:var(--mute);display:flex;gap:8px;flex-wrap:wrap}
+.meta b{color:var(--ink);font-weight:600}
+.now h2{font-size:clamp(19px,4.6vw,24px);line-height:1.2;margin:2px 0 3px;font-weight:600}
+.now p{margin:0;color:#c3c8ce;font-size:15px}
+.whole{display:none;margin-top:6px;font-size:13px;color:var(--acc);font-weight:600}
+.whole.on{display:block}
+
+.ctrl{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:12px}
+.ctrl button{font-size:15px;font-weight:600}
+.speed{display:flex;gap:6px;margin-top:8px;overflow-x:auto;scrollbar-width:none}
+.speed::-webkit-scrollbar{display:none}
+.speed span{align-self:center;color:var(--mute);font-size:13px;flex:none;padding-right:4px}
+.speed button{flex:1 0 auto;min-height:38px;font-size:14px;border-radius:999px;padding:0 12px}
+.speed button.on{background:var(--acc);border-color:var(--acc);color:#fff;font-weight:700}
+
+.rate{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:12px}
+.rate button{font-size:16px;font-weight:600}
+.rate .up.on{background:var(--good);border-color:var(--good);color:#06110b}
+.rate .down.on{background:var(--bad);border-color:var(--bad);color:#1a0505}
+.note{margin-top:8px;display:flex;gap:8px}
+.note input{flex:1;min-height:44px;border-radius:12px;border:1px solid var(--line);background:var(--panel);padding:0 12px;font-size:16px}
+
+.nav{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.2fr);gap:8px;margin-top:12px;position:sticky;bottom:calc(8px + env(safe-area-inset-bottom));z-index:5}
+.nav button{min-height:56px;font-size:18px;font-weight:700;box-shadow:0 6px 20px rgba(0,0,0,.5)}
+.nav .next{background:var(--acc);border-color:var(--acc);color:#fff;font-family:"Inter Tight",sans-serif}
+
+.links{display:flex;flex-wrap:wrap;gap:8px 16px;margin-top:14px;font-size:14px}
+.links a,.links button{color:var(--mute)}
+.links button{background:none;border:0;min-height:36px;padding:0;text-decoration:underline}
+.links label{display:flex;align-items:center;gap:6px;color:var(--mute);min-height:36px}
+.links input{width:18px;height:18px;accent-color:var(--acc)}
+
+.list{margin-top:22px}
+.group h3{font:600 14px/1.3 Inter,sans-serif;color:var(--mute);margin:20px 0 6px}
+.cue{display:grid;grid-template-columns:3.6em minmax(0,1fr) auto;gap:10px;align-items:start;width:100%;text-align:left;background:transparent;border:0;border-top:1px solid var(--line);border-radius:0;padding:11px 4px;min-height:48px}
+.cue.on{background:var(--panel);box-shadow:inset 3px 0 0 var(--acc)}
+.cue .t{color:var(--mute);font-variant-numeric:tabular-nums;white-space:nowrap;font-size:14px;padding-top:1px}
+.cue b{font-weight:600}
+.cue .st{color:var(--acc)}
+.cue .r{font-size:15px}
+.cue.hide{display:none}
+.empty{color:var(--mute);padding:20px 0;display:none}
+
+.toast{position:fixed;left:50%;bottom:calc(84px + env(safe-area-inset-bottom));transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:999px;font-weight:600;font-size:14px;opacity:0;pointer-events:none;transition:opacity .2s;z-index:9}
+.toast.on{opacity:1}
+.sheet{position:fixed;inset:0;background:rgba(0,0,0,.7);display:none;align-items:flex-end;justify-content:center;z-index:10;padding:16px}
+.sheet.on{display:flex}
+.sheet div{background:var(--panel);border-radius:16px;padding:16px;width:100%;max-width:600px}
+.sheet textarea{width:100%;height:40vh;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:10px;font:13px/1.4 ui-monospace,Menlo,monospace}
+.sheet p{margin:0 0 10px;color:var(--mute);font-size:14px}
+.sheet button{margin-top:10px;width:100%}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <h1>Clip <i>Reel</i></h1>
+  <div class="chips" id="chips">
+    <button class="chip" data-f="new">New</button>
+    <button class="chip" data-f="star">★ Best</button>
+    <button class="chip" data-f="all">All</button>
+  </div>
+</header>
+
+<div class="stage">
+  <div id="player"></div>
+  <div class="msg" id="msg">Loading clips…</div>
+</div>
+<div class="bar"><i id="prog"></i></div>
+
+<div class="now">
+  <div class="meta"><b id="count"></b><span id="range"></span><span id="src"></span></div>
+  <h2 id="title"></h2>
+  <p id="why"></p>
+  <div class="whole" id="wholeTag">Watching the whole video. Next jumps back to the clips.</div>
+</div>
+
+<div class="ctrl">
+  <button id="back10" aria-label="Back 10 seconds">⏪ 10</button>
+  <button id="play" aria-label="Play or pause">▶︎ / ❚❚</button>
+  <button id="fwd10" aria-label="Forward 10 seconds">10 ⏩</button>
+  <button id="whole" aria-label="Watch the whole video">Whole</button>
+</div>
+<div class="speed" id="speed"><span>Speed</span></div>
+
+<div class="rate">
+  <button class="up" id="up">👍 Good one</button>
+  <button class="down" id="down">👎 Not for me</button>
+</div>
+<div class="note"><input id="note" placeholder="Optional note: why, or what you'd like more of" maxlength="200" enterkeyhint="done"></div>
+
+<div class="nav">
+  <button id="prev" aria-label="Previous clip">◀</button>
+  <button class="next" id="next">Next ▶</button>
+</div>
+
+<div class="links">
+  <a id="yt" href="#" target="_blank" rel="noopener">Open this moment on YouTube ↗</a>
+  <button id="copy">Copy my ratings</button>
+  <label><input type="checkbox" id="auto"> Auto-next</label>
+  <label><input type="checkbox" id="skipBad"> Skip to next on 👎</label>
+</div>
+
+<div class="list" id="list"></div>
+<div class="empty" id="empty">Nothing here. Try another filter at the top.</div>
+<p class="links" id="updated" style="color:var(--mute)"></p>
+</div>
+
+<div class="toast" id="toast"></div>
+<div class="sheet" id="sheet"><div>
+  <p>Copy this and paste it into Claude. Your browser didn't allow copying automatically.</p>
+  <textarea id="sheetText" readonly></textarea>
+  <button id="sheetClose">Done</button>
+</div></div>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const mmss=x=>{x=Math.max(0,Math.floor(x));return Math.floor(x/60)+":"+String(x%60).padStart(2,"0")};
+const store={get(k,d){try{const v=localStorage.getItem("reel-"+k);return v===null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem("reel-"+k,JSON.stringify(v))}catch(e){}}};
+
+let DATA={videos:{},clips:[]}, C=[], cur=0, player=null, ready=false, whole=false, armed=false, loadedAt=0;
+let ratings=store.get("ratings",{});
+let filter=store.get("filter","new");
+let speed=store.get("speed",1.5);
+$("auto").checked=store.get("auto",true);
+$("skipBad").checked=store.get("skipBad",true);
+
+function toast(t){const e=$("toast");e.textContent=t;e.classList.add("on");clearTimeout(toast.h);toast.h=setTimeout(()=>e.classList.remove("on"),1600)}
+const clip=()=>C[cur];
+const vName=c=>(DATA.videos[c.v]||{}).title||c.v;
+const ytUrl=(c,t)=>"https://www.youtube.com/watch?v="+c.v+"&t="+Math.floor(t??c.s)+"s";
+const passes=c=>filter==="all"||(filter==="star"&&c.star)||(filter==="new"&&!ratings[c.id]);
+const visible=()=>C.filter(passes);
+
+/* ---------- list ---------- */
+function renderList(){
+  const L=$("list"); L.textContent="";
+  const groups={};
+  C.forEach(c=>(groups[c.v]=groups[c.v]||[]).push(c));
+  for(const v in groups){
+    const g=document.createElement("div"); g.className="group";
+    const h=document.createElement("h3"); h.textContent=(DATA.videos[v]||{}).title||v; g.appendChild(h);
+    groups[v].forEach(c=>{
+      const b=document.createElement("button"); b.className="cue"; b.dataset.i=C.indexOf(c);
+      const t=document.createElement("span"); t.className="t"; t.textContent=mmss(c.s);
+      const m=document.createElement("span");
+      const bb=document.createElement("b"); if(c.star){const s=document.createElement("span");s.className="st";s.textContent="★ ";bb.appendChild(s)}
+      bb.appendChild(document.createTextNode(c.t)); m.appendChild(bb);
+      const r=document.createElement("span"); r.className="r";
+      b.append(t,m,r); g.appendChild(b);
+    });
+    L.appendChild(g);
+  }
+  refreshList();
+}
+function refreshList(){
+  let any=false;
+  document.querySelectorAll(".cue").forEach(b=>{
+    const c=C[+b.dataset.i], r=ratings[c.id];
+    b.querySelector(".r").textContent=r?(r.r>0?"👍":r.r<0?"👎":""):"";
+    const show=passes(c)||+b.dataset.i===cur; b.classList.toggle("hide",!show); any=any||show;
+    b.classList.toggle("on",+b.dataset.i===cur);
+  });
+  document.querySelectorAll(".group").forEach(g=>g.style.display=g.querySelector(".cue:not(.hide)")?"":"none");
+  $("empty").style.display=any?"none":"block";
+  document.querySelectorAll(".chip").forEach(b=>b.classList.toggle("on",b.dataset.f===filter));
+}
+
+/* ---------- now playing ---------- */
+function show(){
+  const c=clip(); if(!c)return;
+  const vis=visible(), p=vis.indexOf(c);
+  $("count").textContent=p>=0?(p+1)+" / "+vis.length:"Rated";
+  $("range").textContent=mmss(c.s)+"–"+mmss(c.e);
+  $("src").textContent=vName(c);
+  $("title").textContent=(c.star?"★ ":"")+c.t;
+  $("why").textContent=c.d;
+  $("yt").href=ytUrl(c);
+  const r=ratings[c.id]||{};
+  $("up").classList.toggle("on",r.r>0);
+  $("down").classList.toggle("on",r.r<0);
+  $("note").value=r.note||"";
+  $("wholeTag").classList.toggle("on",whole);
+  $("whole").textContent=whole?"Clip only":"Whole";
+  store.set("cur",c.id);
+  refreshList();
+}
+function load(i,autoplay=true){
+  if(!C.length)return;
+  cur=(i+C.length)%C.length; whole=false; armed=false; loadedAt=Date.now();
+  const c=clip(); show();
+  $("prog").style.width="0";
+  if(!ready)return;
+  if(autoplay) player.loadVideoById({videoId:c.v,startSeconds:c.s});
+  else player.cueVideoById({videoId:c.v,startSeconds:c.s});
+}
+function step(d){
+  const vis=visible();
+  if(!vis.length){toast("No more clips in this filter");return}
+  let p=vis.indexOf(clip());
+  if(p<0){ // current one was filtered out: go to the next visible after it
+    const after=vis.find(c=>C.indexOf(c)>cur);
+    p=after?vis.indexOf(after):0;
+    if(d<0)p=Math.max(0,p-1);
+  } else {
+    p+=d;
+    if(p>=vis.length){toast("That's the end of the reel");p=0}
+    if(p<0)p=vis.length-1;
+  }
+  load(C.indexOf(vis[p]));
+}
+
+/* ---------- ratings ---------- */
+function rate(val){
+  const c=clip(), r=ratings[c.id]||{};
+  r.r=(r.r===val)?0:val; r.at=new Date().toISOString().slice(0,10);
+  if(!r.r&&!r.note&&!r.whole)delete ratings[c.id]; else ratings[c.id]=r;
+  store.set("ratings",ratings); show();
+  if(val<0&&r.r<0&&$("skipBad").checked){toast("Noted, skipping");setTimeout(()=>step(1),500)}
+  else toast(r.r>0?"Noted: more like this":r.r<0?"Noted: less like this":"Rating cleared");
+}
+function saveNote(){
+  const c=clip(), v=$("note").value.trim(), r=ratings[c.id]||{};
+  if(v===(r.note||""))return;
+  r.note=v; r.at=new Date().toISOString().slice(0,10);
+  if(!r.r&&!r.note&&!r.whole)delete ratings[c.id]; else ratings[c.id]=r;
+  store.set("ratings",ratings); toast("Note saved");
+}
+function ratingsText(){
+  const rows=C.filter(c=>ratings[c.id]).map(c=>{
+    const r=ratings[c.id];
+    const mark=r.r>0?"👍":r.r<0?"👎":"•";
+    return mark+" "+c.t+" ["+c.id+"] from \""+vName(c)+"\""+(r.whole?" (watched the whole video)":"")+(r.note?" | note: "+r.note:"");
+  });
+  if(!rows.length)return "";
+  return "Clip Reel ratings ("+new Date().toLocaleDateString()+")\n"+rows.join("\n");
+}
+async function copyRatings(){
+  saveNote();
+  const t=ratingsText();
+  if(!t){toast("No ratings yet");return}
+  try{await navigator.clipboard.writeText(t);toast("Copied. Paste it into Claude")}
+  catch(e){$("sheetText").value=t;$("sheet").classList.add("on");$("sheetText").select()}
+}
+
+/* ---------- speed ---------- */
+function buildSpeeds(rates){
+  const box=$("speed"); box.querySelectorAll("button").forEach(b=>b.remove());
+  rates.filter(r=>r>=1).forEach(r=>{
+    const b=document.createElement("button"); b.textContent=r+"×"; b.dataset.r=r;
+    b.onclick=()=>{speed=r;store.set("speed",r);applySpeed()};
+    box.appendChild(b);
+  });
+  applySpeed();
+}
+function applySpeed(){
+  document.querySelectorAll("#speed button").forEach(b=>b.classList.toggle("on",+b.dataset.r===speed));
+  if(ready)try{player.setPlaybackRate(speed)}catch(e){}
+}
+
+/* ---------- player watch loop ---------- */
+setInterval(()=>{
+  if(!ready||!clip())return;
+  const c=clip(); let t=0, st=-1;
+  if(Date.now()-loadedAt<1500)return;
+  try{t=player.getCurrentTime()||0;st=player.getPlayerState()}catch(e){return}
+  if(st===1&&!armed){armed=true; if(Math.abs(t-c.s)>3)player.seekTo(c.s,true); applySpeed();}
+  if(whole){ const d=player.getDuration()||1; $("prog").style.width=(t/d*100)+"%"; return; }
+  $("prog").style.width=Math.max(0,Math.min(1,(t-c.s)/(c.e-c.s)))*100+"%";
+  if(st===1&&t>=c.e){ if($("auto").checked)step(1); else player.pauseVideo(); }
+},400);
+
+/* ---------- events ---------- */
+$("next").onclick=()=>{saveNote();step(1)};
+$("prev").onclick=()=>{saveNote();step(-1)};
+$("back10").onclick=()=>{if(ready)player.seekTo(Math.max(0,player.getCurrentTime()-10),true)};
+$("fwd10").onclick=()=>{if(ready)player.seekTo(player.getCurrentTime()+10,true)};
+$("play").onclick=()=>{if(!ready)return;player.getPlayerState()===1?player.pauseVideo():player.playVideo()};
+$("whole").onclick=()=>{
+  whole=!whole; const c=clip();
+  if(whole){const r=ratings[c.id]||{};r.whole=true;r.at=new Date().toISOString().slice(0,10);ratings[c.id]=r;store.set("ratings",ratings);toast("Whole video: no clip limits")}
+  else if(ready){player.seekTo(c.s,true)}
+  show();
+};
+$("up").onclick=()=>rate(1);
+$("down").onclick=()=>rate(-1);
+$("note").addEventListener("change",saveNote);
+$("note").addEventListener("keydown",e=>{if(e.key==="Enter")e.target.blur()});
+$("copy").onclick=copyRatings;
+$("sheetClose").onclick=()=>$("sheet").classList.remove("on");
+$("auto").onchange=e=>store.set("auto",e.target.checked);
+$("skipBad").onchange=e=>store.set("skipBad",e.target.checked);
+$("chips").onclick=e=>{const b=e.target.closest(".chip");if(!b)return;filter=b.dataset.f;store.set("filter",filter);show();};
+$("list").onclick=e=>{const b=e.target.closest(".cue");if(b){saveNote();load(+b.dataset.i)}};
+document.addEventListener("keydown",e=>{
+  if(e.target.matches("input,textarea"))return;
+  if(e.key==="n"||e.key==="ArrowRight")step(1);
+  if(e.key==="p"||e.key==="ArrowLeft")step(-1);
+});
+
+/* ---------- start ---------- */
+window.onYouTubeIframeAPIReady=()=>{
+  const c=clip();
+  player=new YT.Player("player",{
+    videoId:c?c.v:undefined,
+    playerVars:{start:c?c.s:0,rel:0,playsinline:1,modestbranding:1,controls:1},
+    events:{
+      onReady:()=>{ready=true;$("msg").hidden=true;
+        let rates=[1,1.25,1.5,1.75,2];try{const a=player.getAvailablePlaybackRates();if(a&&a.length)rates=a}catch(e){}
+        buildSpeeds(rates)},
+      onError:()=>{$("msg").hidden=false;$("msg").textContent="This video won't play here. Use “Open this moment on YouTube”, or press Next."}
+    }
+  });
+};
+
+fetch("clips.json?t="+Date.now()).then(r=>r.json()).then(d=>{
+  DATA=d; C=d.clips||[];
+  const saved=store.get("cur",null);
+  const i=C.findIndex(c=>c.id===saved);
+  cur=i>=0?i:0;
+  if(filter==="new"&&!visible().length)filter="all";
+  if(d.updated)$("updated").textContent="Clip list updated "+d.updated+" · "+C.length+" clips from "+Object.keys(d.videos||{}).length+" videos";
+  renderList(); show(); buildSpeeds([1,1.25,1.5,1.75,2]);
+  $("msg").textContent="Loading player…";
+  const s=document.createElement("script"); s.src="https://www.youtube.com/iframe_api";
+  s.onerror=()=>{$("msg").textContent="Couldn't load YouTube. Check your connection."};
+  document.head.appendChild(s);
+}).catch(()=>{$("msg").textContent="Couldn't load the clip list."});
+}
+</script>
+</body>
+</html>
