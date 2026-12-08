@@ -1,32 +1,32 @@
 {
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "source": "Watch Later",
  "order": [
-  "Xu2whggwwvA",
   "r6zP5jSjTiU",
-  "WbM7GP7QoEM",
   "jO3dhgsTjQw",
-  "A_5xGnBny0k"
+  "A_5xGnBny0k",
+  "Om5BiG1LgKI",
+  "5H5OfI5TF6Y",
+  "kV2gMk8bhN0",
+  "m-admaHRGPs",
+  "oj-afW1Ruak",
+  "J-VMdgX0qHc",
+  "2Ceccnycx4o",
+  "07MgNNTWOYk",
+  "W0xK2jxiIx4",
+  "nOJLZsh0QRY",
+  "qL5PtLVhsEk",
+  "beYZfK1ePF8",
+  "ZJREzslloDw",
+  "bfFz14OKeaE",
+  "eNfTeNfkkYU"
  ],
  "videos": {
-  "Xu2whggwwvA": {
-   "title": "The Accord SiR Gets New Race-Prepped H22 Motor (Part 4)",
-   "channel": "Larry Chen",
-   "mode": "clips",
-   "len": 2955
-  },
   "r6zP5jSjTiU": {
    "title": "This Free Tool Makes Fusion 360 Sketching So Much Easier",
    "channel": "Tyler Beck of Tech & Espresso",
    "mode": "clips",
    "len": 610
-  },
-  "WbM7GP7QoEM": {
-   "title": "Are Rogue Waves Real?",
-   "channel": "Veritasium",
-   "mode": "full",
-   "len": 1684,
-   "why": "Veritasium: always full"
   },
   "jO3dhgsTjQw": {
    "title": "Charley Boorman and Elspeth Beard: A Japanese Odyssey, Ep 1",
@@ -41,79 +41,101 @@
    "mode": "full",
    "len": 2247,
    "why": "Veritasium: always full"
+  },
+  "Om5BiG1LgKI": {
+   "title": "I went back to my old job to tear down their new 3D printer",
+   "channel": "Stuff Made Here",
+   "mode": "clips",
+   "len": 3223
+  },
+  "W0xK2jxiIx4": {
+   "title": "Metal 3D Printing Just Got 30x Cheaper",
+   "channel": "Strange Parts",
+   "mode": "clips",
+   "len": 2014
+  },
+  "qL5PtLVhsEk": {
+   "title": "Claude Controls My Robot Arm With Zero Training",
+   "channel": "Nikodem Bartnik",
+   "mode": "clips",
+   "len": 1529
+  },
+  "beYZfK1ePF8": {
+   "title": "Have you ever seen material removed like this?",
+   "channel": "TITANS of CNC MACHINING",
+   "mode": "clips",
+   "len": 716
+  },
+  "07MgNNTWOYk": {
+   "title": "Cordless Drill Conjures Up THREADS Out of NOTHING!",
+   "channel": "Manfred Welding",
+   "mode": "clips",
+   "len": 777
+  },
+  "ZJREzslloDw": {
+   "title": "3D Model Generation Is Getting Crazy - Hi3D",
+   "channel": "Let's Print",
+   "mode": "clips",
+   "len": 643
+  },
+  "kV2gMk8bhN0": {
+   "title": "Did a Subscriber Solve My Dump Bin Problem?",
+   "channel": "Josiah Fallaise",
+   "mode": "clips",
+   "len": 1173
+  },
+  "J-VMdgX0qHc": {
+   "title": "What We're Building in David Moore Engineering Right Now",
+   "channel": "David Moore Engineering",
+   "mode": "clips",
+   "len": 1118
+  },
+  "bfFz14OKeaE": {
+   "title": "Why Nobody Can Prove Cargo Sails Actually Save Fuel",
+   "channel": "Undecided with Matt Ferrell",
+   "mode": "clips",
+   "len": 900
+  },
+  "eNfTeNfkkYU": {
+   "title": "Which DIESEL Belongs in a HILUX? - M57 vs. 1KD",
+   "channel": "Built Not Bought",
+   "mode": "clips",
+   "len": 1575
+  },
+  "nOJLZsh0QRY": {
+   "title": "New Livery, Final Touches, Tuning, and Fireballs on the Accord SiR (Part 5)",
+   "channel": "Larry Chen",
+   "mode": "clips",
+   "len": 3144
+  },
+  "oj-afW1Ruak": {
+   "title": "This Classic M3 Is Actually a WILD Volvo in Disguise!",
+   "channel": "Liam Doran",
+   "mode": "clips",
+   "len": 2415
+  },
+  "5H5OfI5TF6Y": {
+   "title": "Mad Mike Showed Us What He's Been Hiding…",
+   "channel": "James Deane",
+   "mode": "clips",
+   "len": 2858
+  },
+  "m-admaHRGPs": {
+   "title": "Why Earbuds Are Harder to Design Than You Think | Master & Dynamic",
+   "channel": "Autodesk Fusion",
+   "mode": "full",
+   "len": 232,
+   "why": "Short: plays in full"
+  },
+  "2Ceccnycx4o": {
+   "title": "'These images could completely change our assumptions on the universe'",
+   "channel": "Sky News",
+   "mode": "full",
+   "len": 433,
+   "why": "Short: plays in full"
   }
  },
  "items": [
-  {
-   "id": "Xu2whggwwvA@0i",
-   "v": "Xu2whggwwvA",
-   "s": 0,
-   "e": 27,
-   "kind": "intro",
-   "star": false,
-   "t": "Intro",
-   "d": "The race-built H22 arrives (dumped on the roadside) and the plan for Part 4."
-  },
-  {
-   "id": "Xu2whggwwvA@622",
-   "v": "Xu2whggwwvA",
-   "s": 622,
-   "e": 699,
-   "kind": "clip",
-   "star": true,
-   "t": "3D-printed fuel rail spacers",
-   "d": "A friend printed spacers with a centring lip so the rail sits exactly right."
-  },
-  {
-   "id": "Xu2whggwwvA@1263",
-   "v": "Xu2whggwwvA",
-   "s": 1263,
-   "e": 1335,
-   "kind": "clip",
-   "star": false,
-   "t": "Compression fitting on a hard line",
-   "d": "Pipe cutter, a brass olive and two nuts make a sealed joint."
-  },
-  {
-   "id": "Xu2whggwwvA@1665",
-   "v": "Xu2whggwwvA",
-   "s": 1665,
-   "e": 1700,
-   "kind": "clip",
-   "star": false,
-   "t": "Radiator with swappable ports",
-   "d": "Made for two cars, so the outlets can move to either side."
-  },
-  {
-   "id": "Xu2whggwwvA@2037",
-   "v": "Xu2whggwwvA",
-   "s": 2037,
-   "e": 2085,
-   "kind": "clip",
-   "star": true,
-   "t": "Hydraulic handbrake from a lever",
-   "d": "A mechanical pull is converted into hydraulic pressure at the rear calipers."
-  },
-  {
-   "id": "Xu2whggwwvA@2329",
-   "v": "Xu2whggwwvA",
-   "s": 2329,
-   "e": 2384,
-   "kind": "clip",
-   "star": false,
-   "t": "Foam seal tape and dry-ice blasting",
-   "d": "Small details: sealing cable holes and cleaning a gearbox with dry ice."
-  },
-  {
-   "id": "Xu2whggwwvA@2602",
-   "v": "Xu2whggwwvA",
-   "s": 2602,
-   "e": 2660,
-   "kind": "clip",
-   "star": true,
-   "t": "Quarter-turn engine connector",
-   "d": "A mil-spec plug: one twist and the whole engine harness disconnects."
-  },
   {
    "id": "r6zP5jSjTiU@0i",
    "v": "r6zP5jSjTiU",
@@ -183,66 +205,6 @@
    "star": true,
    "t": "Find what's not constrained",
    "d": "One click shows every point that can still move, so you can fully define the sketch."
-  },
-  {
-   "id": "WbM7GP7QoEM@411c",
-   "v": "WbM7GP7QoEM",
-   "s": 411,
-   "e": null,
-   "kind": "chapter",
-   "star": false,
-   "t": "Why giant waves are rare",
-   "d": "Stones on a table show how energy prefers to spread out."
-  },
-  {
-   "id": "WbM7GP7QoEM@755c",
-   "v": "WbM7GP7QoEM",
-   "s": 755,
-   "e": null,
-   "kind": "chapter",
-   "star": false,
-   "t": "Seeing water move in circles",
-   "d": "Oil droplet tracers show the circular motion inside a wave."
-  },
-  {
-   "id": "WbM7GP7QoEM@968c",
-   "v": "WbM7GP7QoEM",
-   "s": 968,
-   "e": null,
-   "kind": "chapter",
-   "star": false,
-   "t": "Chasing a soliton on a bike",
-   "d": "A wave that rolls on without shrinking or slowing down."
-  },
-  {
-   "id": "WbM7GP7QoEM@1034c",
-   "v": "WbM7GP7QoEM",
-   "s": 1034,
-   "e": null,
-   "kind": "chapter",
-   "star": true,
-   "t": "Making a rogue wave on purpose",
-   "d": "Short waves first, long ones after, so they all arrive at one spot together."
-  },
-  {
-   "id": "WbM7GP7QoEM@1298c",
-   "v": "WbM7GP7QoEM",
-   "s": 1298,
-   "e": null,
-   "kind": "chapter",
-   "star": true,
-   "t": "Two storms crossing",
-   "d": "A checkerboard sea pushes past the breaking limit; focusing from every direction makes a 35 m wave."
-  },
-  {
-   "id": "WbM7GP7QoEM@1441c",
-   "v": "WbM7GP7QoEM",
-   "s": 1441,
-   "e": null,
-   "kind": "chapter",
-   "star": false,
-   "t": "Rogue waves in fibre optics",
-   "d": "The same physics happens to light in glass."
   },
   {
    "id": "jO3dhgsTjQw@536c",
@@ -333,10 +295,898 @@
    "star": false,
    "t": "Fly-by-wire saves an unflyable shape",
    "d": "The computer makes tiny corrections many times a second."
+  },
+  {
+   "id": "Om5BiG1LgKI@0i",
+   "v": "Om5BiG1LgKI",
+   "s": 0,
+   "e": 68,
+   "kind": "intro",
+   "star": false,
+   "t": "Intro",
+   "d": "Shane and his old Formlabs colleagues tear down their new, cheaper resin printer: four hours boiled down."
+  },
+  {
+   "id": "Om5BiG1LgKI@68",
+   "v": "Om5BiG1LgKI",
+   "s": 68,
+   "e": 135,
+   "kind": "clip",
+   "star": false,
+   "t": "How a resin printer works",
+   "d": "Light cures a thin layer, the platform peels it off the film, repeat."
+  },
+  {
+   "id": "Om5BiG1LgKI@444",
+   "v": "Om5BiG1LgKI",
+   "s": 444,
+   "e": 540,
+   "kind": "clip",
+   "star": false,
+   "t": "Magnets hidden in the build plate",
+   "d": "Rows of magnets on flex springs so the plate drops in and holds under print forces."
+  },
+  {
+   "id": "Om5BiG1LgKI@684",
+   "v": "Om5BiG1LgKI",
+   "s": 684,
+   "e": 800,
+   "kind": "clip",
+   "star": true,
+   "t": "Tensioning the tank film",
+   "d": "A pneumatic fixture stretches every film to a set tension, and a machine pokes each tank to check it."
+  },
+  {
+   "id": "Om5BiG1LgKI@950",
+   "v": "Om5BiG1LgKI",
+   "s": 950,
+   "e": 1025,
+   "kind": "clip",
+   "star": false,
+   "t": "Two cheap rails beat one stiff one",
+   "d": "Swapping one expensive linear rail for two smaller ones to resist twisting."
+  },
+  {
+   "id": "Om5BiG1LgKI@1455",
+   "v": "Om5BiG1LgKI",
+   "s": 1455,
+   "e": 1610,
+   "kind": "clip",
+   "star": true,
+   "t": "A load cell that feels every peel",
+   "d": "Strain gauges in a machined beam measure print forces, with a second gauge to cancel temperature drift."
+  },
+  {
+   "id": "Om5BiG1LgKI@1925",
+   "v": "Om5BiG1LgKI",
+   "s": 1925,
+   "e": 2040,
+   "kind": "clip",
+   "star": true,
+   "t": "Fins that force air through the heatsink",
+   "d": "Why lots of small holes and ribs beat one big vent for cooling."
+  },
+  {
+   "id": "Om5BiG1LgKI@2192",
+   "v": "Om5BiG1LgKI",
+   "s": 2192,
+   "e": 2320,
+   "kind": "clip",
+   "star": false,
+   "t": "Quartz lenses over the LEDs",
+   "d": "Collimating the light so the image stays sharp at the resin."
+  },
+  {
+   "id": "Om5BiG1LgKI@2462",
+   "v": "Om5BiG1LgKI",
+   "s": 2462,
+   "e": 2560,
+   "kind": "clip",
+   "star": true,
+   "t": "Dimples that break the vacuum",
+   "d": "Tiny lenses on the screen stop the film sucking down like on flat glass."
+  },
+  {
+   "id": "Om5BiG1LgKI@3027",
+   "v": "Om5BiG1LgKI",
+   "s": 3027,
+   "e": 3110,
+   "kind": "clip",
+   "star": false,
+   "t": "Why molded parts need 'actions'",
+   "d": "How a hex grid gets out of an injection mold."
+  },
+  {
+   "id": "W0xK2jxiIx4@0i",
+   "v": "W0xK2jxiIx4",
+   "s": 0,
+   "e": 68,
+   "kind": "intro",
+   "star": false,
+   "t": "Intro",
+   "d": "Scotty visits a Chinese startup claiming a desktop metal printer that's far cheaper, cleaner and safer."
+  },
+  {
+   "id": "W0xK2jxiIx4@68",
+   "v": "W0xK2jxiIx4",
+   "s": 68,
+   "e": 190,
+   "kind": "clip",
+   "star": true,
+   "t": "As-printed metal parts",
+   "d": "Stainless and copper straight off the machine with surprisingly smooth finishes."
+  },
+  {
+   "id": "W0xK2jxiIx4@367",
+   "v": "W0xK2jxiIx4",
+   "s": 367,
+   "e": 435,
+   "kind": "clip",
+   "star": true,
+   "t": "Metal powder in a cartridge",
+   "d": "Sealed cartridges you plug in like a photocopier toner, so no loose powder."
+  },
+  {
+   "id": "W0xK2jxiIx4@435",
+   "v": "W0xK2jxiIx4",
+   "s": 435,
+   "e": 530,
+   "kind": "clip",
+   "star": false,
+   "t": "Nitrogen and the recoater",
+   "d": "A built-in nitrogen generator drops oxygen to 0.01% before the laser starts."
+  },
+  {
+   "id": "W0xK2jxiIx4@608",
+   "v": "W0xK2jxiIx4",
+   "s": 608,
+   "e": 760,
+   "kind": "clip",
+   "star": true,
+   "t": "Getting the part out safely",
+   "d": "An airlock door and a wet 'mud' trick keep the powder out of the room."
+  },
+  {
+   "id": "W0xK2jxiIx4@779",
+   "v": "W0xK2jxiIx4",
+   "s": 779,
+   "e": 830,
+   "kind": "clip",
+   "star": false,
+   "t": "Supports that snap off by hand",
+   "d": "No wire EDM needed to free the parts."
+  },
+  {
+   "id": "W0xK2jxiIx4@1101",
+   "v": "W0xK2jxiIx4",
+   "s": 1101,
+   "e": 1170,
+   "kind": "clip",
+   "star": false,
+   "t": "Scan paths that stop warping",
+   "d": "Their slicer picks laser directions to limit heat distortion."
+  },
+  {
+   "id": "W0xK2jxiIx4@1335",
+   "v": "W0xK2jxiIx4",
+   "s": 1335,
+   "e": 1450,
+   "kind": "clip",
+   "star": false,
+   "t": "Printing with welding wire",
+   "d": "Their big machines melt wire with a laser, like FDM in metal."
+  },
+  {
+   "id": "W0xK2jxiIx4@1688",
+   "v": "W0xK2jxiIx4",
+   "s": 1688,
+   "e": 1810,
+   "kind": "clip",
+   "star": true,
+   "t": "Specs and price",
+   "d": "Under US$10k with the nitrogen generator; a small part costs about $5 in powder."
+  },
+  {
+   "id": "qL5PtLVhsEk@0i",
+   "v": "qL5PtLVhsEk",
+   "s": 0,
+   "e": 67,
+   "kind": "intro",
+   "star": false,
+   "t": "Intro",
+   "d": "Instead of training a robot model for every task, he lets an AI agent drive the arm directly."
+  },
+  {
+   "id": "qL5PtLVhsEk@67",
+   "v": "qL5PtLVhsEk",
+   "s": 67,
+   "e": 137,
+   "kind": "clip",
+   "star": false,
+   "t": "Building it with Claude Code",
+   "d": "Claude writes the software, then uses it to control a simulated arm."
+  },
+  {
+   "id": "qL5PtLVhsEk@137",
+   "v": "qL5PtLVhsEk",
+   "s": 137,
+   "e": 232,
+   "kind": "clip",
+   "star": true,
+   "t": "First try: cube in the bowl",
+   "d": "The agent finds objects with the cameras and stacks cubes in the right order."
+  },
+  {
+   "id": "qL5PtLVhsEk@302",
+   "v": "qL5PtLVhsEk",
+   "s": 302,
+   "e": 400,
+   "kind": "clip",
+   "star": false,
+   "t": "Sorting what's edible, spelling ROBOT",
+   "d": "Reasoning about what it sees, then arranging letters."
+  },
+  {
+   "id": "qL5PtLVhsEk@630",
+   "v": "qL5PtLVhsEk",
+   "s": 630,
+   "e": 700,
+   "kind": "clip",
+   "star": true,
+   "t": "Using objects as tools",
+   "d": "It pushes blocks with other blocks to finish the job."
+  },
+  {
+   "id": "qL5PtLVhsEk@858",
+   "v": "qL5PtLVhsEk",
+   "s": 858,
+   "e": 1010,
+   "kind": "clip",
+   "star": true,
+   "t": "Real arm: tidies bricks first try",
+   "d": "Sorts bricks into bins, adjusting its grip after a note about force."
+  },
+  {
+   "id": "qL5PtLVhsEk@1050",
+   "v": "qL5PtLVhsEk",
+   "s": 1050,
+   "e": 1130,
+   "kind": "clip",
+   "star": false,
+   "t": "Writes a word on its own",
+   "d": "Picks letters and spells ROCKS for under a dollar."
+  },
+  {
+   "id": "qL5PtLVhsEk@1150",
+   "v": "qL5PtLVhsEk",
+   "s": 1150,
+   "e": 1210,
+   "kind": "clip",
+   "star": false,
+   "t": "Fixing an overheating motor",
+   "d": "Claude reads past sessions and adds rests so the servo stops cutting out."
+  },
+  {
+   "id": "qL5PtLVhsEk@1345",
+   "v": "qL5PtLVhsEk",
+   "s": 1345,
+   "e": 1440,
+   "kind": "clip",
+   "star": true,
+   "t": "Notices it failed and tries again",
+   "d": "Sees the domino run didn't fall and pushes it again with the wrist camera."
+  },
+  {
+   "id": "beYZfK1ePF8@0i",
+   "v": "beYZfK1ePF8",
+   "s": 0,
+   "e": 29,
+   "kind": "intro",
+   "star": false,
+   "t": "Intro",
+   "d": "A tool grinder that uses a laser instead of a grinding wheel to shape diamond (PCD) cutting tools."
+  },
+  {
+   "id": "beYZfK1ePF8@29",
+   "v": "beYZfK1ePF8",
+   "s": 29,
+   "e": 115,
+   "kind": "clip",
+   "star": false,
+   "t": "Three live cameras inside",
+   "d": "Watch the cut from any angle on the control panel, with dust extraction for the diamond."
+  },
+  {
+   "id": "beYZfK1ePF8@218",
+   "v": "beYZfK1ePF8",
+   "s": 218,
+   "e": 340,
+   "kind": "clip",
+   "star": true,
+   "t": "A laser carving a diamond insert",
+   "d": "Roughing out cutting teeth with no wheel touching the part."
+  },
+  {
+   "id": "beYZfK1ePF8@338",
+   "v": "beYZfK1ePF8",
+   "s": 338,
+   "e": 413,
+   "kind": "clip",
+   "star": true,
+   "t": "Through the diamond, into carbide",
+   "d": "The laser ramps up power and the carbide glows red hot."
+  },
+  {
+   "id": "beYZfK1ePF8@441",
+   "v": "beYZfK1ePF8",
+   "s": 441,
+   "e": 535,
+   "kind": "clip",
+   "star": false,
+   "t": "Laser-cut protective edge",
+   "d": "A cylindrical margin strengthens the tiny cutting edge."
+  },
+  {
+   "id": "beYZfK1ePF8@622",
+   "v": "beYZfK1ePF8",
+   "s": 622,
+   "e": 650,
+   "kind": "clip",
+   "star": false,
+   "t": "Swap the laser by one fibre",
+   "d": "The whole laser source changes by unplugging one cable."
+  },
+  {
+   "id": "07MgNNTWOYk@0i",
+   "v": "07MgNNTWOYk",
+   "s": 0,
+   "e": 27,
+   "kind": "intro",
+   "star": false,
+   "t": "Intro",
+   "d": "Load-bearing threads in thin sheet metal with just a cordless drill."
+  },
+  {
+   "id": "07MgNNTWOYk@27",
+   "v": "07MgNNTWOYk",
+   "s": 27,
+   "e": 113,
+   "kind": "clip",
+   "star": true,
+   "t": "Flow drilling: threads from thin sheet",
+   "d": "Friction melts the metal into a collar thick enough to thread. Bits cost about €40."
+  },
+  {
+   "id": "07MgNNTWOYk@143",
+   "v": "07MgNNTWOYk",
+   "s": 143,
+   "e": 196,
+   "kind": "clip",
+   "star": true,
+   "t": "Thread former instead of a tap",
+   "d": "Forming the thread pushes metal aside instead of cutting it away, so it stays strong."
+  },
+  {
+   "id": "07MgNNTWOYk@254",
+   "v": "07MgNNTWOYk",
+   "s": 254,
+   "e": 340,
+   "kind": "clip",
+   "star": true,
+   "t": "Doing it with a cordless drill",
+   "d": "Pilot hole, oil, lots of pressure, and it works in 1.2 mm sheet."
+  },
+  {
+   "id": "07MgNNTWOYk@431",
+   "v": "07MgNNTWOYk",
+   "s": 431,
+   "e": 540,
+   "kind": "clip",
+   "star": false,
+   "t": "Where it struggles",
+   "d": "2 mm tube is hard work; a 4 mm pilot hole fixes it."
+  },
+  {
+   "id": "07MgNNTWOYk@726",
+   "v": "07MgNNTWOYk",
+   "s": 726,
+   "e": 780,
+   "kind": "clip",
+   "star": false,
+   "t": "Collar or no collar",
+   "d": "Pick bits that leave a collar for more thread."
+  },
+  {
+   "id": "ZJREzslloDw@0i",
+   "v": "ZJREzslloDw",
+   "s": 0,
+   "e": 31,
+   "kind": "intro",
+   "star": false,
+   "t": "Intro",
+   "d": "An AI tool that turns one image into a detailed 3D model you can print."
+  },
+  {
+   "id": "ZJREzslloDw@31",
+   "v": "ZJREzslloDw",
+   "s": 31,
+   "e": 85,
+   "kind": "clip",
+   "star": false,
+   "t": "How the generator works",
+   "d": "Image or text in, settings for quality and geometry."
+  },
+  {
+   "id": "ZJREzslloDw@208",
+   "v": "ZJREzslloDw",
+   "s": 208,
+   "e": 265,
+   "kind": "clip",
+   "star": true,
+   "t": "Test: nuclear reactor cutaway",
+   "d": "Thin fuel rods and inner structure handled surprisingly well."
+  },
+  {
+   "id": "ZJREzslloDw@318",
+   "v": "ZJREzslloDw",
+   "s": 318,
+   "e": 345,
+   "kind": "clip",
+   "star": false,
+   "t": "Minutes, not hours",
+   "d": "Models in about 5 minutes for under a cent each."
+  },
+  {
+   "id": "ZJREzslloDw@523",
+   "v": "ZJREzslloDw",
+   "s": 523,
+   "e": 600,
+   "kind": "clip",
+   "star": true,
+   "t": "Multicolour and split-to-print",
+   "d": "It splits models into printable parts and colours for your slicer."
+  },
+  {
+   "id": "ZJREzslloDw@607",
+   "v": "ZJREzslloDw",
+   "s": 607,
+   "e": 641,
+   "kind": "clip",
+   "star": false,
+   "t": "From a sentence to a printed mug",
+   "d": "Text to model to print."
+  },
+  {
+   "id": "kV2gMk8bhN0@0i",
+   "v": "kV2gMk8bhN0",
+   "s": 0,
+   "e": 66,
+   "kind": "intro",
+   "star": false,
+   "t": "Intro",
+   "d": "His tipping-bin latch didn't work well, so subscribers designed better ones in Fusion."
+  },
+  {
+   "id": "kV2gMk8bhN0@215",
+   "v": "kV2gMk8bhN0",
+   "s": 215,
+   "e": 330,
+   "kind": "clip",
+   "star": true,
+   "t": "A simple self-resetting latch",
+   "d": "Bump releases it, rolling back relatches it: few parts."
+  },
+  {
+   "id": "kV2gMk8bhN0@330",
+   "v": "kV2gMk8bhN0",
+   "s": 330,
+   "e": 420,
+   "kind": "clip",
+   "star": false,
+   "t": "Why one-sided latches fail",
+   "d": "The bin can twist when only one side is held."
+  },
+  {
+   "id": "kV2gMk8bhN0@574",
+   "v": "kV2gMk8bhN0",
+   "s": 574,
+   "e": 664,
+   "kind": "clip",
+   "star": false,
+   "t": "Spring latch needs a steeper hook",
+   "d": "Small geometry changes decide whether it relatches."
+  },
+  {
+   "id": "kV2gMk8bhN0@1003",
+   "v": "kV2gMk8bhN0",
+   "s": 1003,
+   "e": 1135,
+   "kind": "clip",
+   "star": true,
+   "t": "Outside-the-box winner",
+   "d": "An unusual mechanism that works with the cut-out-only rule."
+  },
+  {
+   "id": "J-VMdgX0qHc@0i",
+   "v": "J-VMdgX0qHc",
+   "s": 0,
+   "e": 33,
+   "kind": "intro",
+   "star": false,
+   "t": "Intro",
+   "d": "A walk around an engine machine shop: what's on every machine this week."
+  },
+  {
+   "id": "J-VMdgX0qHc@33",
+   "v": "J-VMdgX0qHc",
+   "s": 33,
+   "e": 100,
+   "kind": "clip",
+   "star": false,
+   "t": "5-axis machining a Jaguar block",
+   "d": "Robert running the big CNC on a V12 block."
+  },
+  {
+   "id": "J-VMdgX0qHc@100",
+   "v": "J-VMdgX0qHc",
+   "s": 100,
+   "e": 200,
+   "kind": "clip",
+   "star": false,
+   "t": "Line boring and cap grinding",
+   "d": "Moving all the bottom-end machines into one area."
+  },
+  {
+   "id": "J-VMdgX0qHc@202",
+   "v": "J-VMdgX0qHc",
+   "s": 202,
+   "e": 275,
+   "kind": "clip",
+   "star": true,
+   "t": "Why torque plates matter",
+   "d": "Bolting a plate on to mimic the head's stress before honing."
+  },
+  {
+   "id": "J-VMdgX0qHc@290",
+   "v": "J-VMdgX0qHc",
+   "s": 290,
+   "e": 470,
+   "kind": "clip",
+   "star": true,
+   "t": "Fixing a pulled head stud",
+   "d": "Drill jig, thread repair and trial-torquing with old gaskets."
+  },
+  {
+   "id": "J-VMdgX0qHc@577",
+   "v": "J-VMdgX0qHc",
+   "s": 577,
+   "e": 640,
+   "kind": "clip",
+   "star": false,
+   "t": "Dialling in a new hone",
+   "d": "Same diamonds, different machine, different finish."
+  },
+  {
+   "id": "bfFz14OKeaE@0i",
+   "v": "bfFz14OKeaE",
+   "s": 0,
+   "e": 38,
+   "kind": "intro",
+   "star": false,
+   "t": "Intro",
+   "d": "Over 100 cargo ships now use wind assist. Do the fuel savings hold up?"
+  },
+  {
+   "id": "bfFz14OKeaE@100",
+   "v": "bfFz14OKeaE",
+   "s": 100,
+   "e": 170,
+   "kind": "clip",
+   "star": true,
+   "t": "How a wing sail pulls a ship",
+   "d": "Lift turned on its side drives the ship forward."
+  },
+  {
+   "id": "bfFz14OKeaE@272",
+   "v": "bfFz14OKeaE",
+   "s": 272,
+   "e": 330,
+   "kind": "clip",
+   "star": false,
+   "t": "Rotor sails: 8 years of data",
+   "d": "Spinning cylinders and what long-term numbers show."
+  },
+  {
+   "id": "bfFz14OKeaE@433",
+   "v": "bfFz14OKeaE",
+   "s": 433,
+   "e": 500,
+   "kind": "clip",
+   "star": false,
+   "t": "Solid sails and a 78% claim",
+   "d": "Why one leg of one voyage isn't proof."
+  },
+  {
+   "id": "bfFz14OKeaE@500",
+   "v": "bfFz14OKeaE",
+   "s": 500,
+   "e": 568,
+   "kind": "clip",
+   "star": true,
+   "t": "Why savings are so hard to measure",
+   "d": "Weather and routes change, so there's no clean baseline."
+  },
+  {
+   "id": "bfFz14OKeaE@620",
+   "v": "bfFz14OKeaE",
+   "s": 620,
+   "e": 700,
+   "kind": "clip",
+   "star": false,
+   "t": "Japan tried this in the 1980s",
+   "d": "Sail-assisted cargo ships saved 8–10% back then."
+  },
+  {
+   "id": "eNfTeNfkkYU@0i",
+   "v": "eNfTeNfkkYU",
+   "s": 0,
+   "e": 42,
+   "kind": "intro",
+   "star": false,
+   "t": "Intro",
+   "d": "Two modified Hiluxes on a Fraser Island trip, and a diesel conversion head-to-head."
+  },
+  {
+   "id": "eNfTeNfkkYU@603",
+   "v": "eNfTeNfkkYU",
+   "s": 603,
+   "e": 770,
+   "kind": "clip",
+   "star": true,
+   "t": "BMW M57 vs Toyota 1KD in a Hilux",
+   "d": "What each conversion took and the power and torque they make."
+  },
+  {
+   "id": "eNfTeNfkkYU@770",
+   "v": "eNfTeNfkkYU",
+   "s": 770,
+   "e": 900,
+   "kind": "clip",
+   "star": false,
+   "t": "Driving each other's trucks",
+   "d": "How the swaps feel on the road."
+  },
+  {
+   "id": "eNfTeNfkkYU@1360",
+   "v": "eNfTeNfkkYU",
+   "s": 1360,
+   "e": 1500,
+   "kind": "clip",
+   "star": true,
+   "t": "Adapters and donor-car costs",
+   "d": "Where the parts came from and what an X5 donor costs."
+  },
+  {
+   "id": "nOJLZsh0QRY@0i",
+   "v": "nOJLZsh0QRY",
+   "s": 0,
+   "e": 44,
+   "kind": "intro",
+   "star": false,
+   "t": "Intro",
+   "d": "The Accord is running; now livery, tuning and final details before the show."
+  },
+  {
+   "id": "nOJLZsh0QRY@125",
+   "v": "nOJLZsh0QRY",
+   "s": 125,
+   "e": 170,
+   "kind": "clip",
+   "star": true,
+   "t": "3D-scanned intercooler pipes",
+   "d": "Piping made to fit from a scan of the engine bay."
+  },
+  {
+   "id": "nOJLZsh0QRY@457",
+   "v": "nOJLZsh0QRY",
+   "s": 457,
+   "e": 560,
+   "kind": "clip",
+   "star": false,
+   "t": "Exhaust through the hood",
+   "d": "Cutting a rare OEM hood for exit pipes and making plates."
+  },
+  {
+   "id": "nOJLZsh0QRY@1023",
+   "v": "nOJLZsh0QRY",
+   "s": 1023,
+   "e": 1070,
+   "kind": "clip",
+   "star": false,
+   "t": "Coffee-can catch can",
+   "d": "A 7-Eleven can becomes the oil catch can."
+  },
+  {
+   "id": "nOJLZsh0QRY@1595",
+   "v": "nOJLZsh0QRY",
+   "s": 1595,
+   "e": 1720,
+   "kind": "clip",
+   "star": true,
+   "t": "Dyno day: 420 hp and flames",
+   "d": "Tuning on the dyno with anti-lag fireballs."
+  },
+  {
+   "id": "nOJLZsh0QRY@2345",
+   "v": "nOJLZsh0QRY",
+   "s": 2345,
+   "e": 2560,
+   "kind": "clip",
+   "star": false,
+   "t": "Custom centre-lock style caps",
+   "d": "Taiwan-made wheel caps held on with a pin."
+  },
+  {
+   "id": "nOJLZsh0QRY@2700",
+   "v": "nOJLZsh0QRY",
+   "s": 2700,
+   "e": 2880,
+   "kind": "clip",
+   "star": false,
+   "t": "AI-controlled RGBW lighting",
+   "d": "Say a colour scheme and the car's lights follow."
+  },
+  {
+   "id": "oj-afW1Ruak@0i",
+   "v": "oj-afW1Ruak",
+   "s": 0,
+   "e": 41,
+   "kind": "intro",
+   "star": false,
+   "t": "Intro",
+   "d": "An E30 M3 rallycross car with a Volvo engine, tested in Portugal."
+  },
+  {
+   "id": "oj-afW1Ruak@217",
+   "v": "oj-afW1Ruak",
+   "s": 217,
+   "e": 345,
+   "kind": "clip",
+   "star": true,
+   "t": "Volvo five-cylinder in a BMW",
+   "d": "A 3.2-litre with pistons over 100 mm bore, mounted far back."
+  },
+  {
+   "id": "oj-afW1Ruak@345",
+   "v": "oj-afW1Ruak",
+   "s": 345,
+   "e": 470,
+   "kind": "clip",
+   "star": false,
+   "t": "Volvo live axle and lead ballast",
+   "d": "What's BMW, what's Volvo, and weight bolted in the back."
+  },
+  {
+   "id": "oj-afW1Ruak@1485",
+   "v": "oj-afW1Ruak",
+   "s": 1485,
+   "e": 1700,
+   "kind": "clip",
+   "star": true,
+   "t": "Simon's 700 hp M3",
+   "d": "Sequential box and a rear-mounted layout."
+  },
+  {
+   "id": "oj-afW1Ruak@2065",
+   "v": "oj-afW1Ruak",
+   "s": 2065,
+   "e": 2260,
+   "kind": "clip",
+   "star": true,
+   "t": "The 'wheelie machine' Starlet",
+   "d": "A tiny 2-litre turbo car with clever packaging."
+  },
+  {
+   "id": "5H5OfI5TF6Y@0i",
+   "v": "5H5OfI5TF6Y",
+   "s": 0,
+   "e": 88,
+   "kind": "intro",
+   "star": false,
+   "t": "Intro",
+   "d": "James Deane visits Mad Mike's HQ in New Zealand ahead of a drift weekend."
+  },
+  {
+   "id": "5H5OfI5TF6Y@88",
+   "v": "5H5OfI5TF6Y",
+   "s": 88,
+   "e": 170,
+   "kind": "clip",
+   "star": false,
+   "t": "An old F1 car turned rotary drifter",
+   "d": "Mike's latest project."
+  },
+  {
+   "id": "5H5OfI5TF6Y@598",
+   "v": "5H5OfI5TF6Y",
+   "s": 598,
+   "e": 680,
+   "kind": "clip",
+   "star": true,
+   "t": "Hearing a five-rotor",
+   "d": "Sounds like an old F1 car, plus the huge tyres it runs."
+  },
+  {
+   "id": "5H5OfI5TF6Y@1748",
+   "v": "5H5OfI5TF6Y",
+   "s": 1748,
+   "e": 1830,
+   "kind": "clip",
+   "star": false,
+   "t": "The most terrifying car to sit in",
+   "d": "A wild rotary build up close."
+  },
+  {
+   "id": "5H5OfI5TF6Y@2345",
+   "v": "5H5OfI5TF6Y",
+   "s": 2345,
+   "e": 2420,
+   "kind": "clip",
+   "star": false,
+   "t": "Building an activation car",
+   "d": "A car built in 8 days for hot laps, with a big steering-angle kit."
+  },
+  {
+   "id": "m-admaHRGPs@63c",
+   "v": "m-admaHRGPs",
+   "s": 63,
+   "e": null,
+   "kind": "chapter",
+   "star": false,
+   "t": "Designing for fit and comfort",
+   "d": "Ergonomics on the MW8 earbuds."
+  },
+  {
+   "id": "m-admaHRGPs@127c",
+   "v": "m-admaHRGPs",
+   "s": 127,
+   "e": null,
+   "kind": "chapter",
+   "star": true,
+   "t": "Tiny tweaks, 3D prints and ear scans",
+   "d": "Testing fit in Fusion with simulated ears."
+  },
+  {
+   "id": "2Ceccnycx4o@0c",
+   "v": "2Ceccnycx4o",
+   "s": 0,
+   "e": null,
+   "kind": "chapter",
+   "star": false,
+   "t": "Billion-pixel first images",
+   "d": "The Roman Space Telescope's first look."
+  },
+  {
+   "id": "2Ceccnycx4o@374c",
+   "v": "2Ceccnycx4o",
+   "s": 374,
+   "e": null,
+   "kind": "chapter",
+   "star": true,
+   "t": "Blocking starlight to see planets",
+   "d": "The coronagraph: seeing a firefly next to a light bulb."
   }
  ],
  "skipped": {
   "IpSKXAw0b-Y": "Members-only video",
-  "8p9Ba2fvizM": "Not tools or tech (VICE documentary)"
+  "O2sjxymjbew": "F1 chat, no tools or tech",
+  "OLfv3upnte4": "News",
+  "Hybk7vrdnRM": "News",
+  "wmrDPz2UxVE": "News",
+  "ZK0IG0yUvSk": "Celebrity chat",
+  "BkirOKmzZV0": "News",
+  "Q0imy1OJQh8": "News",
+  "U8Ce3UIX1zw": "News",
+  "7BJ2-jV7aBs": "Lifestyle, no tools or tech"
  }
 }
