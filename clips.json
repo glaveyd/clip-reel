@@ -2,23 +2,13 @@
  "updated": "2026-12-14",
  "source": "Watch Later",
  "order": [
-  "Qltb4iDnizw",
+  "sNILlMuEMt8",
   "JpR2IjQYBFo",
   "U-w8uEBRgHc",
   "0oZWsY41ye0",
-  "ZdqQHPIZ4m4",
-  "811n47rDR5s",
-  "abv1sWhdeZs",
-  "8KuTIdyss_Y",
-  "S7bRyBLei5w"
+  "rMONrcoFXGQ"
  ],
  "videos": {
-  "Qltb4iDnizw": {
-   "title": "A Pump With No Moving Parts",
-   "channel": "Steve Mould",
-   "mode": "clips",
-   "len": 738
-  },
   "JpR2IjQYBFo": {
    "title": "Claude Can Now Design Circuit Boards in Fusion",
    "channel": "Autodesk Fusion",
@@ -26,7 +16,7 @@
    "len": 121
   },
   "U-w8uEBRgHc": {
-   "title": "What Actually Decides How Powerful an Engine Is",
+   "title": "Making a More Powerful Engine",
    "channel": "New Mind",
    "mode": "clips",
    "len": 1768
@@ -37,108 +27,59 @@
    "mode": "clips",
    "len": 1162
   },
-  "ZdqQHPIZ4m4": {
-   "title": "Why Is Japan Spending $2.1 Billion to Protect This Rock?",
-   "channel": "InGenius by Veritasium",
-   "mode": "full",
-   "len": 2304,
-   "why": "Veritasium's team"
-  },
-  "811n47rDR5s": {
-   "title": "Praga Bohema - FIRST LOOK",
-   "channel": "B Sport",
+  "sNILlMuEMt8": {
+   "title": "AI 3D Models are Getting SUPER Cheap | 3D Printing Thousands of Parts Per Day | Slant Podast 185",
+   "channel": "Slant 3D",
    "mode": "clips",
-   "len": 308
+   "len": 2672
   },
-  "abv1sWhdeZs": {
-   "title": "You've never seen a 3d printer like this one",
-   "channel": "Strange Parts",
+  "rMONrcoFXGQ": {
+   "title": "Every Petrolhead's Dream: Inside the iLike Car Cave 🇮🇪",
+   "channel": "ToolzwithCarz and ILIKE",
    "mode": "clips",
-   "len": 2383
-  },
-  "8KuTIdyss_Y": {
-   "title": "From Mine To Magnet To Motor. The Engineering Of An EV Motor",
-   "channel": "Jeremy Fielding",
-   "mode": "clips",
-   "len": 1300
-  },
-  "S7bRyBLei5w": {
-   "title": "The Beginning: Shop Tour of the New LoriLab 2.0",
-   "channel": "LoriLab Shopworks",
-   "mode": "clips",
-   "len": 953
+   "len": 5229
   }
  },
  "items": [
   {
-   "id": "Qltb4iDnizw@0i",
-   "v": "Qltb4iDnizw",
+   "id": "sNILlMuEMt8@0i",
+   "v": "sNILlMuEMt8",
    "s": 0,
-   "e": 47,
+   "e": 34,
    "kind": "intro",
    "star": false,
    "t": "Intro",
-   "d": "Light on a block of polymer aerogel turns it into a slow but steady air pump."
+   "d": "Cheap AI 3D models, Markforged's limbo, and how to plan a billion-dollar company."
   },
   {
-   "id": "Qltb4iDnizw@47",
-   "v": "Qltb4iDnizw",
-   "s": 47,
-   "e": 99,
-   "kind": "clip",
-   "star": false,
-   "t": "The sealed-box puzzle",
-   "d": "Swap a wall of holes for aerogel and it pumps air in, holding the box above atmospheric pressure."
-  },
-  {
-   "id": "Qltb4iDnizw@99",
-   "v": "Qltb4iDnizw",
-   "s": 99,
-   "e": 180,
+   "id": "sNILlMuEMt8@34",
+   "v": "sNILlMuEMt8",
+   "s": 34,
+   "e": 200,
    "kind": "clip",
    "star": true,
-   "t": "Building the light pump",
-   "d": "Black fabric, a sealed outlet and a spotlight: it bubbles under 5 kPa of water and stops when the light's blocked."
+   "t": "A 3D model for three cents",
+   "d": "Hi3D's new model generates a mesh in 18 s for ~3¢, so a scanned dishwasher part can go straight to a print farm."
   },
   {
-   "id": "Qltb4iDnizw@180",
-   "v": "Qltb4iDnizw",
-   "s": 180,
-   "e": 300,
-   "kind": "clip",
-   "star": false,
-   "t": "Models, not laws",
-   "d": "Why the fluid model of a gas works, and how aerogel breaks it like near-light speed breaks Newton."
-  },
-  {
-   "id": "Qltb4iDnizw@300",
-   "v": "Qltb4iDnizw",
-   "s": 300,
-   "e": 535,
+   "id": "sNILlMuEMt8@324",
+   "v": "sNILlMuEMt8",
+   "s": 324,
+   "e": 528,
    "kind": "clip",
    "star": true,
-   "t": "Why cold molecules win",
-   "d": "Speed versus density at a line: more cold molecules cross, and tiny channels stop them evening out."
+   "t": "LEGO prints a working clock",
+   "d": "A nylon SLS print with 1:12 gears comes out assembled, replacing several moulds and assembly steps."
   },
   {
-   "id": "Qltb4iDnizw@535",
-   "v": "Qltb4iDnizw",
-   "s": 535,
-   "e": 605,
+   "id": "sNILlMuEMt8@1262",
+   "v": "sNILlMuEMt8",
+   "s": 1262,
+   "e": 1463,
    "kind": "clip",
    "star": false,
-   "t": "Crookes radiometers and pond lilies",
-   "d": "The same Knudsen effect spins radiometer vanes and ventilates yellow pond lily leaves."
-  },
-  {
-   "id": "Qltb4iDnizw@605",
-   "v": "Qltb4iDnizw",
-   "s": 605,
-   "e": 659,
-   "kind": "clip",
-   "star": true,
-   "t": "Lifting half a kilogram",
-   "d": "Pumps in series like batteries, ice water underneath, and the aerogel finally lifts 500 g."
+   "t": "500 extrusion lines to $1B",
+   "d": "Working backwards from revenue to kilograms per hour to machines: the whole filament business fits in ~$25M of extruders."
   },
   {
    "id": "JpR2IjQYBFo@0i",
@@ -381,444 +322,64 @@
    "d": "Steel has an endurance limit, aluminium doesn't, and a few hard track corners do most of the damage."
   },
   {
-   "id": "ZdqQHPIZ4m4@78c",
-   "v": "ZdqQHPIZ4m4",
-   "s": 78,
-   "e": null,
-   "kind": "chapter",
-   "star": false,
-   "t": "Pirates and the free sea",
-   "d": "Grotius' Mare Liberum and a three-mile limit set by cannonball range."
-  },
-  {
-   "id": "ZdqQHPIZ4m4@289c",
-   "v": "ZdqQHPIZ4m4",
-   "s": 289,
-   "e": null,
-   "kind": "chapter",
-   "star": false,
-   "t": "Polymetallic nodules",
-   "d": "Potato-sized lumps of manganese, nickel and cobalt that grow a millimetre per million years."
-  },
-  {
-   "id": "ZdqQHPIZ4m4@445c",
-   "v": "ZdqQHPIZ4m4",
-   "s": 445,
-   "e": null,
-   "kind": "chapter",
-   "star": false,
-   "t": "Howard Hughes' nodule ship",
-   "d": "The Glomar Explorer, and the geologist who saw the mining story didn't add up."
-  },
-  {
-   "id": "ZdqQHPIZ4m4@668c",
-   "v": "ZdqQHPIZ4m4",
-   "s": 668,
-   "e": null,
-   "kind": "chapter",
-   "star": false,
-   "t": "The CIA's submarine grab",
-   "d": "A giant claw lifts part of a Soviet sub under cover of nodule mining."
-  },
-  {
-   "id": "ZdqQHPIZ4m4@940c",
-   "v": "ZdqQHPIZ4m4",
-   "s": 940,
-   "e": null,
-   "kind": "chapter",
-   "star": false,
-   "t": "UNCLOS and the 200-mile zone",
-   "d": "How a map error became the global standard, and 42% of the ocean was handed out."
-  },
-  {
-   "id": "ZdqQHPIZ4m4@1190c",
-   "v": "ZdqQHPIZ4m4",
-   "s": 1190,
-   "e": null,
-   "kind": "chapter",
-   "star": false,
-   "t": "Rock or island: Okinotorishima",
-   "d": "Japan's concrete-encased rocks and a letter mailed to see if anyone lives there."
-  },
-  {
-   "id": "ZdqQHPIZ4m4@1586c",
-   "v": "ZdqQHPIZ4m4",
-   "s": 1586,
-   "e": null,
-   "kind": "chapter",
-   "star": false,
-   "t": "US permits and The Metals Company",
-   "d": "A 1980 law revived to permit mining in the Clarion-Clipperton zone."
-  },
-  {
-   "id": "ZdqQHPIZ4m4@1870c",
-   "v": "ZdqQHPIZ4m4",
-   "s": 1870,
-   "e": null,
-   "kind": "chapter",
-   "star": false,
-   "t": "How nodule collectors work",
-   "d": "From a destructive 1970s Archimedes screw to tracked collectors that vacuum nodules up."
-  },
-  {
-   "id": "ZdqQHPIZ4m4@2114c",
-   "v": "ZdqQHPIZ4m4",
-   "s": 2114,
-   "e": null,
-   "kind": "chapter",
-   "star": false,
-   "t": "Do the economics work?",
-   "d": "Why seabed mining stopped in the 1980s, and what the costs look like now."
-  },
-  {
-   "id": "811n47rDR5s@0i",
-   "v": "811n47rDR5s",
+   "id": "rMONrcoFXGQ@0i",
+   "v": "rMONrcoFXGQ",
    "s": 0,
-   "e": 24,
+   "e": 30,
    "kind": "intro",
    "star": false,
    "t": "Intro",
-   "d": "The Praga Bohema: a 982 kg track-focused road car that looks like a little Valkyrie."
+   "d": "A shed of friends' Toyotas that actually get driven and drifted."
   },
   {
-   "id": "811n47rDR5s@24",
-   "v": "811n47rDR5s",
-   "s": 24,
-   "e": 57,
+   "id": "rMONrcoFXGQ@368",
+   "v": "rMONrcoFXGQ",
+   "s": 368,
+   "e": 469,
    "kind": "clip",
    "star": false,
-   "t": "Engine on its own frame",
-   "d": "The GT-R V6 isn't a stressed member, so it sits in a separate frame: less vibration, more width."
+   "t": "A spray booth that's just a room",
+   "d": "A wall fan, brown paper taped on the floor and a kerosene heater: how they paint all their own cars."
   },
   {
-   "id": "811n47rDR5s@57",
-   "v": "811n47rDR5s",
-   "s": 57,
-   "e": 100,
-   "kind": "clip",
-   "star": false,
-   "t": "Where the intercoolers went",
-   "d": "Barely any visible intakes; water radiators in the sidepods hint at water-to-air intercoolers."
-  },
-  {
-   "id": "811n47rDR5s@102",
-   "v": "811n47rDR5s",
-   "s": 102,
-   "e": 142,
-   "kind": "clip",
-   "star": false,
-   "t": "Wheel covers push the wake out",
-   "d": "Valkyrie-style front wheel covers squeeze the wheel wake and keep the inside clear for the wing."
-  },
-  {
-   "id": "811n47rDR5s@142",
-   "v": "811n47rDR5s",
-   "s": 142,
-   "e": 175,
-   "kind": "clip",
-   "star": false,
-   "t": "Feeding the double diffuser",
-   "d": "Air runs inside the rear wheels to the diffuser, though the reflectors cost some downforce."
-  },
-  {
-   "id": "811n47rDR5s@194",
-   "v": "811n47rDR5s",
-   "s": 194,
-   "e": 241,
+   "id": "rMONrcoFXGQ@731",
+   "v": "rMONrcoFXGQ",
+   "s": 731,
+   "e": 785,
    "kind": "clip",
    "star": true,
-   "t": "Flat floor, clean-air diffuser",
-   "d": "Unlike the Valkyrie's tunnels, a flat floor plus clean flow over a beam-wing surface drives the diffuser."
+   "t": "Widening steel wheels by welding",
+   "d": "Split skinny steel wheels, bolt the halves together on the hub face, weld them back; never balanced, never failed."
   },
   {
-   "id": "811n47rDR5s@241",
-   "v": "811n47rDR5s",
-   "s": 241,
-   "e": 271,
+   "id": "rMONrcoFXGQ@808",
+   "v": "rMONrcoFXGQ",
+   "s": 808,
+   "e": 844,
+   "kind": "clip",
+   "star": false,
+   "t": "Floor pan transplant",
+   "d": "No rear tubs left, so they cut the whole floor out of a donor K70 and drilled it in."
+  },
+  {
+   "id": "rMONrcoFXGQ@1827",
+   "v": "rMONrcoFXGQ",
+   "s": 1827,
+   "e": 1863,
+   "kind": "clip",
+   "star": false,
+   "t": "Steel copy of a fibreglass spoiler",
+   "d": "Used the fibreglass spoiler as a template to make a steel one, and make their own panels."
+  },
+  {
+   "id": "rMONrcoFXGQ@3233",
+   "v": "rMONrcoFXGQ",
+   "s": 3233,
+   "e": 3390,
    "kind": "clip",
    "star": true,
-   "t": "Engine bay outlet and side-mounted wing",
-   "d": "Hot air leaves between wing and beam wing; the wing hangs from its tips for a clean suction side."
-  },
-  {
-   "id": "abv1sWhdeZs@0i",
-   "v": "abv1sWhdeZs",
-   "s": 0,
-   "e": 62,
-   "kind": "intro",
-   "star": false,
-   "t": "Intro",
-   "d": "A 3D printer making carbon-fibre parts about one every 10 seconds, by inkjet, powder, oven and press."
-  },
-  {
-   "id": "abv1sWhdeZs@196",
-   "v": "abv1sWhdeZs",
-   "s": 196,
-   "e": 247,
-   "kind": "clip",
-   "star": false,
-   "t": "Picking one sheet at a time",
-   "d": "A peel mechanism separates carbon sheets, and a light sensor spots doubles through the fibre."
-  },
-  {
-   "id": "abv1sWhdeZs@247",
-   "v": "abv1sWhdeZs",
-   "s": 247,
-   "e": 352,
-   "kind": "clip",
-   "star": false,
-   "t": "Printing with water, flooding with PEEK",
-   "d": "An inkjet prints each layer in water, PEEK powder sticks only there, and the rest is vacuumed and reused."
-  },
-  {
-   "id": "abv1sWhdeZs@355",
-   "v": "abv1sWhdeZs",
-   "s": 355,
-   "e": 433,
-   "kind": "clip",
-   "star": false,
-   "t": "Pins register every layer",
-   "d": "A camera checks each sheet, and punched holes over tapered pins line all the layers up."
-  },
-  {
-   "id": "abv1sWhdeZs@575",
-   "v": "abv1sWhdeZs",
-   "s": 575,
-   "e": 605,
-   "kind": "clip",
-   "star": false,
-   "t": "Into the press",
-   "d": "The hot stack is squeezed before it cools, and it compresses a lot."
-  },
-  {
-   "id": "abv1sWhdeZs@645",
-   "v": "abv1sWhdeZs",
-   "s": 645,
-   "e": 712,
-   "kind": "clip",
-   "star": true,
-   "t": "Heating the carbon fibre directly",
-   "d": "Cheap extraction presses, then current through the fibre itself so heating time doesn't depend on part size."
-  },
-  {
-   "id": "abv1sWhdeZs@756",
-   "v": "abv1sWhdeZs",
-   "s": 756,
-   "e": 885,
-   "kind": "clip",
-   "star": false,
-   "t": "Sandblasting the parts out",
-   "d": "Blast from the edges with a tuned glass media: 'this is archaeology'."
-  },
-  {
-   "id": "abv1sWhdeZs@1256",
-   "v": "abv1sWhdeZs",
-   "s": 1256,
-   "e": 1346,
-   "kind": "clip",
-   "star": false,
-   "t": "Roll-fed like a book press",
-   "d": "The fast machine prints on a continuous web with load-cell tension control to avoid paper jams."
-  },
-  {
-   "id": "abv1sWhdeZs@1405",
-   "v": "abv1sWhdeZs",
-   "s": 1405,
-   "e": 1442,
-   "kind": "clip",
-   "star": true,
-   "t": "Shift the bits, not the web",
-   "d": "A camera tracks the web to the micron and the image moves across 22,000 nozzles instead."
-  },
-  {
-   "id": "abv1sWhdeZs@1556",
-   "v": "abv1sWhdeZs",
-   "s": 1556,
-   "e": 1622,
-   "kind": "clip",
-   "star": true,
-   "t": "Ejecting a bad layer",
-   "d": "Printing and stacking are separate, so a flawed sheet is thrown out before it's built in."
-  },
-  {
-   "id": "abv1sWhdeZs@1622",
-   "v": "abv1sWhdeZs",
-   "s": 1622,
-   "e": 1756,
-   "kind": "clip",
-   "star": false,
-   "t": "Disc stacker and press jig",
-   "d": "Fine fingers flip each sheet against a wall, tampers square the stack: 106 layers in under 7 minutes."
-  },
-  {
-   "id": "abv1sWhdeZs@1953",
-   "v": "abv1sWhdeZs",
-   "s": 1953,
-   "e": 2043,
-   "kind": "clip",
-   "star": false,
-   "t": "Bent ribs and a sandwich cleat",
-   "d": "Thin prints flex into interlocking ribbed shells, and carbon-elastomer layers make a stiff yet springy cleat."
-  },
-  {
-   "id": "abv1sWhdeZs@2218",
-   "v": "abv1sWhdeZs",
-   "s": 2218,
-   "e": 2334,
-   "kind": "clip",
-   "star": true,
-   "t": "Tensile test: 40 vs 195 MPa",
-   "d": "An FDM PETG dog bone snaps at about 40 MPa; the carbon-PEEK one holds 195."
-  },
-  {
-   "id": "8KuTIdyss_Y@0i",
-   "v": "8KuTIdyss_Y",
-   "s": 0,
-   "e": 24,
-   "kind": "intro",
-   "star": false,
-   "t": "Intro",
-   "d": "With GM's engineers, from mining the raw material to the nerdy details of how an EV motor is made."
-  },
-  {
-   "id": "8KuTIdyss_Y@370",
-   "v": "8KuTIdyss_Y",
-   "s": 370,
-   "e": 451,
-   "kind": "clip",
-   "star": true,
-   "t": "Magnets held by crimped tabs",
-   "d": "192 magnets per rotor held by bent lamination tabs, no glue, so they can be pushed out to recycle."
-  },
-  {
-   "id": "8KuTIdyss_Y@470",
-   "v": "8KuTIdyss_Y",
-   "s": 470,
-   "e": 533,
-   "kind": "clip",
-   "star": false,
-   "t": "Balancing by drilling",
-   "d": "The balancer marks heavy spots and they drill mass out of the end rings."
-  },
-  {
-   "id": "8KuTIdyss_Y@660",
-   "v": "8KuTIdyss_Y",
-   "s": 660,
-   "e": 776,
-   "kind": "clip",
-   "star": true,
-   "t": "Magnetised after assembly",
-   "d": "Magnets go in inert, then the whole rotor gets 3,000 V at over 20,000 A in one bang."
-  },
-  {
-   "id": "8KuTIdyss_Y@783",
-   "v": "8KuTIdyss_Y",
-   "s": 783,
-   "e": 913,
-   "kind": "clip",
-   "star": false,
-   "t": "Thin laminations, segmented magnets",
-   "d": "0.25 mm coated steel and magnets split in four both cut eddy-current losses and heat."
-  },
-  {
-   "id": "8KuTIdyss_Y@914",
-   "v": "8KuTIdyss_Y",
-   "s": 914,
-   "e": 1000,
-   "kind": "clip",
-   "star": true,
-   "t": "Oil through the shaft",
-   "d": "Cooling the magnets with drive-unit oil means fewer costly heavy rare earths."
-  },
-  {
-   "id": "8KuTIdyss_Y@1019",
-   "v": "8KuTIdyss_Y",
-   "s": 1019,
-   "e": 1085,
-   "kind": "clip",
-   "star": false,
-   "t": "End-of-line test as a generator",
-   "d": "Spin the magnetised rotor in a stator and check the three sine waves."
-  },
-  {
-   "id": "8KuTIdyss_Y@1085",
-   "v": "8KuTIdyss_Y",
-   "s": 1085,
-   "e": 1139,
-   "kind": "clip",
-   "star": false,
-   "t": "Work-hardening the hairpin wire",
-   "d": "Straightening rollers work-harden the wire just enough to hold its formed shape."
-  },
-  {
-   "id": "S7bRyBLei5w@104i",
-   "v": "S7bRyBLei5w",
-   "s": 104,
-   "e": 168,
-   "kind": "intro",
-   "star": false,
-   "t": "Intro",
-   "d": "Ivan introduces LoriLab Shopworks and the new space he's going to build out on camera."
-  },
-  {
-   "id": "S7bRyBLei5w@174",
-   "v": "S7bRyBLei5w",
-   "s": 174,
-   "e": 210,
-   "kind": "clip",
-   "star": false,
-   "t": "Moving the mill's hand wheel",
-   "d": "Belts and pulleys to put the longitudinal hand wheel on the side he's used to."
-  },
-  {
-   "id": "S7bRyBLei5w@210",
-   "v": "S7bRyBLei5w",
-   "s": 210,
-   "e": 277,
-   "kind": "clip",
-   "star": false,
-   "t": "Fireball holes and a swinging vise arm",
-   "d": "A stout bench gets a Fireball hole pattern and an articulating arm for the vise."
-  },
-  {
-   "id": "S7bRyBLei5w@277",
-   "v": "S7bRyBLei5w",
-   "s": 277,
-   "e": 335,
-   "kind": "clip",
-   "star": false,
-   "t": "Quill steering-wheel conversion",
-   "d": "Fixing the Toolmaster's spring-loaded quill lever that keeps dropping into neutral."
-  },
-  {
-   "id": "S7bRyBLei5w@583",
-   "v": "S7bRyBLei5w",
-   "s": 583,
-   "e": 631,
-   "kind": "clip",
-   "star": false,
-   "t": "A typesetter saw for tiny cuts",
-   "d": "A sliding-table saw that excels at tiny parts, once he finds or makes its missing clamp."
-  },
-  {
-   "id": "S7bRyBLei5w@682",
-   "v": "S7bRyBLei5w",
-   "s": 682,
-   "e": 728,
-   "kind": "clip",
-   "star": true,
-   "t": "A lathe just for freehand turning",
-   "d": "Reviving his first metal lathe with a Tornado freehand turning setup."
-  },
-  {
-   "id": "S7bRyBLei5w@728",
-   "v": "S7bRyBLei5w",
-   "s": 728,
-   "e": 861,
-   "kind": "clip",
-   "star": true,
-   "t": "Fixing a top-heavy Powermatic",
-   "d": "Sand in the cabinet, home-made riser blocks and banjos cast by Amish foundrymen."
+   "t": "K24 swap with throttle bodies",
+   "d": "K24 with K20 cams and an E30 swap sump; deleting the accessory plate for ITBs forced an ECU-driven electric water pump."
   }
  ],
  "skipped": {
@@ -827,9 +388,6 @@
   "TAmr-VDs5qo": "Private video",
   "3i08nZs6A68": "Private video",
   "KW3yrT1VmMI": "Crypto and finance interview, no tools or tech",
-  "APM-YlbndUs": "AI-risk interview, no tools or methods",
-  "sNILlMuEMt8": "Upcoming stream, not playable yet",
-  "B-HMzJ-ixyg": "AI-risk and finance interview, no tools or methods",
-  "SpdDFpvC0fQ": "Prank comedy, no tools or tech"
+  "APM-YlbndUs": "AI-risk interview, no tools or methods"
  }
 }
