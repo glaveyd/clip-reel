@@ -1,15 +1,14 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "source": "Watch Later",
  "order": [
-  "sNILlMuEMt8",
   "JpR2IjQYBFo",
   "U-w8uEBRgHc",
   "0oZWsY41ye0",
   "rMONrcoFXGQ",
-  "prLrdbPYRpw",
-  "iwkjgIhgP3o",
-  "U65jkJOTYVk"
+  "V4dPmWy1bUc",
+  "kIh5WTb7lsw",
+  "4xPdWk_SuNI"
  ],
  "videos": {
   "JpR2IjQYBFo": {
@@ -30,78 +29,32 @@
    "mode": "clips",
    "len": 1162
   },
-  "sNILlMuEMt8": {
-   "title": "AI 3D Models are Getting SUPER Cheap | 3D Printing Thousands of Parts Per Day | Slant Podast 185",
-   "channel": "Slant 3D",
-   "mode": "clips",
-   "len": 2672
-  },
   "rMONrcoFXGQ": {
    "title": "Every Petrolhead's Dream: Inside the iLike Car Cave 🇮🇪",
    "channel": "ToolzwithCarz and ILIKE",
    "mode": "clips",
    "len": 5229
   },
-  "prLrdbPYRpw": {
-   "title": "Therefractory Crackedimmediately",
-   "channel": "Alec Steele",
+  "V4dPmWy1bUc": {
+   "title": "The Hidden Problem With Solar Canals",
+   "channel": "Undecided with Matt Ferrell",
    "mode": "clips",
-   "len": 1369
+   "len": 975
   },
-  "iwkjgIhgP3o": {
-   "title": "1000hp Capable Turbo K24 Makes a Modest 300hp in this Clean 260z",
-   "channel": "Larry Chen",
+  "kIh5WTb7lsw": {
+   "title": "Harvester Ants' Nest has Genius Architecture | My 3D Print Proved It",
+   "channel": "Sabin Civil Engineering",
    "mode": "clips",
-   "len": 880
+   "len": 148
   },
-  "U65jkJOTYVk": {
-   "title": "Six Factories, Four Days in Michigan | #6 Looking Back on 2026",
-   "channel": "GembaDocs",
+  "4xPdWk_SuNI": {
+   "title": "We Gave 25 Startups 90 Days to Build the Future",
+   "channel": "Founders, Inc.",
    "mode": "clips",
-   "len": 183
+   "len": 426
   }
  },
  "items": [
-  {
-   "id": "sNILlMuEMt8@0i",
-   "v": "sNILlMuEMt8",
-   "s": 0,
-   "e": 34,
-   "kind": "intro",
-   "star": false,
-   "t": "Intro",
-   "d": "Cheap AI 3D models, Markforged's limbo, and how to plan a billion-dollar company."
-  },
-  {
-   "id": "sNILlMuEMt8@34",
-   "v": "sNILlMuEMt8",
-   "s": 34,
-   "e": 200,
-   "kind": "clip",
-   "star": true,
-   "t": "A 3D model for three cents",
-   "d": "Hi3D's new model generates a mesh in 18 s for ~3¢, so a scanned dishwasher part can go straight to a print farm."
-  },
-  {
-   "id": "sNILlMuEMt8@324",
-   "v": "sNILlMuEMt8",
-   "s": 324,
-   "e": 528,
-   "kind": "clip",
-   "star": true,
-   "t": "LEGO prints a working clock",
-   "d": "A nylon SLS print with 1:12 gears comes out assembled, replacing several moulds and assembly steps."
-  },
-  {
-   "id": "sNILlMuEMt8@1262",
-   "v": "sNILlMuEMt8",
-   "s": 1262,
-   "e": 1463,
-   "kind": "clip",
-   "star": false,
-   "t": "500 extrusion lines to $1B",
-   "d": "Working backwards from revenue to kilograms per hour to machines: the whole filament business fits in ~$25M of extruders."
-  },
   {
    "id": "JpR2IjQYBFo@0i",
    "v": "JpR2IjQYBFo",
@@ -403,184 +356,124 @@
    "d": "K24 with K20 cams and an E30 swap sump; deleting the accessory plate for ITBs forced an ECU-driven electric water pump."
   },
   {
-   "id": "prLrdbPYRpw@0i",
-   "v": "prLrdbPYRpw",
+   "id": "V4dPmWy1bUc@0i",
+   "v": "V4dPmWy1bUc",
    "s": 0,
-   "e": 30,
+   "e": 50,
    "kind": "intro",
    "star": false,
    "t": "Intro",
-   "d": "The big forge build continues, with no working forge to make the parts for it."
+   "d": "Four years after backing solar over canals, he checks his numbers against the finished California pilot."
   },
   {
-   "id": "prLrdbPYRpw@242",
-   "v": "prLrdbPYRpw",
-   "s": 242,
-   "e": 297,
-   "kind": "clip",
-   "star": false,
-   "t": "A smaller forge cast in one piece",
-   "d": "Insulating castable for the whole body, no ceramic blanket, with an arched chamber shrunk to save fuel."
-  },
-  {
-   "id": "prLrdbPYRpw@302",
-   "v": "prLrdbPYRpw",
-   "s": 302,
-   "e": 366,
+   "id": "V4dPmWy1bUc@89",
+   "v": "V4dPmWy1bUc",
+   "s": 89,
+   "e": 140,
    "kind": "clip",
    "star": true,
-   "t": "First firing cracks the lining",
-   "d": "The burners run beautifully, but heating fresh refractory too fast splits it with a bang."
+   "t": "Three ways to roof a canal",
+   "d": "Project Nexus tests a 115 ft arched canopy, a simple 20 ft span and accordion panels that fold out of the way."
   },
   {
-   "id": "prLrdbPYRpw@394",
-   "v": "prLrdbPYRpw",
-   "s": 394,
-   "e": 463,
+   "id": "V4dPmWy1bUc@208",
+   "v": "V4dPmWy1bUc",
+   "s": 208,
+   "e": 299,
    "kind": "clip",
    "star": false,
-   "t": "Can a bigger forge get hot enough?",
-   "d": "80°C outside where the old one hit 300, but extra mass and surface area may keep it below welding heat."
+   "t": "Why it costs about double",
+   "d": "The panels need a structure to span the water, like a carport instead of a picnic blanket."
   },
   {
-   "id": "prLrdbPYRpw@620",
-   "v": "prLrdbPYRpw",
-   "s": 620,
-   "e": 717,
-   "kind": "clip",
-   "star": true,
-   "t": "Cure it with a wood fire",
-   "d": "Old furnace texts give the fix: a small kindling fire warms new refractory gently, and this one shows no cracks."
-  },
-  {
-   "id": "prLrdbPYRpw@826",
-   "v": "prLrdbPYRpw",
-   "s": 826,
-   "e": 976,
-   "kind": "clip",
-   "star": true,
-   "t": "Forging a tapering saddle",
-   "d": "Copying a 1900s hammer handle needs its own tooling, starting with a saddle die that forges clean tapers."
-  },
-  {
-   "id": "prLrdbPYRpw@989",
-   "v": "prLrdbPYRpw",
-   "s": 989,
-   "e": 1064,
+   "id": "V4dPmWy1bUc@459",
+   "v": "V4dPmWy1bUc",
+   "s": 459,
+   "e": 506,
    "kind": "clip",
    "star": false,
-   "t": "Pressing a swage from the part",
-   "d": "Squash the finished shape into two hot blocks and you have a die for the round handle."
+   "t": "India's 10 MW canal plant",
+   "d": "3.6 km of canal covered at about $1.83 a watt, the only project under double the price of ground solar."
   },
   {
-   "id": "prLrdbPYRpw@1106",
-   "v": "prLrdbPYRpw",
-   "s": 1106,
-   "e": 1160,
+   "id": "V4dPmWy1bUc@524",
+   "v": "V4dPmWy1bUc",
+   "s": 524,
+   "e": 572,
    "kind": "clip",
    "star": true,
-   "t": "Plan a forging by weight",
-   "d": "He weighs out each finished section, adds 5–10% for scale, and knows where to mark the starting bar."
+   "t": "Up to 70% less evaporation",
+   "d": "First real measurements from under the Nexus panels, next to what the models promised."
   },
   {
-   "id": "prLrdbPYRpw@1229",
-   "v": "prLrdbPYRpw",
-   "s": 1229,
-   "e": 1335,
+   "id": "V4dPmWy1bUc@607",
+   "v": "V4dPmWy1bUc",
+   "s": 607,
+   "e": 695,
    "kind": "clip",
-   "star": false,
-   "t": "The handle goes on",
-   "d": "Chain and forged handle fitted to the forge, and why he didn't just use flat bar with two holes."
+   "star": true,
+   "t": "Shade kills the weeds, but blocks the crew",
+   "d": "85% less weed growth under the panels, but the frames get in the way of cleaning and repairs."
   },
   {
-   "id": "iwkjgIhgP3o@0i",
-   "v": "iwkjgIhgP3o",
+   "id": "kIh5WTb7lsw@0",
+   "v": "kIh5WTb7lsw",
    "s": 0,
-   "e": 22,
+   "e": 36,
+   "kind": "clip",
+   "star": true,
+   "t": "Rings that shed water outward",
+   "d": "Each ring wall is lower on its outer side, so a 3D-printed nest overflows away from the centre hole."
+  },
+  {
+   "id": "kIh5WTb7lsw@36",
+   "v": "kIh5WTb7lsw",
+   "s": 36,
+   "e": 74,
+   "kind": "clip",
+   "star": false,
+   "t": "A maze for enemies",
+   "d": "The ridges feel like the entrance from an ant's height, so intruders climb in and out and miss the real hole."
+  },
+  {
+   "id": "kIh5WTb7lsw@82",
+   "v": "kIh5WTb7lsw",
+   "s": 82,
+   "e": 136,
+   "kind": "clip",
+   "star": true,
+   "t": "Pouring 15 litres on the nest",
+   "d": "A tube collects what gets down the hole: just 0.4 L, so about 97% of the water is kept out."
+  },
+  {
+   "id": "4xPdWk_SuNI@0i",
+   "v": "4xPdWk_SuNI",
+   "s": 0,
+   "e": 62,
    "kind": "intro",
    "star": false,
    "t": "Intro",
-   "d": "Autofaction's Datsun 260Z at SEMA, the follow-up to last year's AE86."
+   "d": "Founders, Inc. funds 25 hardware and tech startups to build on its San Francisco campus for three months."
   },
   {
-   "id": "iwkjgIhgP3o@22",
-   "v": "iwkjgIhgP3o",
-   "s": 22,
-   "e": 112,
+   "id": "4xPdWk_SuNI@271",
+   "v": "4xPdWk_SuNI",
+   "s": 271,
+   "e": 306,
    "kind": "clip",
    "star": true,
-   "t": "Bolt-in K-series kit for a Z",
-   "d": "Their own mounts and adapter plate join a turbo 2.7 L K-series to a 350Z gearbox with a stock 350Z clutch."
+   "t": "An industrial 3D printer in two weeks",
+   "d": "Alex built the multi-axis machine in a fortnight, and it helped land the company's next investment round."
   },
   {
-   "id": "iwkjgIhgP3o@202",
-   "v": "iwkjgIhgP3o",
-   "s": 202,
-   "e": 255,
-   "kind": "clip",
-   "star": false,
-   "t": "Bead-rolled bay from a scrap shell",
-   "d": "A rotten '74 rebuilt from panels found around the US, with bead-rolled sheet metal to match the interior."
-  },
-  {
-   "id": "iwkjgIhgP3o@327",
-   "v": "iwkjgIhgP3o",
-   "s": 327,
-   "e": 363,
-   "kind": "clip",
-   "star": false,
-   "t": "Ducting the long nose",
-   "d": "The G-nose flows less air, so closed-off ducting pushes it all into the intercooler and radiator."
-  },
-  {
-   "id": "iwkjgIhgP3o@394",
-   "v": "iwkjgIhgP3o",
-   "s": 394,
-   "e": 469,
+   "id": "4xPdWk_SuNI@361",
+   "v": "4xPdWk_SuNI",
+   "s": 361,
+   "e": 406,
    "kind": "clip",
    "star": true,
-   "t": "Why the exhaust exits the side",
-   "d": "The cantilever rear suspension and Ford 8.8 diff block the usual route, so it's pie-cut out the side."
-  },
-  {
-   "id": "iwkjgIhgP3o@550",
-   "v": "iwkjgIhgP3o",
-   "s": 550,
-   "e": 593,
-   "kind": "clip",
-   "star": true,
-   "t": "Custom brakes and an electric handbrake",
-   "d": "Brakes made to suit the cantilever setup on welded tabs, with a Wilwood electric parking brake and no lever."
-  },
-  {
-   "id": "iwkjgIhgP3o@640",
-   "v": "iwkjgIhgP3o",
-   "s": 640,
-   "e": 745,
-   "kind": "clip",
-   "star": false,
-   "t": "Why stop at 300–400 hp",
-   "d": "The engine could make far more, but the light shell and manual rack couldn't use it."
-  },
-  {
-   "id": "U65jkJOTYVk@77",
-   "v": "U65jkJOTYVk",
-   "s": 77,
-   "e": 135,
-   "kind": "clip",
-   "star": true,
-   "t": "Buell's line-side assembly station",
-   "d": "Two-bin parts stock at the bench and step-by-step screens giving press pressure and torque for each bearing."
-  },
-  {
-   "id": "U65jkJOTYVk@138",
-   "v": "U65jkJOTYVk",
-   "s": 138,
-   "e": 183,
-   "kind": "clip",
-   "star": false,
-   "t": "Skills board and QR-coded tasks",
-   "d": "Who is trained on what gets checked every shift, and scanning a code shows how to do each upkeep job."
+   "t": "Demo day builds",
+   "d": "Quick looks at a 3D printer 'without constraints', an at-home blood test, a neuron chip and flying cars."
   }
  ],
  "skipped": {
@@ -591,10 +484,6 @@
   "KW3yrT1VmMI": "Crypto and finance interview, no tools or tech",
   "APM-YlbndUs": "AI-risk interview, no tools or methods",
   "O2sjxymjbew": "Private video",
-  "lrw1R2IeOmM": "Politics news, no tools or methods",
-  "hfCjQ-WI3vY": "F1 team-boss news, no engineering",
-  "9RTOeVsooB8": "Politics documentary, no tools or tech",
-  "nWraPfY9CWo": "Car-lease finance story, no tools or tech",
-  "lX77BN1E_DQ": "Politics news, no tools or methods"
+  "9RTOeVsooB8": "Politics documentary, no tools or tech"
  }
 }
