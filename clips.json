@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "source": "Watch Later",
  "order": [
   "JpR2IjQYBFo",
@@ -8,7 +8,20 @@
   "rMONrcoFXGQ",
   "V4dPmWy1bUc",
   "kIh5WTb7lsw",
-  "4xPdWk_SuNI"
+  "4xPdWk_SuNI",
+  "qH-tc49m_hY",
+  "f_F5VnXG4hs",
+  "n04C0t3cSJo",
+  "oqKlMSxGU0Y",
+  "7BSWUR7chvU",
+  "yHSDGKQMZVY",
+  "0YJefjO5WwQ",
+  "XZrfoDT8W34",
+  "Xikq6YiDmbE",
+  "joGQFSGI80k",
+  "bhRMcwm1lS8",
+  "FsAiQfqhYhQ",
+  "7SLbxTI_6Pc"
  ],
  "videos": {
   "JpR2IjQYBFo": {
@@ -30,13 +43,13 @@
    "len": 1162
   },
   "rMONrcoFXGQ": {
-   "title": "Every Petrolhead's Dream: Inside the iLike Car Cave 🇮🇪",
+   "title": "The Secret Irish Shed Packed With Retro Toyotas 🇮🇪",
    "channel": "ToolzwithCarz and ILIKE",
    "mode": "clips",
    "len": 5229
   },
   "V4dPmWy1bUc": {
-   "title": "The Hidden Problem With Solar Canals",
+   "title": "Why Solar Canals Cost 2x More (But Are Still Worth It)",
    "channel": "Undecided with Matt Ferrell",
    "mode": "clips",
    "len": 975
@@ -52,6 +65,85 @@
    "channel": "Founders, Inc.",
    "mode": "clips",
    "len": 426
+  },
+  "qH-tc49m_hY": {
+   "title": "The Craziest Scandal in Math Right Now",
+   "channel": "fern",
+   "mode": "full",
+   "len": 2079,
+   "why": "Fern: always full"
+  },
+  "f_F5VnXG4hs": {
+   "title": "The Oreca Viper GTS-R Still Gives Me Goosebumps",
+   "channel": "Larry Chen",
+   "mode": "clips",
+   "len": 1781
+  },
+  "n04C0t3cSJo": {
+   "title": "How We Keep Thousands of Parts Within Tolerance | The Lathe Lab Ep.24",
+   "channel": "Practical Machinist",
+   "mode": "clips",
+   "len": 825
+  },
+  "oqKlMSxGU0Y": {
+   "title": "How Japan’s New Tech Could Change How We Age | WSJ",
+   "channel": "The Wall Street Journal",
+   "mode": "clips",
+   "len": 496
+  },
+  "7BSWUR7chvU": {
+   "title": "The BEST (and WORST) Tech of 2026! 🏆 The Chappies",
+   "channel": "The Tech Chap",
+   "mode": "clips",
+   "len": 855
+  },
+  "yHSDGKQMZVY": {
+   "title": "Half the Bike is Hidden Inside a Tiny Structure! This Weird Motorcycle Was Built 26 Years Ago…",
+   "channel": "WeirdBike",
+   "mode": "clips",
+   "len": 508
+  },
+  "0YJefjO5WwQ": {
+   "title": "How Christopher Nolan Buried 30 Stuntmen in The Odyssey | Behind the Frame | Architectural Digest",
+   "channel": "Architectural Digest",
+   "mode": "clips",
+   "len": 739
+  },
+  "XZrfoDT8W34": {
+   "title": "8 TONS vs. STEEL PIPE!",
+   "channel": "Igor Welder",
+   "mode": "clips",
+   "len": 974
+  },
+  "Xikq6YiDmbE": {
+   "title": "The brilliant scam of the cheap streaming box",
+   "channel": "Slidebean",
+   "mode": "clips",
+   "len": 1930
+  },
+  "joGQFSGI80k": {
+   "title": "Introducing AngleGenie: the $50 wireless knife sharpening coach for freehand sharpening",
+   "channel": "Seattle Ultrasonics",
+   "mode": "clips",
+   "len": 348
+  },
+  "bhRMcwm1lS8": {
+   "title": "WE BROKE THE OFF-ROAD CAYENNE'S TRANSMISSION 😵‍💫😵‍💫",
+   "channel": "JulienPointcom",
+   "mode": "clips",
+   "len": 3555
+  },
+  "FsAiQfqhYhQ": {
+   "title": "Technikum Mittweida - The Elite Engineering School (AUDI, Horch, Opel, DKW)",
+   "channel": "B Sport",
+   "mode": "clips",
+   "len": 440
+  },
+  "7SLbxTI_6Pc": {
+   "title": "Temporary Sewer Bypass Supports Critical Asset Rehabilitation",
+   "channel": "National Pump & Energy",
+   "mode": "clips",
+   "len": 52
   }
  },
  "items": [
@@ -474,6 +566,606 @@
    "star": true,
    "t": "Demo day builds",
    "d": "Quick looks at a 3D printer 'without constraints', an at-home blood test, a neuron chip and flying cars."
+  },
+  {
+   "id": "qH-tc49m_hY@248c",
+   "v": "qH-tc49m_hY",
+   "s": 248,
+   "e": null,
+   "kind": "chapter",
+   "star": false,
+   "t": "Can you list every number?",
+   "d": "Cantor asks whether real numbers can be paired off with counting numbers."
+  },
+  {
+   "id": "qH-tc49m_hY@729c",
+   "v": "qH-tc49m_hY",
+   "s": 729,
+   "e": null,
+   "kind": "chapter",
+   "star": true,
+   "t": "Infinity as a ballroom",
+   "d": "Dancers and numbered partners show why algebraic numbers can be counted."
+  },
+  {
+   "id": "qH-tc49m_hY@1240c",
+   "v": "qH-tc49m_hY",
+   "s": 1240,
+   "e": null,
+   "kind": "chapter",
+   "star": false,
+   "t": "Achilles and the tortoise",
+   "d": "An old paradox shows why the Greeks avoided infinity."
+  },
+  {
+   "id": "qH-tc49m_hY@1403c",
+   "v": "qH-tc49m_hY",
+   "s": 1403,
+   "e": null,
+   "kind": "chapter",
+   "star": true,
+   "t": "Proof that infinities differ",
+   "d": "Keep shrinking an interval and you always find a number missing from the list."
+  },
+  {
+   "id": "qH-tc49m_hY@1615c",
+   "v": "qH-tc49m_hY",
+   "s": 1615,
+   "e": null,
+   "kind": "chapter",
+   "star": false,
+   "t": "Tracing the lost letters",
+   "d": "A scan caption and a phone book lead to letters everyone thought were destroyed."
+  },
+  {
+   "id": "qH-tc49m_hY@1726c",
+   "v": "qH-tc49m_hY",
+   "s": 1726,
+   "e": null,
+   "kind": "chapter",
+   "star": true,
+   "t": "Finding the 1873 letter",
+   "d": "Scanning unreadable old German script for one keyword turns up the proof."
+  },
+  {
+   "id": "f_F5VnXG4hs@52i",
+   "v": "f_F5VnXG4hs",
+   "s": 52,
+   "e": 97,
+   "kind": "intro",
+   "star": false,
+   "t": "Intro",
+   "d": "A factory Dodge Viper race car parked behind a VW bus in a home garage."
+  },
+  {
+   "id": "f_F5VnXG4hs@588",
+   "v": "f_F5VnXG4hs",
+   "s": 588,
+   "e": 645,
+   "kind": "clip",
+   "star": false,
+   "t": "Under the bonnet",
+   "d": "A stiffened street chassis and about 670 hp, even with the intake restrictors fitted."
+  },
+  {
+   "id": "f_F5VnXG4hs@772",
+   "v": "f_F5VnXG4hs",
+   "s": 772,
+   "e": 825,
+   "kind": "clip",
+   "star": true,
+   "t": "Reverse lockout on a wiper stalk",
+   "d": "The stock washer button now unlocks reverse, so you can't grab it by accident on track."
+  },
+  {
+   "id": "f_F5VnXG4hs@1098",
+   "v": "f_F5VnXG4hs",
+   "s": 1098,
+   "e": 1138,
+   "kind": "clip",
+   "star": true,
+   "t": "Sway bar you tune by twisting",
+   "d": "Turn a flat plate on edge for stiff, or flat so it bends for soft."
+  },
+  {
+   "id": "f_F5VnXG4hs@1345",
+   "v": "f_F5VnXG4hs",
+   "s": 1345,
+   "e": 1425,
+   "kind": "clip",
+   "star": true,
+   "t": "A Porsche 911 in a VW bus body",
+   "d": "993 engine, tube chassis and Tiptronic, with the roll cage tied into the frame."
+  },
+  {
+   "id": "f_F5VnXG4hs@1573",
+   "v": "f_F5VnXG4hs",
+   "s": 1573,
+   "e": 1745,
+   "kind": "clip",
+   "star": false,
+   "t": "The build file",
+   "d": "Suspension drawings, chassis plans and film photos from a firm that built Porsche 962 chassis."
+  },
+  {
+   "id": "n04C0t3cSJo@0i",
+   "v": "n04C0t3cSJo",
+   "s": 0,
+   "e": 57,
+   "kind": "intro",
+   "star": false,
+   "t": "Intro",
+   "d": "How a lathe shop holds tight tolerances, from programming to inspection."
+  },
+  {
+   "id": "n04C0t3cSJo@211",
+   "v": "n04C0t3cSJo",
+   "s": 211,
+   "e": 342,
+   "kind": "clip",
+   "star": true,
+   "t": "Rough, prefinish, finish",
+   "d": "Splitting the cut over three tools spreads the wear, so the finisher barely works."
+  },
+  {
+   "id": "n04C0t3cSJo@345",
+   "v": "n04C0t3cSJo",
+   "s": 345,
+   "e": 400,
+   "kind": "clip",
+   "star": true,
+   "t": "Worn finishers become roughers",
+   "d": "A lightly worn carbide finish bar gets a second life as the roughing bar."
+  },
+  {
+   "id": "n04C0t3cSJo@429",
+   "v": "n04C0t3cSJo",
+   "s": 429,
+   "e": 494,
+   "kind": "clip",
+   "star": false,
+   "t": "Bore the collet pads to size",
+   "d": "Boring the pads in the sub-spindle lines it up with the main one and gives an even clamp."
+  },
+  {
+   "id": "n04C0t3cSJo@514",
+   "v": "n04C0t3cSJo",
+   "s": 514,
+   "e": 639,
+   "kind": "clip",
+   "star": true,
+   "t": "The 10% gauge rule",
+   "d": "The gauge should be accurate to a tenth of the tolerance: bore gauge, then air gauge."
+  },
+  {
+   "id": "oqKlMSxGU0Y@0i",
+   "v": "oqKlMSxGU0Y",
+   "s": 0,
+   "e": 38,
+   "kind": "intro",
+   "star": false,
+   "t": "Intro",
+   "d": "Over 100,000 people in Japan are 100 or older, and it is betting on technology to care for them."
+  },
+  {
+   "id": "oqKlMSxGU0Y@41",
+   "v": "oqKlMSxGU0Y",
+   "s": 41,
+   "e": 165,
+   "kind": "clip",
+   "star": false,
+   "t": "A robot that puts your bib on",
+   "d": "AIREC copies human motion and maps your shoulders and face in 3D first."
+  },
+  {
+   "id": "oqKlMSxGU0Y@198",
+   "v": "oqKlMSxGU0Y",
+   "s": 198,
+   "e": 296,
+   "kind": "clip",
+   "star": true,
+   "t": "Exoskeleton that reads your nerves",
+   "d": "HAL picks up faint signals on the skin, so it moves when you only intend to."
+  },
+  {
+   "id": "oqKlMSxGU0Y@370",
+   "v": "oqKlMSxGU0Y",
+   "s": 370,
+   "e": 457,
+   "kind": "clip",
+   "star": true,
+   "t": "Glasses that focus themselves",
+   "d": "The lenses physically change prescription in real time as you look near or far."
+  },
+  {
+   "id": "7BSWUR7chvU@0i",
+   "v": "7BSWUR7chvU",
+   "s": 0,
+   "e": 35,
+   "kind": "intro",
+   "star": false,
+   "t": "Intro",
+   "d": "His 15 best gadgets and launches of 2026, with no sponsors."
+  },
+  {
+   "id": "7BSWUR7chvU@318",
+   "v": "7BSWUR7chvU",
+   "s": 318,
+   "e": 374,
+   "kind": "clip",
+   "star": true,
+   "t": "Watch with a blood pressure cuff",
+   "d": "An air cushion in the Huawei Watch D3 puffs up to take a reading."
+  },
+  {
+   "id": "7BSWUR7chvU@376",
+   "v": "7BSWUR7chvU",
+   "s": 376,
+   "e": 423,
+   "kind": "clip",
+   "star": true,
+   "t": "Camera with a pull-off remote",
+   "d": "The viewfinder comes off the Luna Ultra and steers the camera with a tiny joystick."
+  },
+  {
+   "id": "7BSWUR7chvU@474",
+   "v": "7BSWUR7chvU",
+   "s": 474,
+   "e": 513,
+   "kind": "clip",
+   "star": true,
+   "t": "Phone with a pop-out gimbal",
+   "d": "The Honor robot phone's camera arm pops out, tracks you and steadies the shot."
+  },
+  {
+   "id": "yHSDGKQMZVY@0i",
+   "v": "yHSDGKQMZVY",
+   "s": 0,
+   "e": 57,
+   "kind": "intro",
+   "star": false,
+   "t": "Intro",
+   "d": "The Sachs Beast 1000: no frame, about 150 kg, and the engine is the backbone."
+  },
+  {
+   "id": "yHSDGKQMZVY@149",
+   "v": "yHSDGKQMZVY",
+   "s": 149,
+   "e": 199,
+   "kind": "clip",
+   "star": false,
+   "t": "A 46 kg litre V-twin",
+   "d": "Swedish, liquid-cooled and light, but not durable enough for German road rules."
+  },
+  {
+   "id": "yHSDGKQMZVY@208",
+   "v": "yHSDGKQMZVY",
+   "s": 208,
+   "e": 282,
+   "kind": "clip",
+   "star": true,
+   "t": "How it works with no frame",
+   "d": "A monocoque joins fork to engine, hides a radiator, and winglets steer the air."
+  },
+  {
+   "id": "yHSDGKQMZVY@306",
+   "v": "yHSDGKQMZVY",
+   "s": 306,
+   "e": 374,
+   "kind": "clip",
+   "star": false,
+   "t": "The engine maker with no engine",
+   "d": "Both Swedish partners went bankrupt, so the Beast never rode in public."
+  },
+  {
+   "id": "0YJefjO5WwQ@0i",
+   "v": "0YJefjO5WwQ",
+   "s": 0,
+   "e": 75,
+   "kind": "intro",
+   "star": false,
+   "t": "Intro",
+   "d": "The production designer explains building a mythical world for real, with effects done in camera."
+  },
+  {
+   "id": "0YJefjO5WwQ@133",
+   "v": "0YJefjO5WwQ",
+   "s": 133,
+   "e": 200,
+   "kind": "clip",
+   "star": true,
+   "t": "A Trojan Horse in the surf",
+   "d": "Carved wood and shiplap, bolted to a trench plate under the sand so the tide can't take it."
+  },
+  {
+   "id": "0YJefjO5WwQ@206",
+   "v": "0YJefjO5WwQ",
+   "s": 206,
+   "e": 294,
+   "kind": "clip",
+   "star": false,
+   "t": "Building Troy",
+   "d": "2.5 acres of set joined onto a real town, planned with a 3D-printed model."
+  },
+  {
+   "id": "0YJefjO5WwQ@334",
+   "v": "0YJefjO5WwQ",
+   "s": 334,
+   "e": 366,
+   "kind": "clip",
+   "star": false,
+   "t": "Fake firelight on batteries",
+   "d": "Custom lights mimic fire across the whole city with no cables to lay."
+  },
+  {
+   "id": "0YJefjO5WwQ@440",
+   "v": "0YJefjO5WwQ",
+   "s": 440,
+   "e": 470,
+   "kind": "clip",
+   "star": true,
+   "t": "Making a forest move",
+   "d": "Two turntable rings turn opposite ways on a slight slope. No computer effects."
+  },
+  {
+   "id": "0YJefjO5WwQ@539",
+   "v": "0YJefjO5WwQ",
+   "s": 539,
+   "e": 572,
+   "kind": "clip",
+   "star": true,
+   "t": "Stuntmen buried in sand",
+   "d": "Snorkels, plus a worked-out weight of sand they could breathe under and push up through."
+  },
+  {
+   "id": "XZrfoDT8W34@0i",
+   "v": "XZrfoDT8W34",
+   "s": 0,
+   "e": 52,
+   "kind": "intro",
+   "star": false,
+   "t": "Intro",
+   "d": "First cold bend of a 38 mm steel tube on his home-built bender. In German."
+  },
+  {
+   "id": "XZrfoDT8W34@338",
+   "v": "XZrfoDT8W34",
+   "s": 338,
+   "e": 375,
+   "kind": "clip",
+   "star": false,
+   "t": "Compressor hooks onto the frame",
+   "d": "Wheels and a hook-in compressor mount turn the bender into a mobile station."
+  },
+  {
+   "id": "XZrfoDT8W34@392",
+   "v": "XZrfoDT8W34",
+   "s": 392,
+   "e": 498,
+   "kind": "clip",
+   "star": true,
+   "t": "Bending 38 mm tube cold",
+   "d": "An 8-ton air-powered cylinder does it easily, until he pushes on and it wrinkles."
+  },
+  {
+   "id": "XZrfoDT8W34@509",
+   "v": "XZrfoDT8W34",
+   "s": 509,
+   "e": 634,
+   "kind": "clip",
+   "star": true,
+   "t": "What it cost to build",
+   "d": "A €60 eBay cylinder, about €300 of dies and €100 of steel: roughly €500 all up."
+  },
+  {
+   "id": "XZrfoDT8W34@747",
+   "v": "XZrfoDT8W34",
+   "s": 747,
+   "e": 800,
+   "kind": "clip",
+   "star": false,
+   "t": "The weak spot",
+   "d": "The cylinder won't pull itself back, and a spring would fight the bend."
+  },
+  {
+   "id": "Xikq6YiDmbE@0i",
+   "v": "Xikq6YiDmbE",
+   "s": 0,
+   "e": 74,
+   "kind": "intro",
+   "star": false,
+   "t": "Intro",
+   "d": "They tested five streaming boxes and found a flaw in every one."
+  },
+  {
+   "id": "Xikq6YiDmbE@412",
+   "v": "Xikq6YiDmbE",
+   "s": 412,
+   "e": 543,
+   "kind": "clip",
+   "star": false,
+   "t": "App-switching test",
+   "d": "The same Netflix and YouTube steps on each box show which ones forget your place."
+  },
+  {
+   "id": "Xikq6YiDmbE@650",
+   "v": "Xikq6YiDmbE",
+   "s": 650,
+   "e": 783,
+   "kind": "clip",
+   "star": true,
+   "t": "Why films stutter on your TV",
+   "d": "24 frames don't fit into 60 Hz; the match-frame-rate setting fixes it, mostly."
+  },
+  {
+   "id": "Xikq6YiDmbE@1207",
+   "v": "Xikq6YiDmbE",
+   "s": 1207,
+   "e": 1332,
+   "kind": "clip",
+   "star": true,
+   "t": "HDR10 vs Dolby Vision",
+   "d": "One brightness note for the whole film, or one for every scene."
+  },
+  {
+   "id": "Xikq6YiDmbE@1725",
+   "v": "Xikq6YiDmbE",
+   "s": 1725,
+   "e": 1810,
+   "kind": "clip",
+   "star": true,
+   "t": "How Roku makes its money",
+   "d": "It loses money on the boxes and earns $4.1 billion from the platform, mostly by selling your screen."
+  },
+  {
+   "id": "Xikq6YiDmbE@1879",
+   "v": "Xikq6YiDmbE",
+   "s": 1879,
+   "e": 1912,
+   "kind": "clip",
+   "star": false,
+   "t": "Settings to turn off",
+   "d": "The tracking options to look for, plus the free player Kodi."
+  },
+  {
+   "id": "joGQFSGI80k@7i",
+   "v": "joGQFSGI80k",
+   "s": 7,
+   "e": 77,
+   "kind": "intro",
+   "star": false,
+   "t": "Intro",
+   "d": "Everyone says hold a steady angle, so he built a sensor that tells you when you don't."
+  },
+  {
+   "id": "joGQFSGI80k@124",
+   "v": "joGQFSGI80k",
+   "s": 124,
+   "e": 165,
+   "kind": "clip",
+   "star": false,
+   "t": "Why clips and markers fall short",
+   "d": "Clip-on guides scratch and fail at the tip; the marker trick tells you too late."
+  },
+  {
+   "id": "joGQFSGI80k@165",
+   "v": "joGQFSGI80k",
+   "s": 165,
+   "e": 234,
+   "kind": "clip",
+   "star": true,
+   "t": "Sharpening by ear",
+   "d": "Zero it on the stone, set an angle, and the sound shifts when you drift."
+  },
+  {
+   "id": "joGQFSGI80k@234",
+   "v": "joGQFSGI80k",
+   "s": 234,
+   "e": 291,
+   "kind": "clip",
+   "star": true,
+   "t": "What's inside",
+   "d": "A six-axis motion sensor read 50 times a second, 40 hours on a coin cell, and an open-source SDK."
+  },
+  {
+   "id": "bhRMcwm1lS8@10i",
+   "v": "bhRMcwm1lS8",
+   "s": 10,
+   "e": 65,
+   "kind": "intro",
+   "star": false,
+   "t": "Intro",
+   "d": "A 3-inch lift makes the Cayenne creak, so it gets longer, adjustable upper arms. In French."
+  },
+  {
+   "id": "bhRMcwm1lS8@807",
+   "v": "bhRMcwm1lS8",
+   "s": 807,
+   "e": 869,
+   "kind": "clip",
+   "star": false,
+   "t": "Old arm next to the new one",
+   "d": "Side by side they look close, but the new arm adjusts for lifts of 3 inches and up."
+  },
+  {
+   "id": "bhRMcwm1lS8@1193",
+   "v": "bhRMcwm1lS8",
+   "s": 1193,
+   "e": 1228,
+   "kind": "clip",
+   "star": true,
+   "t": "The clearance it gains",
+   "d": "The arm used to touch the damper; now there's a clear gap at full height."
+  },
+  {
+   "id": "bhRMcwm1lS8@2217",
+   "v": "bhRMcwm1lS8",
+   "s": 2217,
+   "e": 2259,
+   "kind": "clip",
+   "star": true,
+   "t": "The wipers were never broken",
+   "d": "They stripped the motor for hours. The wipers just won't run with the bonnet open."
+  },
+  {
+   "id": "bhRMcwm1lS8@2792",
+   "v": "bhRMcwm1lS8",
+   "s": 2792,
+   "e": 2979,
+   "kind": "clip",
+   "star": true,
+   "t": "Why it wouldn't move",
+   "d": "The propshaft spins but the car stays put: a driveshaft had pulled out of its housing."
+  },
+  {
+   "id": "FsAiQfqhYhQ@0i",
+   "v": "FsAiQfqhYhQ",
+   "s": 0,
+   "e": 51,
+   "kind": "intro",
+   "star": false,
+   "t": "Intro",
+   "d": "Why founders of Audi, DKW and Opel's car business all studied in one small Saxon town."
+  },
+  {
+   "id": "FsAiQfqhYhQ@127",
+   "v": "FsAiQfqhYhQ",
+   "s": 127,
+   "e": 188,
+   "kind": "clip",
+   "star": false,
+   "t": "It started in a pub",
+   "d": "A steam-engine talk for local businesses became a weekly night, then a school."
+  },
+  {
+   "id": "FsAiQfqhYhQ@218",
+   "v": "FsAiQfqhYhQ",
+   "s": 218,
+   "e": 250,
+   "kind": "clip",
+   "star": true,
+   "t": "Teaching with a workshop",
+   "d": "Students applied the theory in labs and a large workshop, on what local firms needed."
+  },
+  {
+   "id": "FsAiQfqhYhQ@358",
+   "v": "FsAiQfqhYhQ",
+   "s": 358,
+   "e": 425,
+   "kind": "clip",
+   "star": false,
+   "t": "The same idea today",
+   "d": "Courses shaped by Audi, Airbus and F1 teams, with many students paid while they study."
+  },
+  {
+   "id": "7SLbxTI_6Pc@0",
+   "v": "7SLbxTI_6Pc",
+   "s": 0,
+   "e": 47,
+   "kind": "clip",
+   "star": false,
+   "t": "Pumping around a sewer",
+   "d": "Pumps and a long overland pipe carry up to 320 L/s so the old sewer can be relined."
   }
  ],
  "skipped": {
@@ -484,6 +1176,14 @@
   "KW3yrT1VmMI": "Crypto and finance interview, no tools or tech",
   "APM-YlbndUs": "AI-risk interview, no tools or methods",
   "O2sjxymjbew": "Private video",
-  "9RTOeVsooB8": "Politics documentary, no tools or tech"
+  "9RTOeVsooB8": "Politics documentary, no tools or tech",
+  "0XSoSORqDXI": "F1 team politics, no tools or tech",
+  "Sd7IWI02XQk": "AI-risk interview, no tools or methods",
+  "_EDXu254eWQ": "Celebrity chat",
+  "dcjYP_3MDTo": "F1 chat, no tools or tech",
+  "8mj4duBTrhI": "Politics",
+  "9c5I5UNvXLk": "Prank video, no tools or tech",
+  "VENWy-Bp560": "News",
+  "rwYxWYcXxDg": "Politics documentary, no tools or tech"
  }
 }
