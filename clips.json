@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-19",
  "source": "Watch Later",
  "order": [
   "JpR2IjQYBFo",
@@ -21,7 +21,33 @@
   "joGQFSGI80k",
   "bhRMcwm1lS8",
   "FsAiQfqhYhQ",
-  "7SLbxTI_6Pc"
+  "7SLbxTI_6Pc",
+  "mHzsijXDGHs",
+  "e3x8iZ_c_V0",
+  "rZwuDOaWbCc",
+  "RtO7mOOWRQ8",
+  "BXyKVPI3CKg",
+  "XJwqutNd09M",
+  "O4kjzk_wim8",
+  "tA7CiPsNTKE",
+  "l-gEWVORq2g",
+  "e_zgbjsD8mg",
+  "jRvBX3VJY2s",
+  "rhnw5PyYDvc",
+  "NVu8vSZH37g",
+  "3J7Jww7Dpvk",
+  "-OfAnil4N-Y",
+  "YFQgUxJwI10",
+  "LjoTPYFFTFo",
+  "Q_HgO49L3Y4",
+  "vC_8tMNytOs",
+  "H7RaHot-U7s",
+  "g1nrfIL39D4",
+  "l3TgqYoVRpU",
+  "k5BE-weqs_A",
+  "Pmn7gk72wYM",
+  "5qdOGiO8oTs",
+  "s-H6gsiE6KE"
  ],
  "videos": {
   "JpR2IjQYBFo": {
@@ -92,7 +118,7 @@
    "len": 496
   },
   "7BSWUR7chvU": {
-   "title": "The BEST (and WORST) Tech of 2026! 🏆 The Chappies",
+   "title": "The BEST Tech of 2026… and My Biggest Disappointment.",
    "channel": "The Tech Chap",
    "mode": "clips",
    "len": 855
@@ -144,6 +170,165 @@
    "channel": "National Pump & Energy",
    "mode": "clips",
    "len": 52
+  },
+  "mHzsijXDGHs": {
+   "title": "Anthropic Just Dropped Claude Voice Mode (BIG Update)",
+   "channel": "Brock Mesarich | AI for Non Techies",
+   "mode": "clips",
+   "len": 529
+  },
+  "e3x8iZ_c_V0": {
+   "title": "Can a plumbing camera handle 6 bends in 10 feet?",
+   "channel": "Borescopes and Sewer Cameras",
+   "mode": "clips",
+   "len": 74
+  },
+  "rZwuDOaWbCc": {
+   "title": "I made a chip. I also made mistakes.",
+   "channel": "Breaking Taps",
+   "mode": "clips",
+   "len": 1331
+  },
+  "RtO7mOOWRQ8": {
+   "title": "Never Let Mad Mike Plan Your Holiday!",
+   "channel": "James Deane",
+   "mode": "clips",
+   "len": 3163
+  },
+  "BXyKVPI3CKg": {
+   "title": "Japan's biggest Porsche event – Luftgekühlt Tokyo.",
+   "channel": "RENNFRAMES",
+   "mode": "full",
+   "len": 1002,
+   "why": "Cinematic car event"
+  },
+  "XJwqutNd09M": {
+   "title": "Is a $270,000 Bliss Mobil Habitat Actually Worth It?",
+   "channel": "Jarrod Tocci",
+   "mode": "clips",
+   "len": 1199
+  },
+  "O4kjzk_wim8": {
+   "title": "Civic From Hell Build Update Dec 2026!",
+   "channel": "Misha Charoudin",
+   "mode": "clips",
+   "len": 1119
+  },
+  "tA7CiPsNTKE": {
+   "title": "Nissan Skyline is back (V6T, Manual, RWD) - CLOSER LOOK",
+   "channel": "B Sport",
+   "mode": "clips",
+   "len": 251
+  },
+  "l-gEWVORq2g": {
+   "title": "Most Use Just the Motor. I Used the WHOLE Machine",
+   "channel": "peChoO",
+   "mode": "clips",
+   "len": 1063
+  },
+  "e_zgbjsD8mg": {
+   "title": "Uphill Battle [Maker Update] | Maker.io",
+   "channel": "DigiKey and Maker Project Lab",
+   "mode": "clips",
+   "len": 557
+  },
+  "jRvBX3VJY2s": {
+   "title": "3D Scanning and Printing Car Parts with AI… Is It Overhyped (Elegoo M1 Ultra)",
+   "channel": "All about the build",
+   "mode": "clips",
+   "len": 861
+  },
+  "rhnw5PyYDvc": {
+   "title": "4 Weeks to 1 Day at Applied Concepts | #4 Looking Back on 2026",
+   "channel": "GembaDocs",
+   "mode": "clips",
+   "len": 63
+  },
+  "NVu8vSZH37g": {
+   "title": "Couple’s Creative DIY Renovation of a Small Amsterdam Apartment, 40sqm/431sqft",
+   "channel": "NEVER TOO SMALL",
+   "mode": "clips",
+   "len": 1131
+  },
+  "3J7Jww7Dpvk": {
+   "title": "He invented an underwater robot arm",
+   "channel": "Founders, Inc.",
+   "mode": "clips",
+   "len": 264
+  },
+  "-OfAnil4N-Y": {
+   "title": "Open-Source, $99, My Favorite Gadget of 2026!",
+   "channel": "Snazzy Labs",
+   "mode": "clips",
+   "len": 1326
+  },
+  "YFQgUxJwI10": {
+   "title": "I Used My Iphone to 3D Scan...",
+   "channel": "Josiah Fallaise",
+   "mode": "clips",
+   "len": 1377
+  },
+  "LjoTPYFFTFo": {
+   "title": "The Odd History of the Ackermann Steering (A Steering)",
+   "channel": "B Sport",
+   "mode": "clips",
+   "len": 246
+  },
+  "Q_HgO49L3Y4": {
+   "title": "5 Chef Dinners For When Your Fridge Is Empty",
+   "channel": "Alex",
+   "mode": "clips",
+   "len": 1155
+  },
+  "vC_8tMNytOs": {
+   "title": "Understanding PCBs and Schematics in Autodesk Fusion",
+   "channel": "Autodesk Fusion",
+   "mode": "clips",
+   "len": 65
+  },
+  "H7RaHot-U7s": {
+   "title": "Running agents across Uber",
+   "channel": "Claude",
+   "mode": "clips",
+   "len": 706
+  },
+  "g1nrfIL39D4": {
+   "title": "Pagani Automobili — 2026 | The Year in Highlights",
+   "channel": "Pagani Automobili",
+   "mode": "full",
+   "len": 197,
+   "why": "Cinematic highlights"
+  },
+  "l3TgqYoVRpU": {
+   "title": "Adam Savage Learns about Faraday Cloth Radio Antennas!",
+   "channel": "Adam Savage’s Tested and Ham Radio Rookie",
+   "mode": "clips",
+   "len": 1466
+  },
+  "k5BE-weqs_A": {
+   "title": "This IndyCar Team's 3D Printed Parts Were Breaking",
+   "channel": "Vision Miner",
+   "mode": "clips",
+   "len": 657
+  },
+  "Pmn7gk72wYM": {
+   "title": "Three Lasers, One MASSIVE 3D Printer!",
+   "channel": "3D Printing Nerd",
+   "mode": "clips",
+   "len": 556
+  },
+  "5qdOGiO8oTs": {
+   "title": "Charley Boorman and Elspeth Beard Travel Tower to Tower - A Japanese Odyssey | Episode 3",
+   "channel": "Charley Boorman",
+   "mode": "full",
+   "len": 1317,
+   "why": "Cinematic travel"
+  },
+  "s-H6gsiE6KE": {
+   "title": "Ik maakte dit ding bijna gewichtloos met beton",
+   "channel": "The Practical Engineer",
+   "mode": "clips",
+   "len": 1611
   }
  },
  "items": [
@@ -1166,6 +1351,1256 @@
    "star": false,
    "t": "Pumping around a sewer",
    "d": "Pumps and a long overland pipe carry up to 320 L/s so the old sewer can be relined."
+  },
+  {
+   "id": "mHzsijXDGHs@0i",
+   "v": "mHzsijXDGHs",
+   "s": 0,
+   "e": 32,
+   "kind": "intro",
+   "star": false,
+   "t": "Intro",
+   "d": "Six voice updates that let you talk to Claude instead of typing, tested one by one."
+  },
+  {
+   "id": "mHzsijXDGHs@63",
+   "v": "mHzsijXDGHs",
+   "s": 63,
+   "e": 124,
+   "kind": "clip",
+   "star": false,
+   "t": "Dictate into any app",
+   "d": "Hold one key and talk; the text lands in whatever app you're using."
+  },
+  {
+   "id": "mHzsijXDGHs@126",
+   "v": "mHzsijXDGHs",
+   "s": 126,
+   "e": 226,
+   "kind": "clip",
+   "star": true,
+   "t": "Say the gist, get the message",
+   "d": "Hold two keys, say roughly what you mean, and it writes the whole reply."
+  },
+  {
+   "id": "mHzsijXDGHs@238",
+   "v": "mHzsijXDGHs",
+   "s": 238,
+   "e": 316,
+   "kind": "clip",
+   "star": true,
+   "t": "Give it work mid-conversation",
+   "d": "He asks out loud for a research doc and it builds while they talk."
+  },
+  {
+   "id": "mHzsijXDGHs@330",
+   "v": "mHzsijXDGHs",
+   "s": 330,
+   "e": 448,
+   "kind": "clip",
+   "star": true,
+   "t": "Talk to Claude Code",
+   "d": "He starts a task by voice, then has it find video files on his computer."
+  },
+  {
+   "id": "e3x8iZ_c_V0@3",
+   "v": "e3x8iZ_c_V0",
+   "s": 3,
+   "e": 70,
+   "kind": "clip",
+   "star": false,
+   "t": "Camera against six bends",
+   "d": "An inspection camera is pushed through six tight bends and still reaches 29 feet."
+  },
+  {
+   "id": "rZwuDOaWbCc@0i",
+   "v": "rZwuDOaWbCc",
+   "s": 0,
+   "e": 44,
+   "kind": "intro",
+   "star": false,
+   "t": "Intro",
+   "d": "He designed his own chip. Bugs in silicon are permanent, so he has to work around them."
+  },
+  {
+   "id": "rZwuDOaWbCc@44",
+   "v": "rZwuDOaWbCc",
+   "s": 44,
+   "e": 145,
+   "kind": "clip",
+   "star": false,
+   "t": "He forgot to wire the pins",
+   "d": "The SPI logic works, but two of its signals were never connected to the outside."
+  },
+  {
+   "id": "rZwuDOaWbCc@309",
+   "v": "rZwuDOaWbCc",
+   "s": 309,
+   "e": 378,
+   "kind": "clip",
+   "star": true,
+   "t": "A processor that only moves data",
+   "d": "Moving a value into a trigger port is what makes the maths happen."
+  },
+  {
+   "id": "rZwuDOaWbCc@516",
+   "v": "rZwuDOaWbCc",
+   "s": 516,
+   "e": 572,
+   "kind": "clip",
+   "star": true,
+   "t": "Saved by a delay",
+   "d": "The factory slipped two weeks, so he patched a chip-breaking bug on Christmas morning."
+  },
+  {
+   "id": "rZwuDOaWbCc@572",
+   "v": "rZwuDOaWbCc",
+   "s": 572,
+   "e": 752,
+   "kind": "clip",
+   "star": true,
+   "t": "First instruction runs three times",
+   "d": "LEDs on the board prove the bug, then he explains the two delays that cause it."
+  },
+  {
+   "id": "rZwuDOaWbCc@850",
+   "v": "rZwuDOaWbCc",
+   "s": 850,
+   "e": 953,
+   "kind": "clip",
+   "star": false,
+   "t": "Jumps that arrive late",
+   "d": "Two more instructions always run after a jump, so programs have to plan for it."
+  },
+  {
+   "id": "RtO7mOOWRQ8@2i",
+   "v": "RtO7mOOWRQ8",
+   "s": 2,
+   "e": 36,
+   "kind": "intro",
+   "star": false,
+   "t": "Intro",
+   "d": "After Mad Mike's Summer Bash, a New Zealand trip by helicopter with drifting to finish."
+  },
+  {
+   "id": "RtO7mOOWRQ8@871",
+   "v": "RtO7mOOWRQ8",
+   "s": 871,
+   "e": 943,
+   "kind": "clip",
+   "star": false,
+   "t": "RWB Porsche drift car",
+   "d": "A tour of a Porsche built for drifting, with a matching line-up on the way."
+  },
+  {
+   "id": "RtO7mOOWRQ8@1195",
+   "v": "RtO7mOOWRQ8",
+   "s": 1195,
+   "e": 1309,
+   "kind": "clip",
+   "star": true,
+   "t": "Fixing the crashed S14",
+   "d": "Bent arms, shock and hub get replaced, and springs get cut down with a grinder."
+  },
+  {
+   "id": "RtO7mOOWRQ8@1836",
+   "v": "RtO7mOOWRQ8",
+   "s": 1836,
+   "e": 2009,
+   "kind": "clip",
+   "star": true,
+   "t": "Chasing grip front to back",
+   "d": "Adding rear grip makes the front push, so they work through springs and tyre pressure."
+  },
+  {
+   "id": "RtO7mOOWRQ8@2194",
+   "v": "RtO7mOOWRQ8",
+   "s": 2194,
+   "e": 2230,
+   "kind": "clip",
+   "star": true,
+   "t": "Swap gears to save the day",
+   "d": "Fourth is gone, so they plan to flip the quick-change gears to make second and third longer."
+  },
+  {
+   "id": "RtO7mOOWRQ8@2504",
+   "v": "RtO7mOOWRQ8",
+   "s": 2504,
+   "e": 2610,
+   "kind": "clip",
+   "star": false,
+   "t": "The air filter catches fire",
+   "d": "A blown turbo is the suspect after the filter goes up in flames."
+  },
+  {
+   "id": "RtO7mOOWRQ8@3019",
+   "v": "RtO7mOOWRQ8",
+   "s": 3019,
+   "e": 3092,
+   "kind": "clip",
+   "star": false,
+   "t": "James on the three-rotor S14",
+   "d": "His verdict on the setup after his first drive in a 20B-powered S14."
+  },
+  {
+   "id": "BXyKVPI3CKg@68c",
+   "v": "BXyKVPI3CKg",
+   "s": 68,
+   "e": null,
+   "kind": "chapter",
+   "star": true,
+   "t": "A car show on a closed highway",
+   "d": "Air-cooled Porsches fill an elevated road above Ginza's streets."
+  },
+  {
+   "id": "BXyKVPI3CKg@204c",
+   "v": "BXyKVPI3CKg",
+   "s": 204,
+   "e": null,
+   "kind": "chapter",
+   "star": false,
+   "t": "Group C cars up close",
+   "d": "A 956 race car is far smaller inside than you'd expect."
+  },
+  {
+   "id": "BXyKVPI3CKg@261c",
+   "v": "BXyKVPI3CKg",
+   "s": 261,
+   "e": null,
+   "kind": "chapter",
+   "star": false,
+   "t": "Midnight Club 930",
+   "d": "A 930 from TBK Garage with the street racing club's sticker."
+  },
+  {
+   "id": "BXyKVPI3CKg@431c",
+   "v": "BXyKVPI3CKg",
+   "s": 431,
+   "e": null,
+   "kind": "chapter",
+   "star": true,
+   "t": "RUF-powered van",
+   "d": "A T3 bus with RUF power, parked next to a CTR2."
+  },
+  {
+   "id": "BXyKVPI3CKg@575c",
+   "v": "BXyKVPI3CKg",
+   "s": 575,
+   "e": null,
+   "kind": "chapter",
+   "star": true,
+   "t": "The police car that survived",
+   "d": "Saved from the scrapyard after six months of negotiations."
+  },
+  {
+   "id": "BXyKVPI3CKg@753c",
+   "v": "BXyKVPI3CKg",
+   "s": 753,
+   "e": null,
+   "kind": "chapter",
+   "star": false,
+   "t": "Street-legal 962",
+   "d": "A Le Mans-style race car its owner can drive on the road."
+  },
+  {
+   "id": "XJwqutNd09M@0i",
+   "v": "XJwqutNd09M",
+   "s": 0,
+   "e": 51,
+   "kind": "intro",
+   "star": false,
+   "t": "Intro",
+   "d": "A living box that bolts onto almost any truck chassis, shown at SEMA."
+  },
+  {
+   "id": "XJwqutNd09M@81",
+   "v": "XJwqutNd09M",
+   "s": 81,
+   "e": 144,
+   "kind": "clip",
+   "star": true,
+   "t": "A roof that lifts two feet",
+   "d": "The top rises for headroom, and a split door lets you in while it's down."
+  },
+  {
+   "id": "XJwqutNd09M@162",
+   "v": "XJwqutNd09M",
+   "s": 162,
+   "e": 245,
+   "kind": "clip",
+   "star": true,
+   "t": "Inside 11 feet",
+   "d": "A drop-down bed leaves the dining table free, so it can sleep people on both levels."
+  },
+  {
+   "id": "XJwqutNd09M@713",
+   "v": "XJwqutNd09M",
+   "s": 713,
+   "e": 792,
+   "kind": "clip",
+   "star": true,
+   "t": "Keep the box, change the truck",
+   "d": "The living box comes off, so it can outlive the truck or sit on land as a tiny home."
+  },
+  {
+   "id": "XJwqutNd09M@934",
+   "v": "XJwqutNd09M",
+   "s": 934,
+   "e": 991,
+   "kind": "clip",
+   "star": false,
+   "t": "Walls off",
+   "d": "Photos with the panels open show where the inverter, heater and pipes fit."
+  },
+  {
+   "id": "O4kjzk_wim8@0i",
+   "v": "O4kjzk_wim8",
+   "s": 0,
+   "e": 46,
+   "kind": "intro",
+   "star": false,
+   "t": "Intro",
+   "d": "The track-only Civic is finally moving again, with help from James of Garage 24."
+  },
+  {
+   "id": "O4kjzk_wim8@207",
+   "v": "O4kjzk_wim8",
+   "s": 207,
+   "e": 305,
+   "kind": "clip",
+   "star": true,
+   "t": "A carbon body made from a spare car",
+   "d": "A second shell was painted straight just to make moulds for carbon panels."
+  },
+  {
+   "id": "O4kjzk_wim8@330",
+   "v": "O4kjzk_wim8",
+   "s": 330,
+   "e": 405,
+   "kind": "clip",
+   "star": false,
+   "t": "Parts borrowed for a race car",
+   "d": "Custom fuel cell, fire system, and an electric steering pump from a Peugeot 106."
+  },
+  {
+   "id": "O4kjzk_wim8@405",
+   "v": "O4kjzk_wim8",
+   "s": 405,
+   "e": 502,
+   "kind": "clip",
+   "star": true,
+   "t": "Moving the driver back",
+   "d": "The floor is modified to fit the pedals, so the seat can go right to the back."
+  },
+  {
+   "id": "O4kjzk_wim8@546",
+   "v": "O4kjzk_wim8",
+   "s": 546,
+   "e": 580,
+   "kind": "clip",
+   "star": false,
+   "t": "Why the fuel cell moved",
+   "d": "Shifting it frees up the rear for a diffuser."
+  },
+  {
+   "id": "O4kjzk_wim8@725",
+   "v": "O4kjzk_wim8",
+   "s": 725,
+   "e": 862,
+   "kind": "clip",
+   "star": true,
+   "t": "A thesis on the aero kit",
+   "d": "A student's maths predicts cornering speed, though they won't trust it blindly."
+  },
+  {
+   "id": "tA7CiPsNTKE@0i",
+   "v": "tA7CiPsNTKE",
+   "s": 0,
+   "e": 44,
+   "kind": "intro",
+   "star": false,
+   "t": "Intro",
+   "d": "Nissan developed the new Skyline in 26 months. Here's a closer look."
+  },
+  {
+   "id": "tA7CiPsNTKE@76",
+   "v": "tA7CiPsNTKE",
+   "s": 76,
+   "e": 126,
+   "kind": "clip",
+   "star": true,
+   "t": "Reading the front end",
+   "d": "Why one big centre inlet is efficient, and where the radar and sensors hide."
+  },
+  {
+   "id": "tA7CiPsNTKE@159",
+   "v": "tA7CiPsNTKE",
+   "s": 159,
+   "e": 217,
+   "kind": "clip",
+   "star": true,
+   "t": "What the rear does to the air",
+   "d": "The boot lid still makes lift, the diffuser is mostly for show, but the sharp edges cut drag."
+  },
+  {
+   "id": "l-gEWVORq2g@0i",
+   "v": "l-gEWVORq2g",
+   "s": 0,
+   "e": 17,
+   "kind": "intro",
+   "star": false,
+   "t": "Intro",
+   "d": "A preview of an apple crusher made from a whole washing machine. No talking."
+  },
+  {
+   "id": "l-gEWVORq2g@185",
+   "v": "l-gEWVORq2g",
+   "s": 185,
+   "e": 320,
+   "kind": "clip",
+   "star": false,
+   "t": "The tub becomes the housing",
+   "d": "The old tub is ground clean, then closed off with the machine's own sheet metal."
+  },
+  {
+   "id": "l-gEWVORq2g@560",
+   "v": "l-gEWVORq2g",
+   "s": 560,
+   "e": 665,
+   "kind": "clip",
+   "star": true,
+   "t": "The drum becomes the shredder",
+   "d": "Slots are cut into the stainless drum and bent up into blades."
+  },
+  {
+   "id": "l-gEWVORq2g@965",
+   "v": "l-gEWVORq2g",
+   "s": 965,
+   "e": 1055,
+   "kind": "clip",
+   "star": true,
+   "t": "Apples in, pulp out",
+   "d": "The painted machine chews through whole crates of apples."
+  },
+  {
+   "id": "e_zgbjsD8mg@2i",
+   "v": "e_zgbjsD8mg",
+   "s": 2,
+   "e": 31,
+   "kind": "intro",
+   "star": false,
+   "t": "Intro",
+   "d": "The week's maker projects: a lamp, a mega remote, a two-ended car and more."
+  },
+  {
+   "id": "e_zgbjsD8mg@31",
+   "v": "e_zgbjsD8mg",
+   "s": 31,
+   "e": 160,
+   "kind": "clip",
+   "star": true,
+   "t": "Sisyphus lamp",
+   "d": "A figure walks a boulder uphill and the mechanism dims the light as he climbs."
+  },
+  {
+   "id": "e_zgbjsD8mg@163",
+   "v": "e_zgbjsD8mg",
+   "s": 163,
+   "e": 240,
+   "kind": "clip",
+   "star": true,
+   "t": "One remote that can't get lost",
+   "d": "It copies the other remotes' signals, and the USB cable keeps it on the table."
+  },
+  {
+   "id": "e_zgbjsD8mg@286",
+   "v": "e_zgbjsD8mg",
+   "s": 286,
+   "e": 355,
+   "kind": "clip",
+   "star": false,
+   "t": "Car with two front ends",
+   "d": "Two Festivas joined end to end, with steering at both ends, run again after 25 years."
+  },
+  {
+   "id": "e_zgbjsD8mg@355",
+   "v": "e_zgbjsD8mg",
+   "s": 355,
+   "e": 393,
+   "kind": "clip",
+   "star": true,
+   "t": "Breadboard for mechanisms",
+   "d": "A 3D-printed pegboard for trying out gears and linkages."
+  },
+  {
+   "id": "e_zgbjsD8mg@415",
+   "v": "e_zgbjsD8mg",
+   "s": 415,
+   "e": 449,
+   "kind": "clip",
+   "star": false,
+   "t": "24V LED strip, every light controlled",
+   "d": "Higher voltage keeps long runs bright, and now each LED can be set on its own."
+  },
+  {
+   "id": "jRvBX3VJY2s@0i",
+   "v": "jRvBX3VJY2s",
+   "s": 0,
+   "e": 35,
+   "kind": "intro",
+   "star": false,
+   "t": "Intro",
+   "d": "Can AI turn a 3D scan of a dead BMW gauge cluster into a printable part?"
+  },
+  {
+   "id": "jRvBX3VJY2s@181",
+   "v": "jRvBX3VJY2s",
+   "s": 181,
+   "e": 262,
+   "kind": "clip",
+   "star": false,
+   "t": "Free ChatGPT's attempt",
+   "d": "It comes out flat, with mounts in the wrong place and holes too small for the screens."
+  },
+  {
+   "id": "jRvBX3VJY2s@367",
+   "v": "jRvBX3VJY2s",
+   "s": 367,
+   "e": 400,
+   "kind": "clip",
+   "star": false,
+   "t": "Claude stops to ask questions",
+   "d": "After 30 minutes it asks about screen position, cables and insert sizes."
+  },
+  {
+   "id": "jRvBX3VJY2s@512",
+   "v": "jRvBX3VJY2s",
+   "s": 512,
+   "e": 638,
+   "kind": "clip",
+   "star": true,
+   "t": "The one that came close",
+   "d": "Paid Claude matches the curves and mounts, but takes over an hour."
+  },
+  {
+   "id": "jRvBX3VJY2s@641",
+   "v": "jRvBX3VJY2s",
+   "s": 641,
+   "e": 731,
+   "kind": "clip",
+   "star": true,
+   "t": "Rebuilding it by hand",
+   "d": "He traces the scan in Shaper 3D, then checks the fit against a scan of the dash."
+  },
+  {
+   "id": "jRvBX3VJY2s@731",
+   "v": "jRvBX3VJY2s",
+   "s": 731,
+   "e": 828,
+   "kind": "clip",
+   "star": true,
+   "t": "Hand-made next to AI",
+   "d": "The side-by-side shows the difference: the screens and cables only fit properly in his."
+  },
+  {
+   "id": "rhnw5PyYDvc@0",
+   "v": "rhnw5PyYDvc",
+   "s": 0,
+   "e": 60,
+   "kind": "clip",
+   "star": false,
+   "t": "Instructions where you need them",
+   "d": "Scan the code beside each hose and it shows exactly how to build it."
+  },
+  {
+   "id": "NVu8vSZH37g@2i",
+   "v": "NVu8vSZH37g",
+   "s": 2,
+   "e": 57,
+   "kind": "intro",
+   "star": false,
+   "t": "Intro",
+   "d": "A set designer and an actor rebuild their 40 m² flat themselves."
+  },
+  {
+   "id": "NVu8vSZH37g@121",
+   "v": "NVu8vSZH37g",
+   "s": 121,
+   "e": 174,
+   "kind": "clip",
+   "star": true,
+   "t": "Learned design from video games",
+   "d": "He planned the shoe cabinet and more with 3D skills picked up from games like The Sims."
+  },
+  {
+   "id": "NVu8vSZH37g@310",
+   "v": "NVu8vSZH37g",
+   "s": 310,
+   "e": 345,
+   "kind": "clip",
+   "star": true,
+   "t": "IKEA kitchen made to look custom",
+   "d": "Laminate doors and walnut handles on standard IKEA cabinets."
+  },
+  {
+   "id": "NVu8vSZH37g@512",
+   "v": "NVu8vSZH37g",
+   "s": 512,
+   "e": 589,
+   "kind": "clip",
+   "star": true,
+   "t": "One piece of furniture for a whole room",
+   "d": "Plywood cabinets frame the TV, run along the wall and turn into the bookcase."
+  },
+  {
+   "id": "NVu8vSZH37g@723",
+   "v": "NVu8vSZH37g",
+   "s": 723,
+   "e": 788,
+   "kind": "clip",
+   "star": false,
+   "t": "Raised bed with storage under it",
+   "d": "The steps roll away to reach the cupboard, and the bed has moved house with him."
+  },
+  {
+   "id": "NVu8vSZH37g@914",
+   "v": "NVu8vSZH37g",
+   "s": 914,
+   "e": 948,
+   "kind": "clip",
+   "star": false,
+   "t": "Plants with no daylight",
+   "d": "Red and blue lights on a timer keep bathroom plants growing."
+  },
+  {
+   "id": "3J7Jww7Dpvk@0i",
+   "v": "3J7Jww7Dpvk",
+   "s": 0,
+   "e": 30,
+   "kind": "intro",
+   "star": false,
+   "t": "Intro",
+   "d": "Underwater arms can lift tonnes but can't tighten a bolt. This one aims to."
+  },
+  {
+   "id": "3J7Jww7Dpvk@30",
+   "v": "3J7Jww7Dpvk",
+   "s": 30,
+   "e": 112,
+   "kind": "clip",
+   "star": true,
+   "t": "Waterproofing a humanoid's motor",
+   "d": "Epoxy goes around the windings using a precise mould, with only a 0.3 mm gap to spare."
+  },
+  {
+   "id": "3J7Jww7Dpvk@110",
+   "v": "3J7Jww7Dpvk",
+   "s": 110,
+   "e": 150,
+   "kind": "clip",
+   "star": true,
+   "t": "The golf ball that drifts away",
+   "d": "Any movement stirs the water and pushes the ball off, so the arm has to move very slowly."
+  },
+  {
+   "id": "3J7Jww7Dpvk@186",
+   "v": "3J7Jww7Dpvk",
+   "s": 186,
+   "e": 246,
+   "kind": "clip",
+   "star": false,
+   "t": "First job: cleaning propellers",
+   "d": "A bigger two-armed robot will scrape off growth that costs ships fuel."
+  },
+  {
+   "id": "-OfAnil4N-Y@0i",
+   "v": "-OfAnil4N-Y",
+   "s": 0,
+   "e": 25,
+   "kind": "intro",
+   "star": false,
+   "t": "Intro",
+   "d": "The best tech of 2026 he hadn't talked about until now."
+  },
+  {
+   "id": "-OfAnil4N-Y@25",
+   "v": "-OfAnil4N-Y",
+   "s": 25,
+   "e": 212,
+   "kind": "clip",
+   "star": true,
+   "t": "The $99 pocket e-reader",
+   "d": "Volunteers wrote new software that renders books on a chip with about 380 KB of memory."
+  },
+  {
+   "id": "-OfAnil4N-Y@407",
+   "v": "-OfAnil4N-Y",
+   "s": 407,
+   "e": 523,
+   "kind": "clip",
+   "star": true,
+   "t": "An Apple II laptop",
+   "d": "Built from period-style logic chips, not emulation, with a battery and modern screen."
+  },
+  {
+   "id": "-OfAnil4N-Y@873",
+   "v": "-OfAnil4N-Y",
+   "s": 873,
+   "e": 969,
+   "kind": "clip",
+   "star": true,
+   "t": "Mixing colours layer by layer",
+   "d": "The Prusa XL+ stacks cyan and yellow layers to make green, with five separate tool heads."
+  },
+  {
+   "id": "-OfAnil4N-Y@1113",
+   "v": "-OfAnil4N-Y",
+   "s": 1113,
+   "e": 1218,
+   "kind": "clip",
+   "star": true,
+   "t": "A laser that aligns itself",
+   "d": "Motorised mirrors do the calibration, and it maps curved objects before engraving them."
+  },
+  {
+   "id": "YFQgUxJwI10@0i",
+   "v": "YFQgUxJwI10",
+   "s": 0,
+   "e": 44,
+   "kind": "intro",
+   "star": false,
+   "t": "Intro",
+   "d": "Scan a roll cage with a phone, then have AI design the gussets to weld on."
+  },
+  {
+   "id": "YFQgUxJwI10@327",
+   "v": "YFQgUxJwI10",
+   "s": 327,
+   "e": 380,
+   "kind": "clip",
+   "star": false,
+   "t": "Scanning the cage with a phone",
+   "d": "The scan and the processing both happen on the phone."
+  },
+  {
+   "id": "YFQgUxJwI10@607",
+   "v": "YFQgUxJwI10",
+   "s": 607,
+   "e": 690,
+   "kind": "clip",
+   "star": true,
+   "t": "AI cleans up the scan",
+   "d": "It slices the mesh, recognises tubes and planes, and rebuilds the parts that matter."
+  },
+  {
+   "id": "YFQgUxJwI10@688",
+   "v": "YFQgUxJwI10",
+   "s": 688,
+   "e": 840,
+   "kind": "clip",
+   "star": true,
+   "t": "The taco gusset builder",
+   "d": "Change a tube size or angle and the folded gusset updates itself."
+  },
+  {
+   "id": "YFQgUxJwI10@1003",
+   "v": "YFQgUxJwI10",
+   "s": 1003,
+   "e": 1060,
+   "kind": "clip",
+   "star": false,
+   "t": "From scan to laser cutter",
+   "d": "The flat pattern gets packaged and emailed to the shop. Slower once, faster every time after."
+  },
+  {
+   "id": "YFQgUxJwI10@1082",
+   "v": "YFQgUxJwI10",
+   "s": 1082,
+   "e": 1172,
+   "kind": "clip",
+   "star": false,
+   "t": "Design challenge: a printed bending tool",
+   "d": "How he used to form these, and what a 3D-printed jig has to do."
+  },
+  {
+   "id": "YFQgUxJwI10@1172",
+   "v": "YFQgUxJwI10",
+   "s": 1172,
+   "e": 1291,
+   "kind": "clip",
+   "star": true,
+   "t": "Bending it by hand",
+   "d": "He wraps it around a smaller tube to allow for spring back, then fits it to the car."
+  },
+  {
+   "id": "LjoTPYFFTFo@5i",
+   "v": "LjoTPYFFTFo",
+   "s": 5,
+   "e": 54,
+   "kind": "intro",
+   "star": false,
+   "t": "Intro",
+   "d": "Charles Darwin's grandfather wanted a carriage that wouldn't tip over in corners."
+  },
+  {
+   "id": "LjoTPYFFTFo@54",
+   "v": "LjoTPYFFTFo",
+   "s": 54,
+   "e": 134,
+   "kind": "clip",
+   "star": true,
+   "t": "Angled arms fix the rubbing wheel",
+   "d": "A sketch shows why tilting the steering arms makes the inner wheel turn more."
+  },
+  {
+   "id": "LjoTPYFFTFo@134",
+   "v": "LjoTPYFFTFo",
+   "s": 134,
+   "e": 228,
+   "kind": "clip",
+   "star": true,
+   "t": "Named after the sponsor",
+   "d": "Darwin invented it, Lankensperger went for the patent, and Ackermann paid."
+  },
+  {
+   "id": "Q_HgO49L3Y4@0i",
+   "v": "Q_HgO49L3Y4",
+   "s": 0,
+   "e": 83,
+   "kind": "intro",
+   "star": false,
+   "t": "Intro",
+   "d": "Can a well-stocked pantry really make dinner five nights in a row?"
+  },
+  {
+   "id": "Q_HgO49L3Y4@544",
+   "v": "Q_HgO49L3Y4",
+   "s": 544,
+   "e": 595,
+   "kind": "clip",
+   "star": false,
+   "t": "Make sauce taste slow-cooked",
+   "d": "Fry tomato paste first, and cut the peppers in the pan with scissors."
+  },
+  {
+   "id": "Q_HgO49L3Y4@785",
+   "v": "Q_HgO49L3Y4",
+   "s": 785,
+   "e": 868,
+   "kind": "clip",
+   "star": true,
+   "t": "Fried rice without a wok",
+   "d": "Fill a hot pan with oil and pour it straight out, so nothing sticks and it isn't greasy."
+  },
+  {
+   "id": "Q_HgO49L3Y4@928",
+   "v": "Q_HgO49L3Y4",
+   "s": 928,
+   "e": 1026,
+   "kind": "clip",
+   "star": true,
+   "t": "Pizza in a frying pan",
+   "d": "No-knead dough cooks in a hot skillet, then goes under the grill for the top."
+  },
+  {
+   "id": "vC_8tMNytOs@0",
+   "v": "vC_8tMNytOs",
+   "s": 0,
+   "e": 55,
+   "kind": "clip",
+   "star": false,
+   "t": "Updating boards without knowing electronics",
+   "d": "The assistant tells a mechanical engineer what to update on each circuit board."
+  },
+  {
+   "id": "H7RaHot-U7s@51",
+   "v": "H7RaHot-U7s",
+   "s": 51,
+   "e": 90,
+   "kind": "clip",
+   "star": true,
+   "t": "15 hours of work in 30 minutes",
+   "d": "An engineer sat with a finance expert to learn the job before automating it."
+  },
+  {
+   "id": "H7RaHot-U7s@105",
+   "v": "H7RaHot-U7s",
+   "s": 105,
+   "e": 164,
+   "kind": "clip",
+   "star": false,
+   "t": "A map of the company's data",
+   "d": "Giving agents the context up front made them faster and cheaper to run."
+  },
+  {
+   "id": "H7RaHot-U7s@315",
+   "v": "H7RaHot-U7s",
+   "s": 315,
+   "e": 400,
+   "kind": "clip",
+   "star": true,
+   "t": "Right model for the right job",
+   "d": "Routing, caching and their own benchmarks held spending steady as use grew."
+  },
+  {
+   "id": "H7RaHot-U7s@402",
+   "v": "H7RaHot-U7s",
+   "s": 402,
+   "e": 450,
+   "kind": "clip",
+   "star": false,
+   "t": "What breaks when AI writes the code",
+   "d": "Build and release systems sized for humans can't keep up."
+  },
+  {
+   "id": "H7RaHot-U7s@548",
+   "v": "H7RaHot-U7s",
+   "s": 548,
+   "e": 622,
+   "kind": "clip",
+   "star": true,
+   "t": "The agent that reproduces bugs",
+   "d": "It gathers the logs, recreates the bug, fixes it and sends the change to an engineer."
+  },
+  {
+   "id": "g1nrfIL39D4@72c",
+   "v": "g1nrfIL39D4",
+   "s": 72,
+   "e": null,
+   "kind": "chapter",
+   "star": true,
+   "t": "Utopia Roadster",
+   "d": "The open-top Utopia, with customers driving it."
+  },
+  {
+   "id": "g1nrfIL39D4@106c",
+   "v": "g1nrfIL39D4",
+   "s": 106,
+   "e": null,
+   "kind": "chapter",
+   "star": false,
+   "t": "Grand Complication",
+   "d": "Pagani's special division gets its introduction."
+  },
+  {
+   "id": "l3TgqYoVRpU@0i",
+   "v": "l3TgqYoVRpU",
+   "s": 0,
+   "e": 30,
+   "kind": "intro",
+   "star": false,
+   "t": "Intro",
+   "d": "A bet to make an antenna out of duct tape turned into a full-time job."
+  },
+  {
+   "id": "l3TgqYoVRpU@268",
+   "v": "l3TgqYoVRpU",
+   "s": 268,
+   "e": 336,
+   "kind": "clip",
+   "star": true,
+   "t": "Signal-blocking cloth as an antenna",
+   "d": "Cut into a strip, it does the job of a 20 lb copper antenna and rolls into a pocket."
+  },
+  {
+   "id": "l3TgqYoVRpU@411",
+   "v": "l3TgqYoVRpU",
+   "s": 411,
+   "e": 530,
+   "kind": "clip",
+   "star": true,
+   "t": "An antenna made of a hole",
+   "d": "Cut a slot in a metal sheet and the gap works like a wire, but turned on its side."
+  },
+  {
+   "id": "l3TgqYoVRpU@573",
+   "v": "l3TgqYoVRpU",
+   "s": 573,
+   "e": 735,
+   "kind": "clip",
+   "star": true,
+   "t": "Folding it into a bag",
+   "d": "Ideas from topology shrink the long slot until it fits inside a bag."
+  },
+  {
+   "id": "l3TgqYoVRpU@816",
+   "v": "l3TgqYoVRpU",
+   "s": 816,
+   "e": 916,
+   "kind": "clip",
+   "star": false,
+   "t": "Tuning with bulldog clips",
+   "d": "Move a clip to change frequency. With plastic under it, the clip lets one antenna cover two bands."
+  },
+  {
+   "id": "l3TgqYoVRpU@1131",
+   "v": "l3TgqYoVRpU",
+   "s": 1131,
+   "e": 1277,
+   "kind": "clip",
+   "star": true,
+   "t": "Rope that's also an antenna",
+   "d": "Nickel-coated carbon fibre inside a cord; clip it to length, hang it up and talk across the world."
+  },
+  {
+   "id": "k5BE-weqs_A@0i",
+   "v": "k5BE-weqs_A",
+   "s": 0,
+   "e": 46,
+   "kind": "intro",
+   "star": false,
+   "t": "Intro",
+   "d": "A cooling duct kept breaking. Should a shop print its own parts or send them out?"
+  },
+  {
+   "id": "k5BE-weqs_A@101",
+   "v": "k5BE-weqs_A",
+   "s": 101,
+   "e": 145,
+   "kind": "clip",
+   "star": false,
+   "t": "The problem wasn't printing",
+   "d": "Outsourced ducts cracked as the bolts were tightened, after a long wait."
+  },
+  {
+   "id": "k5BE-weqs_A@149",
+   "v": "k5BE-weqs_A",
+   "s": 149,
+   "e": 210,
+   "kind": "clip",
+   "star": true,
+   "t": "Why not the fancy plastic",
+   "d": "Carbon-filled nylon beats PEEK here because the cockpit never gets that hot."
+  },
+  {
+   "id": "k5BE-weqs_A@243",
+   "v": "k5BE-weqs_A",
+   "s": 243,
+   "e": 290,
+   "kind": "clip",
+   "star": false,
+   "t": "Doubting the sales pitch",
+   "d": "He picks apart the numbers in the printer maker's own report."
+  },
+  {
+   "id": "k5BE-weqs_A@336",
+   "v": "k5BE-weqs_A",
+   "s": 336,
+   "e": 401,
+   "kind": "clip",
+   "star": true,
+   "t": "$2,000 part, $57 of plastic",
+   "d": "A NASCAR team prints a part it redesigned five times, and what that $57 leaves out."
+  },
+  {
+   "id": "k5BE-weqs_A@466",
+   "v": "k5BE-weqs_A",
+   "s": 466,
+   "e": 570,
+   "kind": "clip",
+   "star": true,
+   "t": "Make it or buy it?",
+   "d": "Six questions to ask before bringing a part in house."
+  },
+  {
+   "id": "Pmn7gk72wYM@7i",
+   "v": "Pmn7gk72wYM",
+   "s": 7,
+   "e": 40,
+   "kind": "intro",
+   "star": false,
+   "t": "Intro",
+   "d": "A first look at the EOS Helior, a big industrial printer for plastics."
+  },
+  {
+   "id": "Pmn7gk72wYM@56",
+   "v": "Pmn7gk72wYM",
+   "s": 56,
+   "e": 90,
+   "kind": "clip",
+   "star": true,
+   "t": "Printed parts that float",
+   "d": "Nylon filled with hollow glass beads, used for naval drones."
+  },
+  {
+   "id": "Pmn7gk72wYM@136",
+   "v": "Pmn7gk72wYM",
+   "s": 136,
+   "e": 185,
+   "kind": "clip",
+   "star": false,
+   "t": "One machine or 25 printers",
+   "d": "EOS says it matches a small print farm, with less scrap and floor space."
+  },
+  {
+   "id": "Pmn7gk72wYM@195",
+   "v": "Pmn7gk72wYM",
+   "s": 195,
+   "e": 252,
+   "kind": "clip",
+   "star": false,
+   "t": "Six jobs without cleaning",
+   "d": "Smoke dirties the laser windows, so these slide out without upsetting the laser."
+  },
+  {
+   "id": "Pmn7gk72wYM@267",
+   "v": "Pmn7gk72wYM",
+   "s": 267,
+   "e": 332,
+   "kind": "clip",
+   "star": true,
+   "t": "Two rollers spread the powder",
+   "d": "It lays powder in both directions, so there's no wasted return trip."
+  },
+  {
+   "id": "Pmn7gk72wYM@390",
+   "v": "Pmn7gk72wYM",
+   "s": 390,
+   "e": 430,
+   "kind": "clip",
+   "star": true,
+   "t": "Switching off a bad part",
+   "d": "Thermal cameras are meant to spot a failing part and stop only that one."
+  },
+  {
+   "id": "5qdOGiO8oTs@108c",
+   "v": "5qdOGiO8oTs",
+   "s": 108,
+   "e": null,
+   "kind": "chapter",
+   "star": false,
+   "t": "Setting off for Mount Fuji",
+   "d": "From Lake Suwa on twisty roads, hoping to dodge the rain."
+  },
+  {
+   "id": "5qdOGiO8oTs@249c",
+   "v": "5qdOGiO8oTs",
+   "s": 249,
+   "e": null,
+   "kind": "chapter",
+   "star": true,
+   "t": "First sight of Fuji",
+   "d": "They race to spot it first, then stop by the lake."
+  },
+  {
+   "id": "5qdOGiO8oTs@489c",
+   "v": "5qdOGiO8oTs",
+   "s": 489,
+   "e": null,
+   "kind": "chapter",
+   "star": true,
+   "t": "Fuji clears",
+   "d": "A cap of cloud sits on the peak and changes every few minutes."
+  },
+  {
+   "id": "5qdOGiO8oTs@583c",
+   "v": "5qdOGiO8oTs",
+   "s": 583,
+   "e": null,
+   "kind": "chapter",
+   "star": true,
+   "t": "Café full of old bikes",
+   "d": "Lunch in a place packed with vintage Hondas and a chopped Cub."
+  },
+  {
+   "id": "5qdOGiO8oTs@785c",
+   "v": "5qdOGiO8oTs",
+   "s": 785,
+   "e": null,
+   "kind": "chapter",
+   "star": false,
+   "t": "Last day to Tokyo",
+   "d": "A wet, twisty start, then down to the sea."
+  },
+  {
+   "id": "5qdOGiO8oTs@1004c",
+   "v": "5qdOGiO8oTs",
+   "s": 1004,
+   "e": null,
+   "kind": "chapter",
+   "star": true,
+   "t": "Over the Rainbow Bridge",
+   "d": "The road drops straight into the city and its skyscrapers."
+  },
+  {
+   "id": "5qdOGiO8oTs@1070c",
+   "v": "5qdOGiO8oTs",
+   "s": 1070,
+   "e": null,
+   "kind": "chapter",
+   "star": false,
+   "t": "Tokyo Tower",
+   "d": "The finish line, with views from the top."
+  },
+  {
+   "id": "s-H6gsiE6KE@1i",
+   "v": "s-H6gsiE6KE",
+   "s": 1,
+   "e": 50,
+   "kind": "intro",
+   "star": false,
+   "t": "Intro",
+   "d": "He's replacing a ten-year-old tripod with a rolling camera arm. In Dutch."
+  },
+  {
+   "id": "s-H6gsiE6KE@117",
+   "v": "s-H6gsiE6KE",
+   "s": 117,
+   "e": 200,
+   "kind": "clip",
+   "star": false,
+   "t": "Wheels that run in the profile",
+   "d": "Off-the-shelf wheels on milled plates slide along standard aluminium extrusion."
+  },
+  {
+   "id": "s-H6gsiE6KE@470",
+   "v": "s-H6gsiE6KE",
+   "s": 470,
+   "e": 565,
+   "kind": "clip",
+   "star": true,
+   "t": "Concrete in 3D-printed shells",
+   "d": "Printed boxes filled with cement stop it tipping, and he explains why one cracked."
+  },
+  {
+   "id": "s-H6gsiE6KE@854",
+   "v": "s-H6gsiE6KE",
+   "s": 854,
+   "e": 930,
+   "kind": "clip",
+   "star": true,
+   "t": "Does it wobble?",
+   "d": "Solid aluminium instead of printed parts cures the shake another maker had."
+  },
+  {
+   "id": "s-H6gsiE6KE@958",
+   "v": "s-H6gsiE6KE",
+   "s": 958,
+   "e": 1021,
+   "kind": "clip",
+   "star": false,
+   "t": "Pins and drilled strips",
+   "d": "Spring pins drop into strips hidden in the profile to lock the height."
+  },
+  {
+   "id": "s-H6gsiE6KE@1054",
+   "v": "s-H6gsiE6KE",
+   "s": 1054,
+   "e": 1184,
+   "kind": "clip",
+   "star": true,
+   "t": "Making the arm weightless",
+   "d": "Concrete blocks slide the opposite way to the arm to cancel its weight."
+  },
+  {
+   "id": "s-H6gsiE6KE@1249",
+   "v": "s-H6gsiE6KE",
+   "s": 1249,
+   "e": 1326,
+   "kind": "clip",
+   "star": true,
+   "t": "Finding the balance",
+   "d": "Swapping one big block for two small ones gets it to stay almost where he leaves it."
   }
  ],
  "skipped": {
@@ -1177,13 +2612,19 @@
   "APM-YlbndUs": "AI-risk interview, no tools or methods",
   "O2sjxymjbew": "Private video",
   "9RTOeVsooB8": "Politics documentary, no tools or tech",
-  "0XSoSORqDXI": "F1 team politics, no tools or tech",
   "Sd7IWI02XQk": "AI-risk interview, no tools or methods",
-  "_EDXu254eWQ": "Celebrity chat",
-  "dcjYP_3MDTo": "F1 chat, no tools or tech",
-  "8mj4duBTrhI": "Politics",
   "9c5I5UNvXLk": "Prank video, no tools or tech",
-  "VENWy-Bp560": "News",
-  "rwYxWYcXxDg": "Politics documentary, no tools or tech"
+  "rwYxWYcXxDg": "Politics documentary, no tools or tech",
+  "vMCxNRVIKoQ": "News",
+  "UCgO0JxzoZA": "Celebrity interview",
+  "xkknDFWlPq8": "Politics documentary, no tools or methods",
+  "FR5wXxfDing": "Travel story, no tools or tech",
+  "UtXsIPl9tCA": "Rugby highlights",
+  "uOQWvQjpOhc": "Politics",
+  "HJ7HCOV1Yp0": "Trade politics",
+  "VFJnTi8LTAQ": "Politics",
+  "jZ9IY6fmB7A": "Politics",
+  "Muung-iTxTE": "News",
+  "YcCJWjSHEwM": "Economics documentary, no tools or methods"
  }
 }
