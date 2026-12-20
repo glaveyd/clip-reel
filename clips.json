@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "source": "Watch Later",
  "order": [
   "JpR2IjQYBFo",
@@ -44,10 +44,7 @@
   "H7RaHot-U7s",
   "g1nrfIL39D4",
   "l3TgqYoVRpU",
-  "k5BE-weqs_A",
-  "Pmn7gk72wYM",
-  "5qdOGiO8oTs",
-  "s-H6gsiE6KE"
+  "5qdOGiO8oTs"
  ],
  "videos": {
   "JpR2IjQYBFo": {
@@ -305,30 +302,12 @@
    "mode": "clips",
    "len": 1466
   },
-  "k5BE-weqs_A": {
-   "title": "This IndyCar Team's 3D Printed Parts Were Breaking",
-   "channel": "Vision Miner",
-   "mode": "clips",
-   "len": 657
-  },
-  "Pmn7gk72wYM": {
-   "title": "Three Lasers, One MASSIVE 3D Printer!",
-   "channel": "3D Printing Nerd",
-   "mode": "clips",
-   "len": 556
-  },
   "5qdOGiO8oTs": {
    "title": "Charley Boorman and Elspeth Beard Travel Tower to Tower - A Japanese Odyssey | Episode 3",
    "channel": "Charley Boorman",
    "mode": "full",
    "len": 1317,
    "why": "Cinematic travel"
-  },
-  "s-H6gsiE6KE": {
-   "title": "Ik maakte dit ding bijna gewichtloos met beton",
-   "channel": "The Practical Engineer",
-   "mode": "clips",
-   "len": 1611
   }
  },
  "items": [
@@ -2343,126 +2322,6 @@
    "d": "Nickel-coated carbon fibre inside a cord; clip it to length, hang it up and talk across the world."
   },
   {
-   "id": "k5BE-weqs_A@0i",
-   "v": "k5BE-weqs_A",
-   "s": 0,
-   "e": 46,
-   "kind": "intro",
-   "star": false,
-   "t": "Intro",
-   "d": "A cooling duct kept breaking. Should a shop print its own parts or send them out?"
-  },
-  {
-   "id": "k5BE-weqs_A@101",
-   "v": "k5BE-weqs_A",
-   "s": 101,
-   "e": 145,
-   "kind": "clip",
-   "star": false,
-   "t": "The problem wasn't printing",
-   "d": "Outsourced ducts cracked as the bolts were tightened, after a long wait."
-  },
-  {
-   "id": "k5BE-weqs_A@149",
-   "v": "k5BE-weqs_A",
-   "s": 149,
-   "e": 210,
-   "kind": "clip",
-   "star": true,
-   "t": "Why not the fancy plastic",
-   "d": "Carbon-filled nylon beats PEEK here because the cockpit never gets that hot."
-  },
-  {
-   "id": "k5BE-weqs_A@243",
-   "v": "k5BE-weqs_A",
-   "s": 243,
-   "e": 290,
-   "kind": "clip",
-   "star": false,
-   "t": "Doubting the sales pitch",
-   "d": "He picks apart the numbers in the printer maker's own report."
-  },
-  {
-   "id": "k5BE-weqs_A@336",
-   "v": "k5BE-weqs_A",
-   "s": 336,
-   "e": 401,
-   "kind": "clip",
-   "star": true,
-   "t": "$2,000 part, $57 of plastic",
-   "d": "A NASCAR team prints a part it redesigned five times, and what that $57 leaves out."
-  },
-  {
-   "id": "k5BE-weqs_A@466",
-   "v": "k5BE-weqs_A",
-   "s": 466,
-   "e": 570,
-   "kind": "clip",
-   "star": true,
-   "t": "Make it or buy it?",
-   "d": "Six questions to ask before bringing a part in house."
-  },
-  {
-   "id": "Pmn7gk72wYM@7i",
-   "v": "Pmn7gk72wYM",
-   "s": 7,
-   "e": 40,
-   "kind": "intro",
-   "star": false,
-   "t": "Intro",
-   "d": "A first look at the EOS Helior, a big industrial printer for plastics."
-  },
-  {
-   "id": "Pmn7gk72wYM@56",
-   "v": "Pmn7gk72wYM",
-   "s": 56,
-   "e": 90,
-   "kind": "clip",
-   "star": true,
-   "t": "Printed parts that float",
-   "d": "Nylon filled with hollow glass beads, used for naval drones."
-  },
-  {
-   "id": "Pmn7gk72wYM@136",
-   "v": "Pmn7gk72wYM",
-   "s": 136,
-   "e": 185,
-   "kind": "clip",
-   "star": false,
-   "t": "One machine or 25 printers",
-   "d": "EOS says it matches a small print farm, with less scrap and floor space."
-  },
-  {
-   "id": "Pmn7gk72wYM@195",
-   "v": "Pmn7gk72wYM",
-   "s": 195,
-   "e": 252,
-   "kind": "clip",
-   "star": false,
-   "t": "Six jobs without cleaning",
-   "d": "Smoke dirties the laser windows, so these slide out without upsetting the laser."
-  },
-  {
-   "id": "Pmn7gk72wYM@267",
-   "v": "Pmn7gk72wYM",
-   "s": 267,
-   "e": 332,
-   "kind": "clip",
-   "star": true,
-   "t": "Two rollers spread the powder",
-   "d": "It lays powder in both directions, so there's no wasted return trip."
-  },
-  {
-   "id": "Pmn7gk72wYM@390",
-   "v": "Pmn7gk72wYM",
-   "s": 390,
-   "e": 430,
-   "kind": "clip",
-   "star": true,
-   "t": "Switching off a bad part",
-   "d": "Thermal cameras are meant to spot a failing part and stop only that one."
-  },
-  {
    "id": "5qdOGiO8oTs@108c",
    "v": "5qdOGiO8oTs",
    "s": 108,
@@ -2531,76 +2390,6 @@
    "star": false,
    "t": "Tokyo Tower",
    "d": "The finish line, with views from the top."
-  },
-  {
-   "id": "s-H6gsiE6KE@1i",
-   "v": "s-H6gsiE6KE",
-   "s": 1,
-   "e": 50,
-   "kind": "intro",
-   "star": false,
-   "t": "Intro",
-   "d": "He's replacing a ten-year-old tripod with a rolling camera arm. In Dutch."
-  },
-  {
-   "id": "s-H6gsiE6KE@117",
-   "v": "s-H6gsiE6KE",
-   "s": 117,
-   "e": 200,
-   "kind": "clip",
-   "star": false,
-   "t": "Wheels that run in the profile",
-   "d": "Off-the-shelf wheels on milled plates slide along standard aluminium extrusion."
-  },
-  {
-   "id": "s-H6gsiE6KE@470",
-   "v": "s-H6gsiE6KE",
-   "s": 470,
-   "e": 565,
-   "kind": "clip",
-   "star": true,
-   "t": "Concrete in 3D-printed shells",
-   "d": "Printed boxes filled with cement stop it tipping, and he explains why one cracked."
-  },
-  {
-   "id": "s-H6gsiE6KE@854",
-   "v": "s-H6gsiE6KE",
-   "s": 854,
-   "e": 930,
-   "kind": "clip",
-   "star": true,
-   "t": "Does it wobble?",
-   "d": "Solid aluminium instead of printed parts cures the shake another maker had."
-  },
-  {
-   "id": "s-H6gsiE6KE@958",
-   "v": "s-H6gsiE6KE",
-   "s": 958,
-   "e": 1021,
-   "kind": "clip",
-   "star": false,
-   "t": "Pins and drilled strips",
-   "d": "Spring pins drop into strips hidden in the profile to lock the height."
-  },
-  {
-   "id": "s-H6gsiE6KE@1054",
-   "v": "s-H6gsiE6KE",
-   "s": 1054,
-   "e": 1184,
-   "kind": "clip",
-   "star": true,
-   "t": "Making the arm weightless",
-   "d": "Concrete blocks slide the opposite way to the arm to cancel its weight."
-  },
-  {
-   "id": "s-H6gsiE6KE@1249",
-   "v": "s-H6gsiE6KE",
-   "s": 1249,
-   "e": 1326,
-   "kind": "clip",
-   "star": true,
-   "t": "Finding the balance",
-   "d": "Swapping one big block for two small ones gets it to stay almost where he leaves it."
   }
  ],
  "skipped": {
@@ -2624,7 +2413,6 @@
   "HJ7HCOV1Yp0": "Trade politics",
   "VFJnTi8LTAQ": "Politics",
   "jZ9IY6fmB7A": "Politics",
-  "Muung-iTxTE": "News",
   "YcCJWjSHEwM": "Economics documentary, no tools or methods"
  }
 }
